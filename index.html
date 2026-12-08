@@ -270,6 +270,21 @@
     }
   </style>
 
+
+  <style id="callister-domain-figures">
+    .domain-figure-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch;margin-top:16px}
+    .domain-figure-card{min-width:0;display:flex;flex-direction:column;align-items:center;padding:13px 15px 12px;border:1px solid rgba(177,214,228,.19);border-radius:14px;background:linear-gradient(145deg,rgba(17,43,61,.89),rgba(7,19,32,.90) 72%);box-shadow:0 14px 40px rgba(0,0,0,.20),inset 0 1px rgba(255,255,255,.035)}
+    .domain-figure-card .label{align-self:flex-start;font:500 .43em "DM Mono",monospace;letter-spacing:.15em;text-transform:uppercase;color:#9dece0;margin-bottom:3px}
+    .domain-figure-card img{display:block;width:100%;height:300px;object-fit:contain;object-position:center;margin:2px 0 8px}
+    .domain-figure-card p{width:100%;font-size:.54em;line-height:1.32;color:#d8e5ea;margin:0}
+    @media(max-width:900px){
+      .domain-figure-grid{gap:8px;margin-top:11px}
+      .domain-figure-card{padding:9px 8px 8px}
+      .domain-figure-card img{height:225px}
+      .domain-figure-card p{font-size:.58em}
+    }
+  </style>
+
 </head>
 <body>
 <div class="reveal">
@@ -694,33 +709,31 @@
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Magnetic_stripe_domains.jpg?width=2400" data-background-size="cover">
   <div class="eyebrow">09 · Callister · Seção 20.7</div>
   <h2>Domínios magnéticos: ordem local, cancelamento global</h2>
-  <div class="two-thirds">
-    <div>
-      <p class="subhead">Um ferromagneto pode estar dividido em regiões microscópicas, cada uma magnetizada até próximo da saturação.</p>
-      <ul class="bullets">
-        <li>Dentro de um domínio, os momentos estão alinhados.</li>
-        <li>Domínios vizinhos podem apontar em direções diferentes.</li>
-        <li>Paredes de domínio separam regiões de magnetização distinta.</li>
-        <li>Em uma amostra desmagnetizada, a soma vetorial pode resultar próxima de zero.</li>
-      </ul>
-      <div class="callout"><p>O campo aplicado move paredes de domínio e altera o tamanho relativo das regiões magnetizadas.</p></div>
+  <p class="subhead">Um ferromagneto é dividido em regiões magnetizadas — os domínios — separadas por paredes nas quais a orientação dos momentos muda gradualmente.</p>
+
+  <div class="domain-figure-grid">
+    <div class="domain-figure-card">
+      <div class="label">Figura 20.11 · Domínios vizinhos</div>
+      <img src="assets/callister-20.11.svg" alt="Dois domínios magnéticos com momentos alinhados em direções diferentes e uma parede de domínio entre eles">
+      <p>Dentro de cada domínio, os momentos estão alinhados. Domínios adjacentes podem apresentar orientações diferentes, separadas por uma parede.</p>
     </div>
-    <svg class="diagram" viewBox="0 0 520 340" role="img" aria-label="Domínios com diferentes orientações">
-      <rect x="25" y="25" width="470" height="280" rx="14" fill="#102a3a" stroke="#6e91a0"/>
-      <path d="M25 25L175 25L175 305L25 305Z" fill="#143c4c"/><path d="M175 25L340 25L340 305L175 305Z" fill="#1a3148"/><path d="M340 25L495 25L495 305L340 305Z" fill="#214353"/>
-      <path d="M175 25Q158 100 175 165Q192 240 175 305M340 25Q355 90 340 165Q325 245 340 305" stroke="#ffc477" stroke-width="3" fill="none" stroke-dasharray="5 4"/>
-      <g stroke="#79e1d4" stroke-width="4"><path d="M65 110V50M110 110V50M65 50L65 42M110 50L110 42"/></g>
-      <g stroke="#ffc477" stroke-width="4"><path d="M220 50V110M270 50V110M220 110L220 118M270 110L270 118"/></g>
-      <g stroke="#83baff" stroke-width="4"><path d="M390 110V50M440 110V50M390 50L390 42M440 50L440 42"/></g>
-      <g stroke="#79e1d4" stroke-width="4"><path d="M65 240V180M110 240V180"/></g>
-      <g stroke="#ffc477" stroke-width="4"><path d="M220 180V240M270 180V240"/></g>
-      <g stroke="#83baff" stroke-width="4"><path d="M390 240V180M440 240V180"/></g>
-      <text x="55" y="285">domínio A</text><text x="208" y="285">domínio B</text><text x="378" y="285">domínio C</text>
-    </svg>
+
+    <div class="domain-figure-card">
+      <div class="label">Figura 20.12 · Parede de Bloch</div>
+      <img src="assets/callister-20.12.svg" alt="Estrutura de uma parede de Bloch mostrando a rotação gradual dos momentos magnéticos entre dois domínios">
+      <p>Na parede de Bloch, a direção dos momentos gira progressivamente ao atravessar a região de transição entre os domínios.</p>
+    </div>
+
+    <div class="domain-figure-card">
+      <div class="label">Figura 20.13 · Campo aplicado</div>
+      <img src="assets/callister-20.13.svg" alt="Curva de magnetização com representações dos domínios em diferentes intensidades de campo magnético aplicado">
+      <p>Com o aumento de H, domínios favoráveis crescem e os momentos giram na direção do campo, aproximando o material da saturação.</p>
+    </div>
   </div>
-  
-  <div class="source">Base: Callister, seção 20.7, pp. 751–754; figura 20.11–20.13.</div>
-  <aside class="notes">Callister descreve que materiais ferromagnéticos e ferrimagnéticos abaixo da temperatura de Curie são compostos por regiões chamadas domínios. Dentro de cada domínio, os momentos de dipolo estão alinhados mutuamente e a região apresenta magnetização próxima da saturação. O que muda de um domínio para outro é a direção dessa magnetização. As regiões são separadas por paredes ou contornos de domínio, nas quais a orientação dos momentos varia gradualmente. Em uma amostra macroscópica desmagnetizada, as diferentes direções podem se compensar por soma vetorial, fazendo a magnetização resultante ser aproximadamente nula, embora cada domínio esteja magnetizado. Quando aplicamos um campo externo, os domínios favoravelmente orientados crescem à custa dos menos favoráveis, por movimento das paredes. Com campos maiores, ocorre rotação da magnetização até se aproximar da saturação. A imagem de fundo, obtida por microscopia Kerr, evidencia que os domínios são estruturas reais observáveis por técnicas especializadas. O desenho sobreposto simplifica a organização para fins didáticos e não reproduz a micrografia.</aside>
+
+  <div class="callout" style="margin-top:14px"><p>Em uma amostra desmagnetizada, a soma vetorial das magnetizações dos domínios pode ser próxima de zero, embora cada domínio esteja magnetizado.</p></div>
+  <div class="source">Base: Callister, seção 20.7, pp. 751–754; figuras 20.11–20.13. Vetores recoloridos para a identidade visual dos slides.</div>
+  <aside class="notes">Callister descreve que materiais ferromagnéticos e ferrimagnéticos abaixo da temperatura de Curie são compostos por regiões chamadas domínios. Dentro de cada domínio, os momentos de dipolo estão alinhados mutuamente e a região apresenta magnetização próxima da saturação. A figura 20.11 representa dois domínios vizinhos, com orientações distintas, separados por uma parede de domínio. A figura 20.12 detalha uma parede de Bloch: os momentos não mudam de direção de maneira abrupta; eles giram gradualmente ao longo de uma região de transição. A figura 20.13 relaciona a estrutura de domínios à curva de magnetização. Em campo nulo, a amostra pode conter domínios em várias direções, de modo que a soma vetorial macroscópica seja pequena. Ao aplicar um campo H, domínios favoravelmente orientados aumentam de tamanho à custa dos menos favoráveis, por deslocamento das paredes. Com campos mais intensos, a magnetização também gira em direção ao campo aplicado, até se aproximar da saturação. Assim, as três figuras mostram, em sequência, a organização interna, a estrutura da parede e a resposta do conjunto ao campo externo.</aside>
 </section>
 
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/B-H_loops.png?width=2400" data-background-size="cover">
