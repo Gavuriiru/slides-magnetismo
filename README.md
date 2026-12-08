@@ -1,5 +1,10 @@
 # Magnetismo — apresentação em reveal.js
 
+**Instituição:** Instituto Federal de Educação, Ciência e Tecnologia de Goiás  
+**Professor:** Lucas Hoffmann Greghi Kalinke  
+**Alunos:** Jean Carlos e José Gabriel
+
+
 Apresentação acadêmica em português brasileiro, construída com [reveal.js](https://revealjs.com/), com notas do apresentador integradas ao plugin Speaker Notes.
 
 ## Abrir
