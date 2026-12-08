@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071521">
+  <meta name="description" content="Apresentação acadêmica sobre magnetismo, materiais magnéticos e supercondutividade.">
+  <title>Magnetismo — Materiais, ordem e supercondutividade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+  <style>
+    :root{
+      --ink:#071521;--ink2:#0c2130;--panel:rgba(10,28,41,.78);--line:rgba(189,222,235,.18);
+      --paper:#f1f5f4;--muted:#b1c1ca;--cyan:#79e1d4;--blue:#83baff;--amber:#ffc477;
+      --pink:#ff9eae;--green:#9ce5b4;--shadow:0 22px 70px rgba(0,0,0,.28)
+    }
+    *{box-sizing:border-box}
+    html,body{background:var(--ink)}
+    body{font-family:"DM Sans",sans-serif;color:var(--paper)}
+    .reveal{font-family:"DM Sans",sans-serif;color:var(--paper);font-size:22px}
+    .reveal .slides{text-align:left}
+    .reveal .slides section{height:100%;padding:48px 74px;box-sizing:border-box;text-align:left;overflow:hidden}
+    .reveal .backgrounds .slide-background:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(4,13,22,.96) 0%,rgba(4,13,22,.87) 48%,rgba(4,13,22,.62) 100%)}
+    .reveal .backgrounds .slide-background[data-background-color="#071521"]:after{background:linear-gradient(100deg,rgba(4,13,22,.95),rgba(4,13,22,.78))}
+    .reveal h1,.reveal h2,.reveal h3{font-family:"Space Grotesk",sans-serif;letter-spacing:-.04em;text-transform:none;color:#fff;font-weight:600}
+    .reveal h1{font-size:2.65em;line-height:1.02;margin:0 0 .24em;max-width:980px}
+    .reveal h2{font-size:1.72em;line-height:1.06;margin:0 0 .32em;max-width:1120px}
+    .reveal h3{font-size:1.03em;line-height:1.15;margin:.12em 0 .35em}
+    .reveal p{font-size:.78em;line-height:1.42;color:#e5edf0;margin:.3em 0}
+    .reveal strong{color:#fff}
+    .reveal a{color:var(--cyan)}
+    .eyebrow{font:500 .48em "DM Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin-bottom:1em}
+    .subhead{font-size:1.02em!important;line-height:1.35!important;color:#c8d7dd!important;max-width:920px}
+    .source{position:absolute;left:74px;bottom:25px;font:400 11px "DM Mono",monospace;letter-spacing:.03em;color:rgba(222,239,244,.63)}
+    .slide-tag{position:absolute;right:74px;bottom:25px;font:400 11px "DM Mono",monospace;color:rgba(222,239,244,.55);letter-spacing:.08em}
+    .rule{height:1px;background:linear-gradient(90deg,var(--cyan),transparent);margin:22px 0 24px;width:90%}
+    .accent{color:var(--cyan)}
+    .amber{color:var(--amber)}
+    .pink{color:var(--pink)}
+    .muted{color:var(--muted)!important}
+    .tiny{font-size:.52em!important;line-height:1.4!important;color:#aebfc7!important}
+    .small{font-size:.64em!important;line-height:1.35!important}
+    .mono{font-family:"DM Mono",monospace}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .panel{background:linear-gradient(145deg,rgba(15,42,58,.86),rgba(7,22,34,.78));border:1px solid var(--line);border-radius:18px;padding:20px 22px;box-shadow:var(--shadow)}
+    .panel p{margin:.2em 0 0}
+    .panel .label{font:500 .47em "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);margin-bottom:.55em}
+    .metric{font:600 1.75em "Space Grotesk",sans-serif;letter-spacing:-.05em;color:#fff}
+    .metric small{font-size:.35em;letter-spacing:0;color:var(--muted)}
+    .pill{display:inline-block;border:1px solid rgba(121,225,212,.38);background:rgba(121,225,212,.09);color:var(--cyan);padding:5px 10px;border-radius:99px;font:500 .48em "DM Mono",monospace;letter-spacing:.03em;margin:2px 5px 2px 0}
+    .callout{border-left:3px solid var(--amber);padding:9px 16px;background:rgba(255,196,119,.08);border-radius:0 12px 12px 0;margin-top:16px}
+    .callout p{font-size:.67em!important;margin:0;color:#f6e4cc}
+    .diagram{width:100%;height:auto;max-height:420px;display:block;background:rgba(4,16,26,.5);border:1px solid var(--line);border-radius:16px;padding:12px}
+    .diagram text{font-family:"DM Sans",sans-serif;fill:#e9f2f4;font-size:15px}
+    .diagram .mutetext{fill:#9fb4be}
+    .diagram .axis{stroke:#b8cbd3;stroke-width:1.5;fill:none}
+    .diagram .cyan{stroke:var(--cyan);fill:none}
+    .diagram .amber{stroke:var(--amber);fill:none}
+    .diagram .blue{stroke:var(--blue);fill:none}
+    .diagram .pink{stroke:var(--pink);fill:none}
+    .diagram .dash{stroke-dasharray:5 5}
+    .two-thirds{display:grid;grid-template-columns:1.12fr .88fr;gap:24px;align-items:center}
+    .three-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .statline{display:flex;gap:22px;align-items:baseline;flex-wrap:wrap;margin-top:20px}
+    .statline .big{font:600 1.38em "Space Grotesk",sans-serif;color:#fff}
+    .statline .caption{font-size:.55em;color:var(--muted);max-width:150px}
+    .bullets{padding-left:1.1em;margin:.35em 0}
+    .bullets li{font-size:.72em;line-height:1.38;margin:.3em 0;color:#dce8ec}
+    .bullets li::marker{color:var(--cyan)}
+    .table{width:100%;border-collapse:collapse;font-size:.62em;line-height:1.25;background:rgba(8,24,36,.72);border-radius:14px;overflow:hidden}
+    .table th{font:500 .88em "DM Mono",monospace;text-transform:uppercase;letter-spacing:.07em;color:var(--cyan);text-align:left;background:rgba(121,225,212,.08)}
+    .table th,.table td{padding:11px 13px;border-bottom:1px solid rgba(190,220,230,.13);vertical-align:top}
+    .table td{color:#e4edf0}
+    .table tr:last-child td{border-bottom:0}
+    .cover-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:end;height:100%}
+    .cover-meta{border-left:1px solid rgba(121,225,212,.48);padding:6px 0 6px 22px;margin-bottom:35px}
+    .cover-meta p{font-size:.61em;line-height:1.65;margin:0;color:#e2edf0}
+    .cover-meta strong{display:block;font:500 .44em "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);margin-top:10px}
+    .cover-meta strong:first-child{margin-top:0}
+    .cover-mark{font:500 .44em "DM Mono",monospace;letter-spacing:.16em;color:var(--cyan);text-transform:uppercase;margin-bottom:23px}
+    .cover-title{font-size:3.6em!important;max-width:850px!important}
+    .cover-title span{color:var(--cyan)}
+    .chapter-number{font:500 2.8em "Space Grotesk",sans-serif;color:rgba(121,225,212,.24);line-height:1}
+    .card-title{font:600 .95em "Space Grotesk",sans-serif;color:white;margin:.2em 0}
+    .material-name{font:600 .8em "Space Grotesk",sans-serif;color:#fff}
+    .material-tc{font:500 .56em "DM Mono",monospace;color:var(--cyan);margin:.22em 0}
+    .flow{display:flex;align-items:center;gap:10px}
+    .flow .step{flex:1;min-height:85px;padding:13px 14px;border:1px solid var(--line);background:rgba(10,29,42,.82);border-radius:13px}
+    .flow .arrow{color:var(--amber);font-size:1.2em}
+    .reveal .controls{color:var(--cyan)}
+    .reveal .progress{height:4px;color:var(--cyan)}
+    .reveal .slide-number{font:11px "DM Mono",monospace;color:rgba(225,240,244,.62);background:transparent;right:24px;bottom:20px}
+    .reveal .notes{font-family:"DM Sans",sans-serif}
+    .image-credit{position:absolute;right:74px;top:26px;font:10px "DM Mono",monospace;color:rgba(224,239,244,.52);text-align:right}
+    .split-list{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px}
+    .split-list div{border-top:1px solid var(--line);padding:10px 0}
+    .split-list b{display:block;font-size:.7em;color:#fff;margin-bottom:4px}
+    .split-list span{font-size:.58em;line-height:1.3;color:var(--muted)}
+    .reference-list{font-size:.58em;line-height:1.32;color:#d9e5e9}
+    .reference-list li{margin:.42em 0}
+    .reference-list a{color:var(--cyan);text-decoration:none}
+    @media(max-width:900px){
+      .reveal{font-size:18px}
+      .reveal .slides section{padding:35px 38px}
+      .source{left:38px;bottom:18px}
+      .slide-tag,.image-credit{right:38px}
+      .grid4{grid-template-columns:repeat(2,1fr)}
+      .cover-grid{grid-template-columns:1fr;align-content:center;gap:10px}
+      .cover-meta{margin:5px 0}
+    }
+  </style>
+</head>
+<body>
+<div class="reveal">
+<div class="slides">
+
+<section class="cover" data-background-image="https://images.squarespace-cdn.com/content/v1/6005f53e3294c75624341398/87199c35-4d91-4bfc-ab37-ead1ef1accd0/Screenshot%2B2025-12-22%2Bat%2B9.53.46%E2%80%AFAM.png?format=2500w" data-background-size="cover" data-background-position="center">
+  <div class="cover-grid">
+    <div>
+      <div class="cover-mark">Ciência dos materiais · Física do estado sólido</div>
+      <h1 class="cover-title">MAGNETISMO<span>.</span></h1>
+      <p class="subhead">Da organização dos momentos eletrônicos à supercondutividade e às tecnologias que moldam o mundo.</p>
+      <div class="rule"></div>
+      <span class="pill">Materiais magnéticos</span><span class="pill">Supercondutividade</span><span class="pill">Aplicações</span>
+    </div>
+    <div class="cover-meta">
+      <strong>Instituição</strong>
+      <p>Instituto Federal de Educação, Ciência e Tecnologia de Goiás</p>
+      <strong>Professor</strong><p>Lucas Hoffman</p>
+      <strong>Alunos</strong><p>Jean Carlos<br>José Gabriel</p>
+    </div>
+  </div>
+  <div class="image-credit">Imagem: demonstração de levitação com YBCO · crédito no README</div>
+  <aside class="notes">Esta apresentação investiga o magnetismo como uma propriedade que nasce em escala atômica e se manifesta em materiais, dispositivos e tecnologias. Primeiro, vamos estabelecer a origem dos momentos magnéticos e entender por que os materiais respondem de maneiras diferentes a um campo. Em seguida, vamos dedicar uma parte maior à supercondutividade: o que muda no estado eletrônico, como a teoria BCS explica o pareamento de elétrons e por que a combinação de resistência nula e efeito Meissner é tão importante. Depois, vamos relacionar os comportamentos magnéticos descritos por Cullity às propriedades dos materiais, à anisotropia, à temperatura e à histerese, sempre conectando o mecanismo físico à escolha de materiais em aplicações reais.</aside>
+</section>
+
+<section data-background-image="https://s.deascuola.it/minisiti/genesis/reticoli_cristallini/images/cella3.png" data-background-size="cover">
+  <div class="eyebrow">01 · Fundamentos</div>
+  <h2>O que chamamos de magnetismo?</h2>
+  <p class="subhead">É a resposta da matéria a campos magnéticos — determinada, em última instância, por cargas em movimento e por momentos magnéticos microscópicos.</p>
+  <div class="grid3" style="margin-top:28px">
+    <div class="panel"><div class="label">Origem</div><div class="card-title">Elétrons</div><p>Movimento orbital e spin contribuem para o momento magnético atômico.</p></div>
+    <div class="panel"><div class="label">Interação</div><div class="card-title">Acoplamento</div><p>Os momentos interagem entre si e com a estrutura cristalina.</p></div>
+    <div class="panel"><div class="label">Manifestação</div><div class="card-title">Resposta coletiva</div><p>O material pode opor-se, alinhar-se ou ordenar-se em sub-redes magnéticas.</p></div>
+  </div>
+  <div class="callout"><p><strong>Ideia central:</strong> a mesma origem eletrônica pode produzir respostas macroscópicas muito diferentes, conforme o estado dos momentos e suas interações.</p></div>
+  <div class="source">Base: Cullity & Graham, cap. 3, “Diamagnetism and Paramagnetism”.</div>
+  <aside class="notes">Magnetismo é o conjunto de fenômenos associados à interação entre campos magnéticos e matéria. Sua origem microscópica está principalmente nos elétrons. O movimento orbital da carga eletrônica contribui para um momento magnético, e o spin do elétron também possui um momento magnético intrínseco. O momento total de um átomo é a soma vetorial das contribuições de seus elétrons. Em camadas eletrônicas completas, muitos momentos se cancelam; quando o cancelamento é incompleto, o átomo pode conservar um momento resultante. Em um sólido, não basta olhar para um átomo isolado: é preciso considerar como os momentos interagem com os vizinhos e com a rede cristalina. É essa combinação que explica por que uma substância pode ser diamagnética, paramagnética, ferromagnética ou antiferromagnética. A imagem de rede cristalina serve como referência visual: a organização atômica fornece o ambiente no qual os elétrons e seus momentos interagem.</aside>
+</section>
+
+<section data-background-image="https://s.deascuola.it/minisiti/genesis/reticoli_cristallini/images/cella3.png" data-background-size="cover">
+  <div class="eyebrow">02 · Escala atômica</div>
+  <h2>Do elétron ao momento magnético</h2>
+  <div class="two-thirds">
+    <div>
+      <p class="subhead">Há duas contribuições eletrônicas fundamentais. O momento do átomo é a soma vetorial de todas elas.</p>
+      <div class="split-list" style="margin-top:18px">
+        <div><b>Momento orbital</b><span>Associado ao movimento da carga eletrônica em torno do núcleo.</span></div>
+        <div><b>Momento de spin</b><span>Propriedade quântica intrínseca do elétron; não é uma esfera clássica girando.</span></div>
+        <div><b>Elétrons emparelhados</b><span>Momentos opostos tendem a se cancelar.</span></div>
+        <div><b>Elétrons desemparelhados</b><span>Podem deixar um momento atômico resultante.</span></div>
+      </div>
+    </div>
+    <svg class="diagram" viewBox="0 0 520 360" role="img" aria-label="Esquema de momentos magnéticos eletrônicos">
+      <defs><marker id="arr1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#79e1d4"/></marker><marker id="arr2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#ffc477"/></marker></defs>
+      <circle cx="140" cy="155" r="78" stroke="#557b8c" fill="none" stroke-width="2" stroke-dasharray="5 6"/>
+      <circle cx="140" cy="155" r="18" fill="#ffc477"/>
+      <path d="M140 155 C205 82 229 206 140 233 C52 261 42 105 140 77" stroke="#79e1d4" stroke-width="3" fill="none" marker-end="url(#arr1)"/>
+      <path d="M140 65 L140 14" stroke="#ffc477" stroke-width="4" marker-end="url(#arr2)"/>
+      <text x="165" y="28">μ orbital</text><text x="166" y="152">núcleo</text>
+      <text x="48" y="285" class="mutetext">Representação esquemática</text>
+      <line x1="305" y1="80" x2="305" y2="145" stroke="#79e1d4" stroke-width="4" marker-end="url(#arr1)"/>
+      <line x1="385" y1="145" x2="385" y2="80" stroke="#ffc477" stroke-width="4" marker-end="url(#arr2)"/>
+      <text x="279" y="58">↑</text><text x="360" y="58">↓</text>
+      <text x="286" y="178">par: cancelamento</text>
+      <line x1="455" y1="238" x2="455" y2="170" stroke="#79e1d4" stroke-width="4" marker-end="url(#arr1)"/>
+      <text x="408" y="265">momento resultante</text>
+    </svg>
+  </div>
+  <div class="source">Base: Cullity & Graham, cap. 3, seção 3.2–3.3.</div>
+  <aside class="notes">O Cullity apresenta duas origens para o momento magnético eletrônico: o movimento orbital e o spin. O movimento orbital pode ser relacionado, de maneira intuitiva, a uma carga em circulação, que equivale a uma corrente e produz um momento magnético. O spin é uma propriedade quântica universal do elétron e também está associado a um momento magnético. É importante não interpretar o spin como uma rotação mecânica literal de uma pequena esfera: essa imagem serve apenas como recurso visual. Em um átomo com muitos elétrons, os momentos são grandezas vetoriais e precisam ser somados. Quando os momentos se cancelam completamente, o átomo não apresenta momento permanente resultante. Quando o cancelamento é parcial, permanece um momento magnético. Essa distinção é essencial para entender a diferença entre materiais constituídos por átomos sem momento permanente e materiais com momentos atômicos não compensados.</aside>
+</section>
+
+<section data-background-image="https://www.zeiss.com/content/dam/rms/reference-master/applications/materials/energy-materials/kerr-effect_axio-imager-1x1.jpg/_jcr_content/renditions/original.image_file.1024.683.1%2C347%2C1040%2C1040.file/kerr-effect_axio-imager-1x1.jpg" data-background-size="cover">
+  <div class="eyebrow">03 · Visão geral</div>
+  <h2>Quatro respostas magnéticas fundamentais</h2>
+  <p class="subhead">A classificação depende da existência de momentos permanentes e da forma como eles se organizam.</p>
+  <div class="grid4" style="margin-top:28px">
+    <div class="panel"><div class="chapter-number">01</div><h3>Diamagnetismo</h3><p>Momento induzido <span class="pink">oposto</span> ao campo aplicado.</p><span class="pill">χ &lt; 0</span></div>
+    <div class="panel"><div class="chapter-number">02</div><h3>Paramagnetismo</h3><p>Momentos permanentes tendem a alinhar-se <span class="accent">com</span> o campo.</p><span class="pill">χ &gt; 0</span></div>
+    <div class="panel"><div class="chapter-number">03</div><h3>Ferromagnetismo</h3><p>Ordem paralela espontânea e magnetização intensa.</p><span class="pill">ordem paralela</span></div>
+    <div class="panel"><div class="chapter-number">04</div><h3>Antiferromagnetismo</h3><p>Sub-redes antiparalelas que se compensam.</p><span class="pill">ordem antiparalela</span></div>
+  </div>
+  <div class="source">Base: Cullity & Graham, caps. 3–5; complementação: cap. 6, ferrimagnetismo.</div>
+  <aside class="notes">Antes de estudar cada caso, vale organizar a classificação. No diamagnetismo, a resposta magnética é induzida pelo campo e se opõe a ele; a susceptibilidade é negativa. No paramagnetismo, existem momentos atômicos permanentes, mas, sem campo, suas orientações são aleatórias. O campo produz um alinhamento parcial e a susceptibilidade é positiva. No ferromagnetismo, a interação entre momentos favorece o alinhamento paralelo e pode produzir magnetização espontânea. No antiferromagnetismo, os momentos se organizam em sub-redes com sentidos opostos e magnitudes que se compensam. Essas quatro categorias não esgotam todos os comportamentos: o ferrimagnetismo, por exemplo, também apresenta sub-redes antiparalelas, mas com cancelamento incompleto. Vamos manter essa distinção em mente porque a magnetita, Fe3O4, é ferrimagnética e não deve ser confundida com um ferromagneto simples.</aside>
+</section>
+
+<section data-background-image="https://images.squarespace-cdn.com/content/v1/6005f53e3294c75624341398/87199c35-4d91-4bfc-ab37-ead1ef1accd0/Screenshot%2B2025-12-22%2Bat%2B9.53.46%E2%80%AFAM.png?format=2500w" data-background-size="cover">
+  <div class="eyebrow">04 · Supercondutividade</div>
+  <h2>Um estado eletrônico extraordinário</h2>
+  <p class="subhead">Abaixo de condições críticas, certos materiais entram em um estado coletivo com resistividade nula e resposta magnética diamagnética característica.</p>
+  <div class="grid3" style="margin-top:30px">
+    <div class="panel"><div class="label">Condição térmica</div><div class="metric">T <small>&lt; T<sub>c</sub></small></div><p>A temperatura deve ficar abaixo da temperatura crítica própria do material.</p></div>
+    <div class="panel"><div class="label">Resposta elétrica</div><div class="metric">ρ = 0</div><p>Uma corrente persistente pode circular sem dissipação resistiva ideal.</p></div>
+    <div class="panel"><div class="label">Resposta magnética</div><div class="metric">Meissner</div><p>O estado supercondutor estabelece correntes de blindagem e expulsa fluxo magnético do interior, conforme o regime.</p></div>
+  </div>
+  <div class="callout"><p>O estado também pode ser destruído por campo magnético ou densidade de corrente acima dos valores críticos.</p></div>
+  <div class="source">Base: Cullity & Graham, cap. 16; PDF de Supercondutividade, cap. VII.</div>
+  <aside class="notes">A supercondutividade não é apenas uma condução elétrica muito boa. Ela é um estado físico distinto, alcançado quando determinadas condições são satisfeitas. A temperatura precisa estar abaixo da temperatura crítica, mas também existem limites de campo magnético e de corrente. Se um desses limites for ultrapassado, o estado supercondutor pode ser destruído. Duas propriedades são especialmente importantes: a resistividade elétrica nula e o efeito Meissner. A primeira significa que a corrente não sofre a dissipação resistiva ordinária. A segunda descreve a resposta magnética característica do estado supercondutor, que estabelece correntes de blindagem e expulsa o fluxo magnético do interior na situação Meissner. Em supercondutores do tipo II, a penetração de fluxo quantizado é possível em uma faixa de campo, chamada estado misto. Por isso, a expressão “expulsão completa do campo” deve ser entendida com cuidado e não generalizada a todo campo aplicado em qualquer supercondutor.</aside>
+</section>
+
+<section data-background-image="https://s.deascuola.it/minisiti/genesis/reticoli_cristallini/images/cella3.png" data-background-size="cover">
+  <div class="eyebrow">05 · Teoria microscópica</div>
+  <h2>BCS: a rede cristalina participa do pareamento</h2>
+  <div class="two-thirds">
+    <div>
+      <p class="subhead">A interação elétron–fônon pode produzir uma atração efetiva entre elétrons em determinadas condições.</p>
+      <div class="flow" style="margin-top:22px;align-items:stretch">
+        <div class="step"><span class="pill">01</span><p>Um elétron atravessa a rede iônica.</p></div>
+        <div class="arrow">→</div>
+        <div class="step"><span class="pill">02</span><p>A rede positiva se deforma localmente.</p></div>
+        <div class="arrow">→</div>
+        <div class="step"><span class="pill">03</span><p>Outro elétron interage com essa perturbação.</p></div>
+      </div>
+      <div class="callout"><p>O fônon é a descrição quantizada das vibrações da rede; ele medeia a interação efetiva.</p></div>
+    </div>
+    <svg class="diagram" viewBox="0 0 560 360" role="img" aria-label="Esquema da interação elétron-fônon">
+      <defs><marker id="barr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#79e1d4"/></marker></defs>
+      <g fill="#8ab7c8" stroke="#c7e5ed" stroke-width="1">
+        <circle cx="70" cy="65" r="13"/><circle cx="155" cy="65" r="13"/><circle cx="240" cy="65" r="13"/><circle cx="325" cy="65" r="13"/><circle cx="410" cy="65" r="13"/><circle cx="495" cy="65" r="13"/>
+        <circle cx="70" cy="145" r="13"/><circle cx="155" cy="145" r="13"/><circle cx="240" cy="145" r="13"/><circle cx="325" cy="145" r="13"/><circle cx="410" cy="145" r="13"/><circle cx="495" cy="145" r="13"/>
+        <circle cx="70" cy="225" r="13"/><circle cx="155" cy="225" r="13"/><circle cx="240" cy="225" r="13"/><circle cx="325" cy="225" r="13"/><circle cx="410" cy="225" r="13"/><circle cx="495" cy="225" r="13"/>
+        <circle cx="70" cy="305" r="13"/><circle cx="155" cy="305" r="13"/><circle cx="240" cy="305" r="13"/><circle cx="325" cy="305" r="13"/><circle cx="410" cy="305" r="13"/><circle cx="495" cy="305" r="13"/>
+      </g>
+      <g stroke="#456c7d" stroke-width="2" opacity=".8"><path d="M70 65H495M70 145H495M70 225H495M70 305H495M70 65V305M155 65V305M240 65V305M325 65V305M410 65V305M495 65V305"/></g>
+      <path d="M20 186H173" stroke="#ffc477" stroke-width="5" fill="none" marker-end="url(#barr)"/><circle cx="23" cy="186" r="9" fill="#ffc477"/>
+      <path d="M175 186 Q240 105 305 186 Q370 267 435 186" stroke="#79e1d4" fill="none" stroke-width="3" stroke-dasharray="7 6"/>
+      <path d="M540 186H388" stroke="#ffc477" stroke-width="5" fill="none" marker-end="url(#barr)"/><circle cx="537" cy="186" r="9" fill="#ffc477"/>
+      <text x="15" y="28">e⁻</text><text x="444" y="28">e⁻</text><text x="218" y="345" class="mutetext">distorção da rede / fônon</text>
+      <text x="208" y="110" class="mutetext">polarização local</text>
+    </svg>
+  </div>
+  <div class="source">Base: PDF de Supercondutividade, cap. VII, seções VII.2–VII.3.</div>
+  <aside class="notes">A teoria BCS, desenvolvida por Bardeen, Cooper e Schrieffer, fornece uma explicação microscópica para muitos supercondutores convencionais. O ponto decisivo é a interação entre elétrons e a rede cristalina. Um elétron que se desloca pelo cristal interage com os íons positivos e pode produzir uma pequena deformação da rede. Como os íons são muito mais pesados que os elétrons, a resposta da rede não é instantânea: a perturbação persiste por algum tempo e é descrita, na linguagem quântica, por fônons. Um segundo elétron pode interagir com essa região de polarização. Em determinadas condições, o efeito líquido é uma atração efetiva entre os elétrons, apesar da repulsão coulombiana direta entre cargas de mesmo sinal. Portanto, não devemos dizer que os elétrons deixam de se repelir; o que ocorre é que a interação mediada pela rede pode favorecer o pareamento em uma faixa de energias. O esquema é conceitual e não representa as posições reais dos elétrons nem uma ligação química localizada.</aside>
+</section>
+
+<section data-background-image="https://s.deascuola.it/minisiti/genesis/reticoli_cristallini/images/cella3.png" data-background-size="cover">
+  <div class="eyebrow">06 · Pares de Cooper</div>
+  <h2>Dois elétrons, um estado coletivo</h2>
+  <div class="grid2">
+    <div class="panel">
+      <div class="label">Pareamento convencional BCS</div>
+      <svg class="diagram" viewBox="0 0 520 250" role="img" aria-label="Pares de Cooper com momentos e spins opostos">
+        <defs><marker id="pcarr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#79e1d4"/></marker></defs>
+        <circle cx="135" cy="108" r="31" fill="#ffc477"/><circle cx="385" cy="108" r="31" fill="#83baff"/>
+        <text x="123" y="116" fill="#071521" style="font-weight:bold;font-size:21px">e⁻</text><text x="373" y="116" fill="#071521" style="font-weight:bold;font-size:21px">e⁻</text>
+        <path d="M166 108H345" stroke="#79e1d4" stroke-width="2.5" stroke-dasharray="6 6"/>
+        <path d="M135 58V12M385 158V204" stroke="#ffc477" stroke-width="4" marker-end="url(#pcarr)"/>
+        <path d="M135 158V204M385 58V12" stroke="#83baff" stroke-width="3" opacity=".9"/>
+        <text x="97" y="235">k, ↑</text><text x="350" y="235">−k, ↓</text>
+        <text x="204" y="80" class="mutetext">correlação</text>
+      </svg>
+      <p class="small">Estados próximos à energia de Fermi podem formar pares com vetores de onda opostos e spins opostos no caso BCS convencional.</p>
+    </div>
+    <div>
+      <h3>O que muda no estado supercondutor?</h3>
+      <ul class="bullets">
+        <li>Os pares não são moléculas rígidas nem partículas isoladas viajando em fila.</li>
+        <li>O conjunto apresenta coerência quântica macroscópica.</li>
+        <li>Surge uma lacuna de energia para excitações eletrônicas.</li>
+        <li>A corrente passa a pertencer a um estado coletivo, não a elétrons independentes.</li>
+      </ul>
+      <div class="callout"><p>O caráter coletivo é essencial: a supercondutividade é um fenômeno quântico observável em escala macroscópica.</p></div>
+    </div>
+  </div>
+  <div class="source">Base: PDF de Supercondutividade, cap. VII, especialmente VII.3.</div>
+  <aside class="notes">A ideia de Cooper é que, sob certas condições, o sistema eletrônico se torna instável à formação de pares. No caso convencional tratado pela teoria BCS, os estados ocupados em um par têm vetores de onda opostos, k e menos k, e spins opostos. Assim, o momento total do par é aproximadamente nulo. É útil desenhar setas opostas para representar essa configuração, mas devemos lembrar que elas indicam números quânticos, não uma trajetória mecânica. Um par de Cooper também não deve ser imaginado como uma molécula pequena e rígida, com dois elétrons próximos. Em supercondutores convencionais, a escala espacial característica do pareamento pode ser muito maior que a distância interatômica. Muitos pares participam de um estado quântico coerente, e é essa coerência coletiva que sustenta a resposta supercondutora. O PDF fornecido descreve os pares como um sistema cooperativo e enfatiza a ordem de longo alcance. Essa é a ponte entre a interação microscópica elétron–fônon e uma corrente que se comporta de modo coletivo no material inteiro.</aside>
+</section>
+
+<section data-background-image="https://images.squarespace-cdn.com/content/v1/6005f53e3294c75624341398/87199c35-4d91-4bfc-ab37-ead1ef1accd0/Screenshot%2B2025-12-22%2Bat%2B9.53.46%E2%80%AFAM.png?format=2500w" data-background-size="cover">
+  <div class="eyebrow">07 · Consequência física</div>
+  <h2>Por que a resistência desaparece?</h2>
+  <div class="grid2">
+    <div class="panel">
+      <div class="label">Metal no estado normal</div>
+      <svg class="diagram" viewBox="0 0 500 220" role="img" aria-label="Elétrons espalhados no metal normal">
+        <g fill="#8ab7c8"><circle cx="54" cy="55" r="10"/><circle cx="130" cy="55" r="10"/><circle cx="206" cy="55" r="10"/><circle cx="282" cy="55" r="10"/><circle cx="358" cy="55" r="10"/><circle cx="434" cy="55" r="10"/><circle cx="54" cy="165" r="10"/><circle cx="130" cy="165" r="10"/><circle cx="206" cy="165" r="10"/><circle cx="282" cy="165" r="10"/><circle cx="358" cy="165" r="10"/><circle cx="434" cy="165" r="10"/></g>
+        <g stroke="#ffc477" stroke-width="4" fill="none"><path d="M22 108H118L147 83L171 132L220 100" /><path d="M220 100L260 72L295 128L335 100L380 100"/></g>
+        <g fill="#ffc477"><circle cx="22" cy="108" r="7"/><circle cx="380" cy="100" r="7"/></g>
+        <text x="20" y="205" class="mutetext">espalhamento → dissipação resistiva</text>
+      </svg>
+      <p class="small">A corrente sofre espalhamento por vibrações da rede, impurezas e defeitos; a energia elétrica é dissipada.</p>
+    </div>
+    <div class="panel">
+      <div class="label">Estado supercondutor</div>
+      <svg class="diagram" viewBox="0 0 500 220" role="img" aria-label="Corrente coerente em estado supercondutor">
+        <g fill="#8ab7c8"><circle cx="54" cy="55" r="10"/><circle cx="130" cy="55" r="10"/><circle cx="206" cy="55" r="10"/><circle cx="282" cy="55" r="10"/><circle cx="358" cy="55" r="10"/><circle cx="434" cy="55" r="10"/><circle cx="54" cy="165" r="10"/><circle cx="130" cy="165" r="10"/><circle cx="206" cy="165" r="10"/><circle cx="282" cy="165" r="10"/><circle cx="358" cy="165" r="10"/><circle cx="434" cy="165" r="10"/></g>
+        <path d="M25 110H465" stroke="#79e1d4" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <g fill="#79e1d4"><circle cx="45" cy="110" r="8"/><circle cx="115" cy="110" r="8"/><circle cx="185" cy="110" r="8"/><circle cx="255" cy="110" r="8"/><circle cx="325" cy="110" r="8"/><circle cx="395" cy="110" r="8"/></g>
+        <text x="20" y="205" class="mutetext">estado coerente → ρ = 0</text>
+      </svg>
+      <p class="small">O estado coletivo possui uma lacuna de energia e não se comporta como um gás de elétrons independentes.</p>
+    </div>
+  </div>
+  <p class="tiny">Esquemas conceituais — a ausência de resistência não deve ser reduzida à ideia de que “os pares nunca colidem”.</p>
+  <div class="source">Base: PDF de Supercondutividade, caps. VII–VIII; Cullity & Graham, cap. 16.</div>
+  <aside class="notes">Em um metal comum, a corrente elétrica é transportada por elétrons de condução que podem ser espalhados por vibrações térmicas da rede, impurezas e defeitos. Esse espalhamento transfere energia ao material e aparece macroscopicamente como resistência elétrica. No estado supercondutor convencional, o sistema não é descrito como uma coleção de elétrons independentes. O pareamento e a coerência coletiva alteram profundamente o espectro de excitações: aparece uma lacuna de energia, ou gap, associada à quebra dos pares e à criação de excitações. Em condições adequadas, pequenas perturbações não conseguem dissipar a corrente como fariam no estado normal. É por isso que se observa resistividade nula. A figura é propositalmente esquemática: não significa que todos os pares seguem a mesma trajetória retilínea nem que o material não contenha defeitos. Também não significa que o supercondutor seja invulnerável: correntes excessivas, campos fortes, aquecimento e movimento dissipativo de vórtices podem produzir perdas e destruir a supercondutividade.</aside>
+</section>
+
+<section data-background-image="https://images.squarespace-cdn.com/content/v1/6005f53e3294c75624341398/87199c35-4d91-4bfc-ab37-ead1ef1accd0/Screenshot%2B2025-12-22%2Bat%2B9.53.46%E2%80%AFAM.png?format=2500w" data-background-size="cover">
+  <div class="eyebrow">08 · Propriedade magnética</div>
+  <h2>Resistividade nula ≠ efeito Meissner</h2>
+  <div class="grid2">
+    <div class="panel">
+      <div class="label">Resistividade zero</div>
+      <h3>Transporte sem dissipação resistiva</h3>
+      <p>Caracteriza a resposta elétrica. Uma corrente persistente pode permanecer por tempos extremamente longos.</p>
+      <svg class="diagram" viewBox="0 0 420 190" role="img" aria-label="Corrente persistente em um anel">
+        <ellipse cx="210" cy="90" rx="145" ry="53" stroke="#79e1d4" stroke-width="8" fill="none"/>
+        <path d="M80 74 Q95 38 145 38" stroke="#ffc477" stroke-width="4" fill="none"/>
+        <path d="M139 29L151 38L138 47" fill="none" stroke="#ffc477" stroke-width="3"/>
+        <text x="128" y="160">I persistente</text>
+      </svg>
+    </div>
+    <div class="panel">
+      <div class="label">Efeito Meissner</div>
+      <h3>Expulsão de fluxo na transição</h3>
+      <p>Caracteriza a resposta magnética do estado supercondutor, não uma consequência automática de R = 0.</p>
+      <svg class="diagram" viewBox="0 0 420 190" role="img" aria-label="Linhas de campo contornando um supercondutor">
+        <rect x="150" y="55" width="120" height="82" rx="12" fill="#16394b" stroke="#79e1d4" stroke-width="2"/>
+        <g stroke="#83baff" stroke-width="3" fill="none"><path d="M20 35Q105 35 140 35Q120 95 140 155Q105 155 20 155"/><path d="M400 35Q315 35 280 35Q300 95 280 155Q315 155 400 155"/><path d="M20 95H128M292 95H400"/></g>
+        <text x="171" y="101">S.C.</text><text x="16" y="22" class="mutetext">B externo</text>
+      </svg>
+    </div>
+  </div>
+  <div class="callout"><p>Um condutor ideal pode manter o fluxo magnético inicial; o efeito Meissner mostra que o supercondutor é uma fase termodinâmica distinta.</p></div>
+  <div class="source">Base: Cullity & Graham, cap. 16, p. 517–519; PDF de Supercondutividade, cap. VII.</div>
+  <aside class="notes">É importante separar dois conceitos que aparecem juntos, mas não são sinônimos. Resistividade nula é uma propriedade elétrica: a corrente pode persistir sem dissipação resistiva. O efeito Meissner é uma propriedade magnética: ao entrar no estado supercondutor, o material estabelece correntes de blindagem que expulsam o fluxo magnético de seu interior, dentro dos limites do regime supercondutor. Um condutor perfeito hipotético teria resistência zero, mas não necessariamente expulsaria o campo previamente presente; ele poderia simplesmente conservar o fluxo magnético. Por isso, o efeito Meissner demonstra que a supercondutividade é uma fase termodinâmica específica, e não apenas um caso extremo de condutividade perfeita. Cullity e Graham ressaltam que a magnetização diamagnética do supercondutor está associada a correntes reais na camada superficial. Em supercondutores do tipo II, a expulsão é completa apenas abaixo do primeiro campo crítico; em campos maiores há entrada de fluxo quantizado, como veremos a seguir.</aside>
+</section>
+
+<section data-background-image="https://images.squarespace-cdn.com/content/v1/6005f53e3294c75624341398/87199c35-4d91-4bfc-ab37-ead1ef1accd0/Screenshot%2B2025-12-22%2Bat%2B9.53.46%E2%80%AFAM.png?format=2500w" data-background-size="cover">
+  <div class="eyebrow">09 · Tipos de supercondutor</div>
+  <h2>Tipo I, tipo II e o estado misto</h2>
+  <div class="grid2">
+    <div class="panel">
+      <h3>Tipo I</h3>
+      <p>Um campo crítico principal, H<sub>c</sub>. A transição entre estado supercondutor e normal ocorre de forma abrupta no caso ideal.</p>
+      <span class="pill">elementos puros</span><span class="pill">campos críticos menores</span>
+      <p class="small">Exemplos: Hg, Pb e Al.</p>
+    </div>
+    <div class="panel">
+      <h3>Tipo II</h3>
+      <p>Dois campos críticos, H<sub>c1</sub> e H<sub>c2</sub>. Entre eles, o fluxo penetra em vórtices quantizados: estado misto.</p>
+      <span class="pill">ligas e compostos</span><span class="pill">alto campo aplicado</span>
+      <p class="small">Exemplos: NbTi, Nb<sub>3</sub>Sn, MgB<sub>2</sub> e cupratos.</p>
+    </div>
+  </div>
+  <svg class="diagram" viewBox="0 0 960 210" role="img" aria-label="Comparação esquemática de fluxo magnético em supercondutores tipo I e II" style="margin-top:14px">
+    <text x="35" y="28">Tipo I</text><text x="500" y="28">Tipo II · estado misto</text>
+    <rect x="35" y="55" width="380" height="120" rx="12" fill="#153244" stroke="#79e1d4"/>
+    <rect x="500" y="55" width="420" height="120" rx="12" fill="#153244" stroke="#79e1d4"/>
+    <g stroke="#83baff" stroke-width="3" fill="none"><path d="M55 72H150M55 115H150M55 158H150M300 72H395M300 115H395M300 158H395"/></g>
+    <g fill="#071521" stroke="#ffc477" stroke-width="2"><rect x="150" y="55" width="150" height="120" rx="8"/></g>
+    <g stroke="#83baff" stroke-width="3" fill="none"><path d="M520 72H900M520 158H900M520 115H585M835 115H900"/></g>
+    <g fill="#071521" stroke="#79e1d4" stroke-width="2"><circle cx="645" cy="115" r="22"/><circle cx="725" cy="115" r="22"/><circle cx="805" cy="115" r="22"/></g>
+    <g stroke="#ffc477" stroke-width="2"><path d="M645 88V142M618 115H672M725 88V142M698 115H752M805 88V142M778 115H832"/></g>
+    <text x="173" y="123">fluxo excluído</text><text x="610" y="199" class="mutetext">vórtices de fluxo quantizado</text>
+  </svg>
+  <div class="source">Base: Cullity & Graham, cap. 16, seções 16.1–16.3.</div>
+  <aside class="notes">A classificação em tipo I e tipo II é muito útil para compreender os materiais e suas aplicações. Supercondutores do tipo I, em geral elementos puros como mercúrio, chumbo e alumínio, apresentam um campo crítico principal. Abaixo dele, o estado Meissner expulsa o fluxo; acima dele, o material passa ao estado normal. Já os supercondutores do tipo II apresentam dois campos críticos. Abaixo do primeiro, Hc1, existe o regime Meissner. Entre Hc1 e Hc2, o material permanece supercondutor, mas permite a entrada de fluxo magnético em vórtices quantizados, constituindo o estado misto. Acima de Hc2, a supercondutividade é destruída. Essa capacidade de suportar campos magnéticos muito elevados torna os materiais do tipo II essenciais para eletroímãs supercondutores de uso tecnológico. O diagrama não está em escala e representa apenas a diferença qualitativa entre exclusão de fluxo e entrada de vórtices.</aside>
+</section>
+
+<section data-background-image="https://images.squarespace-cdn.com/content/v1/6005f53e3294c75624341398/87199c35-4d91-4bfc-ab37-ead1ef1accd0/Screenshot%2B2025-12-22%2Bat%2B9.53.46%E2%80%AFAM.png?format=2500w" data-background-size="cover">
+  <div class="eyebrow">10 · Seleção de materiais</div>
+  <h2>Supercondutores: materiais e temperaturas críticas</h2>
+  <table class="table">
+    <thead><tr><th>Material</th><th>T<sub>c</sub> aprox.</th><th>Característica / uso</th></tr></thead>
+    <tbody>
+      <tr><td>Hg (mercúrio)</td><td>4,2 K</td><td>Material histórico; exige hélio líquido.</td></tr>
+      <tr><td>Pb (chumbo)</td><td>7,2 K</td><td>Supercondutor clássico; baixa temperatura crítica.</td></tr>
+      <tr><td>NbTi</td><td>9–10 K</td><td>Liga dúctil, conformável em fios multifilamentares; amplamente usada em ímãs.</td></tr>
+      <tr><td>Nb<sub>3</sub>Sn</td><td>~18 K</td><td>Suporta campos mais elevados; frágil após tratamento de reação.</td></tr>
+      <tr><td>MgB<sub>2</sub></td><td>39 K</td><td>Composto intermetálico; alternativa em aplicações de campo moderado.</td></tr>
+      <tr><td>YBa<sub>2</sub>Cu<sub>3</sub>O<sub>7−δ</sub> (YBCO)</td><td>~90–93 K</td><td>Cerâmico cuprato; pode operar com refrigeração por nitrogênio líquido.</td></tr>
+    </tbody>
+  </table>
+  <p class="tiny" style="margin-top:12px">Valores aproximados e dependentes da composição, estequiometria e condições de medida. T<sub>c</sub> não determina sozinha a utilidade: campo crítico, corrente crítica, estabilidade, custo e fabricação também importam.</p>
+  <div class="source">Base: exemplos e classes em Cullity & Graham, cap. 16; PDF de Supercondutividade, caps. VII–X. Valores de referência complementares.</div>
+  <aside class="notes">A tabela mostra por que não existe um único supercondutor ideal para todas as aplicações. Os supercondutores elementares, como mercúrio e chumbo, têm temperaturas críticas baixas e exigem refrigeração criogênica intensa. A liga nióbio-titânio, conhecida como NbTi, é um dos materiais de engenharia mais importantes: pode ser processada em fios multifilamentares e é usada em bobinas de alto campo. O Nb3Sn apresenta uma temperatura crítica e capacidade de campo superiores, mas é mecanicamente mais frágil, o que exige cuidado no projeto e na fabricação dos cabos. O diboreto de magnésio, MgB2, tem T c de aproximadamente 39 kelvins. Os cupratos, como YBCO, alcançam temperaturas críticas próximas de 90 kelvins e podem operar acima da temperatura de ebulição do nitrogênio líquido, 77 kelvins, dependendo da margem de operação. Mas T c sozinha não decide a escolha. A corrente crítica, o campo crítico, a estabilidade térmica e mecânica, a facilidade de fabricar longos condutores e o custo são igualmente decisivos.</aside>
+</section>
+
+<section data-background-image="https://s.deascuola.it/minisiti/genesis/reticoli_cristallini/images/cella3.png" data-background-size="cover">
+  <div class="eyebrow">11 · Engenharia de materiais</div>
+  <h2>O supercondutor precisa virar um condutor utilizável</h2>
+  <div class="grid3">
+    <div class="panel"><div class="label">NbTi</div><div class="card-title">Fio multifilamentar</div><p>Filamentos finos de NbTi em matriz de cobre. Boa conformabilidade e estabilidade; padrão em muitas bobinas clínicas.</p></div>
+    <div class="panel"><div class="label">Nb<sub>3</sub>Sn</div><div class="card-title">Fio composto reativo</div><p>Alta capacidade de campo, mas fragilidade após reação. O enrolamento exige projeto específico.</p></div>
+    <div class="panel"><div class="label">REBCO / YBCO</div><div class="card-title">Fita revestida</div><p>Camada supercondutora cerâmica depositada sobre substrato metálico; apropriada para campos muito altos.</p></div>
+  </div>
+  <div class="rule"></div>
+  <div class="split-list">
+    <div><b>Corrente crítica</b><span>Corrente máxima suportada sem sair do estado supercondutor nas condições definidas.</span></div>
+    <div><b>Campo crítico</b><span>Campo máximo compatível com o estado supercondutor; depende da temperatura.</span></div>
+    <div><b>Estabilidade térmica</b><span>O condutor precisa suportar perturbações sem entrar em transição resistiva descontrolada.</span></div>
+    <div><b>Proteção contra quench</b><span>Detecção e descarga segura da energia quando parte da bobina perde a supercondutividade.</span></div>
+  </div>
+  <div class="source">Complemento de engenharia; materiais e comportamento supercondutor: Cullity & Graham, cap. 16.</div>
+  <aside class="notes">Uma propriedade física extraordinária não se transforma automaticamente em um produto tecnológico. É necessário fabricar um condutor capaz de transportar corrente, suportar forças mecânicas e ser refrigerado com segurança. No NbTi, filamentos muito finos são incorporados a uma matriz de cobre. O cobre não é supercondutor na temperatura de operação, mas ajuda a estabilizar o condutor: caso ocorra uma transição local, parte da corrente pode ser desviada para a matriz. O Nb3Sn suporta campos mais elevados, mas se torna frágil após o tratamento térmico que forma a fase supercondutora. Por isso, a fabricação precisa considerar a sequência de enrolamento e reação. No caso de REBCO, família que inclui materiais baseados em YBCO, a solução usual é uma fita revestida com uma camada cerâmica supercondutora sobre substrato metálico. Além do material, o projeto precisa controlar a corrente crítica e o campo crítico. Um quench é a perda local do estado supercondutor; em bobinas grandes, a energia armazenada pode ser muito elevada. Por isso, sistemas de proteção e monitoramento são indispensáveis.</aside>
+</section>
+
+<section data-background-image="https://spectrum.ieee.org/media-library/image.jpg?coordinates=0%2C0%2C0%2C0&height=1500&id=25573786&width=2000" data-background-size="cover">
+  <div class="eyebrow">12 · Aplicação médica</div>
+  <h2>Ressonância magnética: campos estáveis e intensos</h2>
+  <div class="two-thirds">
+    <div>
+      <p class="subhead">O magneto supercondutor cria um campo estático intenso e homogêneo, base para a formação do sinal de ressonância.</p>
+      <div class="statline">
+        <div><div class="big">NbTi</div><div class="caption">material típico de bobinas clínicas</div></div>
+        <div><div class="big">4 K</div><div class="caption">ordem de grandeza da temperatura criogênica</div></div>
+        <div><div class="big">1,5–3 T</div><div class="caption">campos comuns em equipamentos clínicos</div></div>
+      </div>
+      <ul class="bullets">
+        <li>Bobinas enroladas em grande número de espiras.</li>
+        <li>Refrigeração criogênica para manter o estado supercondutor.</li>
+        <li>Correntes persistentes sustentam campo estável por longos períodos.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <div class="label">Do material ao equipamento</div>
+      <h3>Supercondutor → bobina → campo homogêneo → imagem</h3>
+      <p>O equipamento transforma as propriedades do material em um ambiente magnético controlado, essencial para excitar e detectar sinais dos núcleos atômicos do corpo.</p>
+      <p class="tiny">A ilustração mostra o conjunto magnético de um projeto de scanner de campo muito alto, não um equipamento clínico padrão.</p>
+    </div>
+  </div>
+  <div class="image-credit">Imagem: IEEE Spectrum · bobina supercondutora de scanner de pesquisa</div>
+  <div class="source">Complemento: IEEE Spectrum, “The World's Most Powerful MRI Takes Shape”.</div>
+  <aside class="notes">A ressonância magnética é uma das aplicações mais conhecidas da supercondutividade. O magneto principal precisa produzir um campo magnético intenso, estável e muito homogêneo na região em que o paciente será examinado. Em muitos equipamentos clínicos, esse campo é gerado por bobinas feitas com fios de NbTi mantidos em temperaturas criogênicas, próximas de quatro kelvins. Uma vez estabelecida a corrente persistente, o magneto pode manter o campo por períodos prolongados. A uniformidade do campo é tão importante quanto sua intensidade, pois afeta a qualidade e a precisão da imagem. A supercondutividade permite transportar correntes elevadas com perdas resistivas desprezíveis no estado de operação. Ainda assim, o sistema exige criogenia, isolamento, monitoramento e proteção elétrica. A imagem usada neste slide é uma ilustração de um magneto de pesquisa de campo muito alto, com tecnologia especial; ela não deve ser confundida com a configuração típica de um aparelho clínico comercial.</aside>
+</section>
+
+<section data-background-image="https://www.zeiss.com/content/dam/rms/reference-master/applications/materials/energy-materials/kerr-effect_axio-imager-1x1.jpg/_jcr_content/renditions/original.image_file.1024.683.1%2C347%2C1040%2C1040.file/kerr-effect_axio-imager-1x1.jpg" data-background-size="cover">
+  <div class="eyebrow">13 · Aplicações avançadas</div>
+  <h2>Onde mais a supercondutividade é decisiva?</h2>
+  <div class="grid2">
+    <div class="panel"><div class="label">Sensoriamento</div><h3>SQUID</h3><p>Dispositivo de interferência quântica supercondutora. Detecta variações magnéticas extremamente pequenas; utilizado em magnetometria e em algumas configurações de MEG.</p></div>
+    <div class="panel"><div class="label">Aceleradores</div><h3>Ímãs de alto campo</h3><p>Bobinas supercondutoras guiam e focalizam feixes de partículas. O LHC utiliza extensivamente magnetos supercondutores.</p></div>
+    <div class="panel"><div class="label">Fusão magnética</div><h3>Confinamento de plasma</h3><p>Grandes bobinas supercondutoras geram campos intensos para confinar o plasma em dispositivos como o ITER.</p></div>
+    <div class="panel"><div class="label">Energia</div><h3>Cabos e armazenamento</h3><p>Cabos de alta capacidade e armazenamento magnético de energia são promissores, mas enfrentam desafios de custo, refrigeração e confiabilidade.</p></div>
+  </div>
+  <div class="callout"><p>O valor tecnológico aparece quando a alta densidade de corrente e o campo intenso compensam a complexidade criogênica e de engenharia.</p></div>
+  <div class="source">Complemento: TME Brazil, “Supercondutividade — aplicações e perspectivas”; Cullity & Graham, cap. 16.</div>
+  <aside class="notes">Além da ressonância magnética, a supercondutividade é fundamental para sensores e grandes instalações científicas. O SQUID é um dispositivo baseado em circuitos supercondutores e junções Josephson, capaz de detectar variações magnéticas extremamente pequenas. Por isso, é utilizado em magnetometria de alta sensibilidade e em algumas aplicações de magnetoencefalografia, que investiga os campos associados à atividade cerebral. Em aceleradores como o LHC, magnetos supercondutores curvam e focalizam feixes de partículas, permitindo trajetórias controladas em grandes anéis. Em dispositivos de fusão por confinamento magnético, bobinas supercondutoras produzem campos intensos que ajudam a confinar o plasma. Também se estudam cabos de transmissão com alta capacidade de corrente e sistemas de armazenamento magnético de energia. É importante apresentar esses dois últimos como aplicações promissoras e demonstradas em projetos específicos, e não como soluções universais já disseminadas. A limitação comum é a infraestrutura de refrigeração e a necessidade de manter a estabilidade e a segurança do sistema.</aside>
+</section>
+
+<section data-background-image="https://s.deascuola.it/minisiti/genesis/reticoli_cristallini/images/cella3.png" data-background-size="cover">
+  <div class="eyebrow">14 · Cullity & Graham · Cap. 3</div>
+  <h2>Diamagnetismo e paramagnetismo</h2>
+  <div class="grid2">
+    <div class="panel">
+      <h3 class="pink">Diamagnetismo</h3>
+      <svg class="diagram" viewBox="0 0 420 150" role="img" aria-label="Momento induzido oposto ao campo">
+        <path d="M28 72H390" stroke="#83baff" stroke-width="3"/>
+        <path d="M375 62L390 72L375 82" stroke="#83baff" stroke-width="3" fill="none"/>
+        <path d="M210 45V108" stroke="#ff9eae" stroke-width="4"/>
+        <path d="M201 98L210 110L219 98" stroke="#ff9eae" stroke-width="3" fill="none"/>
+        <text x="26" y="42">H aplicado →</text><text x="226" y="116" class="mutetext">momento induzido ←</text>
+      </svg>
+      <ul class="bullets"><li>Resposta induzida contrária ao campo.</li><li>Susceptibilidade pequena e negativa.</li><li>Fraca dependência com a temperatura.</li></ul>
+      <p class="small">Exemplos: água, bismuto, cobre e materiais com camadas eletrônicas completas.</p>
+    </div>
+    <div class="panel">
+      <h3 class="accent">Paramagnetismo</h3>
+      <svg class="diagram" viewBox="0 0 420 150" role="img" aria-label="Momentos atômicos que se alinham parcialmente">
+        <g stroke="#ffc477" stroke-width="4" fill="none"><path d="M56 105L56 48M135 105L135 61M214 105L214 38M293 105L293 70M372 105L372 47"/></g>
+        <g stroke="#79e1d4" stroke-width="2" fill="none"><path d="M48 58L56 43L64 58M127 71L135 56L143 71M206 48L214 33L222 48M285 80L293 65L301 80M364 57L372 42L380 57"/></g>
+        <text x="22" y="132" class="mutetext">alinhamento parcial com H →</text>
+      </svg>
+      <ul class="bullets"><li>Átomos/íons possuem momentos permanentes.</li><li>O campo produz alinhamento parcial: χ positiva.</li><li>Agitação térmica enfraquece o alinhamento.</li></ul>
+      <p class="small">Exemplos: oxigênio molecular, alumínio e alguns sais de metais de transição e terras raras.</p>
+    </div>
+  </div>
+  <div class="source">Base: Cullity & Graham, cap. 3, seções 3.4–3.6.</div>
+  <aside class="notes">No diamagnetismo, a resposta aparece quando aplicamos um campo magnético. O campo modifica o movimento orbital dos elétrons e induz um momento que se opõe à variação aplicada. O resultado é uma susceptibilidade pequena e negativa. O Cullity observa que substâncias com camadas eletrônicas fechadas, como gases nobres, muitos compostos moleculares e sólidos iônicos como NaCl, apresentam esse comportamento. O diamagnetismo não é, em geral, muito sensível à temperatura. No paramagnetismo, por outro lado, existem momentos atômicos permanentes porque o cancelamento eletrônico é incompleto. Sem campo, esses momentos apontam em direções variadas e a magnetização resultante é aproximadamente nula. Ao aplicar um campo, parte deles tende a orientar-se na direção do campo, produzindo susceptibilidade positiva. A agitação térmica compete com essa tendência. Por isso, para muitos paramagnetos simples, a susceptibilidade diminui quando a temperatura aumenta, de acordo com a lei de Curie, ou com a lei de Curie–Weiss em uma descrição mais geral. Ao remover o campo, a magnetização macroscópica paramagnética desaparece, sem remanência típica de um ferromagneto.</aside>
+</section>
+
+<section data-background-image="https://www.zeiss.com/content/dam/rms/reference-master/applications/materials/energy-materials/kerr-effect_axio-imager-1x1.jpg/_jcr_content/renditions/original.image_file.1024.683.1%2C347%2C1040%2C1040.file/kerr-effect_axio-imager-1x1.jpg" data-background-size="cover">
+  <div class="eyebrow">15 · Cullity & Graham · Caps. 4–6</div>
+  <h2>Ferromagnetismo, antiferromagnetismo e ferrimagnetismo</h2>
+  <div class="grid3">
+    <div class="panel">
+      <h3 class="accent">Ferro</h3>
+      <svg class="diagram" viewBox="0 0 300 110"><g stroke="#79e1d4" stroke-width="4"><path d="M25 80V25M75 80V25M125 80V25M175 80V25M225 80V25M275 80V25"/></g><g fill="#79e1d4"><path d="M17 35L25 20L33 35M67 35L75 20L83 35M117 35L125 20L133 35M167 35L175 20L183 35M217 35L225 20L233 35M267 35L275 20L283 35"/></g></svg>
+      <p>Interação de troca favorece o alinhamento paralelo. Há magnetização espontânea abaixo de T<sub>c</sub>.</p>
+      <p class="small">Fe, Co e Ni; motores, geradores, sensores e ímãs.</p>
+    </div>
+    <div class="panel">
+      <h3 class="amber">Antiferro</h3>
+      <svg class="diagram" viewBox="0 0 300 110"><g stroke="#ffc477" stroke-width="4"><path d="M25 80V25M75 25V80M125 80V25M175 25V80M225 80V25M275 25V80"/></g><g fill="#ffc477"><path d="M17 35L25 20L33 35M67 70L75 85L83 70M117 35L125 20L133 35M167 70L175 85L183 70M217 35L225 20L233 35M267 70L275 85L283 70"/></g></svg>
+      <p>Sub-redes antiparalelas de magnitudes iguais: o momento resultante se compensa.</p>
+      <p class="small">MnO, NiO e Cr<sub>2</sub>O<sub>3</sub>; pesquisa em spintrônica.</p>
+    </div>
+    <div class="panel">
+      <h3 class="pink">Ferrimagnetismo</h3>
+      <svg class="diagram" viewBox="0 0 300 110"><g stroke="#ff9eae" stroke-width="4"><path d="M25 80V25M75 25V80M125 80V25M175 25V80M225 80V25M275 25V80"/></g><g fill="#ff9eae"><path d="M17 35L25 20L33 35M67 70L75 85L83 70M117 35L125 20L133 35M167 70L175 85L183 70M217 35L225 20L233 35M267 70L275 85L283 70"/></g><path d="M150 10V0" stroke="#fff" stroke-width="3"/></svg>
+      <p>Sub-redes opostas, porém desiguais: resta magnetização líquida.</p>
+      <p class="small">Fe<sub>3</sub>O<sub>4</sub> e ferritas; núcleos, antenas e ímãs cerâmicos.</p>
+    </div>
+  </div>
+  <p class="tiny">As setas representam a orientação relativa dos momentos, não os tamanhos reais nem a estrutura cristalina de cada composto.</p>
+  <div class="source">Base: Cullity & Graham, caps. 4–6; Callister, seção 20.6 (Fe<sub>3</sub>O<sub>4</sub> ferrimagnético).</div>
+  <aside class="notes">No ferromagnetismo, a interação de troca favorece o alinhamento paralelo dos momentos vizinhos. Abaixo da temperatura de Curie, existe ordem magnética espontânea, ainda que uma amostra macroscópica desmagnetizada possa ter domínios com orientações diferentes. Ferro, cobalto e níquel são exemplos clássicos. No antiferromagnetismo, a interação favorece alinhamento antiparalelo entre sub-redes. Quando os momentos das sub-redes têm magnitudes iguais, a soma vetorial se cancela e a magnetização líquida fica muito pequena. Óxidos como MnO e NiO são exemplos didáticos. Já o ferrimagnetismo também possui sub-redes antiparalelas, mas seus momentos não se compensam completamente. A magnetita, Fe3O4, é um exemplo importante; Callister a utiliza ao discutir a variação da magnetização com a temperatura. As ferritas são compostos cerâmicos relevantes em núcleos magnéticos, componentes de radiofrequência e ímãs. A distinção entre ferro, antiferro e ferri é decisiva para interpretar a magnetização observada e escolher o material adequado.</aside>
+</section>
+
+<section data-background-image="https://www.zeiss.com/content/dam/rms/reference-master/applications/materials/energy-materials/kerr-effect_axio-imager-1x1.jpg/_jcr_content/renditions/original.image_file.1024.683.1%2C347%2C1040%2C1040.file/kerr-effect_axio-imager-1x1.jpg" data-background-size="cover">
+  <div class="eyebrow">16 · Cullity & Graham · Cap. 7</div>
+  <h2>Anisotropia magnética: há direções preferenciais</h2>
+  <div class="two-thirds">
+    <div>
+      <p class="subhead">A energia necessária para magnetizar um cristal depende da direção escolhida.</p>
+      <div class="split-list">
+        <div><b>Eixo fácil</b><span>Direção de menor energia magnética; a magnetização se orienta com mais facilidade.</span></div>
+        <div><b>Eixo difícil</b><span>Direção de maior energia; exige campo maior para atingir a mesma orientação.</span></div>
+        <div><b>Origem cristalina</b><span>Acoplamento spin–órbita conecta os momentos à rede cristalina.</span></div>
+        <div><b>Outras contribuições</b><span>Forma, tensão mecânica e anisotropia induzida por processamento.</span></div>
+      </div>
+    </div>
+    <svg class="diagram" viewBox="0 0 500 360" role="img" aria-label="Eixo fácil e eixo difícil de magnetização">
+      <circle cx="250" cy="175" r="115" stroke="#547a8d" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+      <path d="M250 175L420 175" stroke="#79e1d4" stroke-width="5"/><path d="M402 163L422 175L402 187" stroke="#79e1d4" stroke-width="4" fill="none"/>
+      <path d="M250 175L250 32" stroke="#ffc477" stroke-width="5"/><path d="M238 50L250 30L262 50" stroke="#ffc477" stroke-width="4" fill="none"/>
+      <path d="M250 175L135 290" stroke="#83baff" stroke-width="2" stroke-dasharray="5 5"/>
+      <circle cx="250" cy="175" r="8" fill="#fff"/>
+      <text x="336" y="205" fill="#79e1d4">eixo fácil</text><text x="268" y="42" fill="#ffc477">eixo difícil</text>
+      <text x="80" y="322" class="mutetext">esquema ilustrativo de anisotropia uniaxial</text>
+    </svg>
+  </div>
+  <div class="callout"><p>Aplicação: a anisotropia ajuda a estabilizar a magnetização em ímãs permanentes e em elementos de armazenamento magnético.</p></div>
+  <div class="source">Base: Cullity & Graham, cap. 7, especialmente seção 7.5; cap. 14, ímãs permanentes.</div>
+  <aside class="notes">Anisotropia magnética significa que as propriedades ou a energia magnética dependem da direção em que a magnetização aponta. Em um cristal, existem direções mais favoráveis, chamadas eixos fáceis, e direções menos favoráveis, chamadas eixos difíceis. A anisotropia magnetocristalina está relacionada principalmente ao acoplamento entre spin e órbita: a orientação dos momentos fica ligada, indiretamente, à simetria da rede cristalina. Cullity ressalta que não existe uma regra simples que permita prever o eixo fácil apenas observando a direção de maior densidade atômica. Além da contribuição cristalina, a forma do corpo pode favorecer determinadas orientações por causa do campo desmagnetizante; tensões e deformações também podem modificar a anisotropia por magnetostricção. Em ímãs permanentes, uma anisotropia elevada ajuda a resistir à rotação da magnetização e contribui para a coercividade. Materiais como NdFeB, SmCo e ferritas hexagonais aproveitam essa característica. Em dispositivos de armazenamento magnético, a estabilidade da direção da magnetização é igualmente importante para preservar a informação.</aside>
+</section>
+
+<section data-background-image="https://www.chinasiliconsteel.com/Content/uploads/2023979243/20230525172502022a5c11a2db4ec3accc0ac0a121891a.jpg?size=550x0" data-background-size="cover">
+  <div class="eyebrow">17 · Callister · Seção 20.6</div>
+  <h2>Temperatura: ordem magnética sob agitação</h2>
+  <div class="two-thirds">
+    <div>
+      <p class="subhead">O aumento da temperatura intensifica as vibrações térmicas e dificulta o alinhamento dos momentos.</p>
+      <div class="panel" style="margin-top:16px">
+        <div class="label">Ferromagnéticos e ferrimagnéticos</div>
+        <h3>Temperatura de Curie · T<sub>c</sub></h3>
+        <p>A magnetização espontânea diminui com o aquecimento e desaparece na transição. Acima de T<sub>c</sub>, o material torna-se paramagnético.</p>
+      </div>
+      <div class="panel" style="margin-top:12px">
+        <div class="label">Antiferromagnéticos</div>
+        <h3>Temperatura de Néel · T<sub>N</sub></h3>
+        <p>A ordem antiparalela desaparece; acima de T<sub>N</sub>, o material também passa a ser paramagnético.</p>
+      </div>
+    </div>
+    <svg class="diagram" viewBox="0 0 520 360" role="img" aria-label="Magnetização de saturação em função da temperatura">
+      <path d="M60 35V295H475" class="axis"/>
+      <path d="M60 55C170 55 240 66 295 92C344 114 362 170 372 290" stroke="#79e1d4" stroke-width="4" fill="none"/>
+      <path d="M60 115C155 115 225 128 280 156C324 184 340 218 350 290" stroke="#ffc477" stroke-width="4" fill="none"/>
+      <path d="M370 35V295M350 35V295" class="axis dash" opacity=".5"/>
+      <text x="387" y="52">T</text><text x="70" y="24">M<tspan baseline-shift="sub">s</tspan></text>
+      <text x="335" y="320">T<tspan baseline-shift="sub">c</tspan></text><text x="307" y="342" class="mutetext">esquemático</text>
+      <text x="100" y="80" fill="#79e1d4">ferro</text><text x="100" y="145" fill="#ffc477">ferri</text>
+    </svg>
+  </div>
+  <div class="source">Base: Callister, seção 20.6, p. 751; figura 20.10 no PDF fornecido.</div>
+  <aside class="notes">Callister explica que a temperatura influencia o comportamento magnético porque o aquecimento aumenta a magnitude das vibrações térmicas dos átomos. Essas vibrações competem com as forças de acoplamento entre os momentos magnéticos. Em materiais ferromagnéticos e ferrimagnéticos, a magnetização de saturação diminui progressivamente à medida que a temperatura sobe. Quando a temperatura de Curie é atingida, a ordem espontânea desaparece e o material passa a apresentar comportamento paramagnético. Para o antiferromagnetismo, a temperatura característica recebe o nome de temperatura de Néel. Acima dela, o ordenamento antiparalelo também desaparece. O gráfico do slide é uma representação qualitativa: Callister apresenta no PDF curvas para ferro puro e magnetita, Fe3O4. O texto informa valores de Curie para ferro, cobalto, níquel e Fe3O4 de 768, 1120, 335 e 585 graus Celsius, respectivamente. Esses valores serão destacados no próximo slide para mostrar que cada material possui uma estabilidade térmica própria.</aside>
+</section>
+
+<section data-background-image="https://www.chinasiliconsteel.com/Content/uploads/2023979243/20230525172502022a5c11a2db4ec3accc0ac0a121891a.jpg?size=550x0" data-background-size="cover">
+  <div class="eyebrow">18 · Temperaturas características</div>
+  <h2>Curie e Néel: limites da ordem magnética</h2>
+  <div class="grid2">
+    <div class="panel">
+      <div class="label">Temperaturas de Curie indicadas no Callister</div>
+      <div class="statline"><div><div class="big">768 °C</div><div class="caption">Ferro (Fe)</div></div><div><div class="big">1120 °C</div><div class="caption">Cobalto (Co)</div></div></div>
+      <div class="statline"><div><div class="big">335 °C</div><div class="caption">Níquel (Ni)</div></div><div><div class="big">585 °C</div><div class="caption">Magnetita (Fe<sub>3</sub>O<sub>4</sub>)</div></div></div>
+    </div>
+    <div class="panel">
+      <div class="label">Interpretação física</div>
+      <h3>O calor desorganiza o alinhamento</h3>
+      <p>A temperatura não apaga os momentos atômicos; ela destrói a ordem coletiva que produzia magnetização espontânea ou ordenamento antiferromagnético.</p>
+      <div class="callout"><p>Acima de T<sub>c</sub> ou T<sub>N</sub>, a resposta passa a ser paramagnética.</p></div>
+    </div>
+  </div>
+  <p class="tiny">Os valores acima foram transcritos do trecho da seção 20.6 do PDF enviado; podem diferir de tabelas de referência que adotem outros critérios/valores experimentais.</p>
+  <div class="source">Base: Callister, seção 20.6, p. 751.</div>
+  <aside class="notes">Aqui estão os valores exatamente como aparecem no trecho de Callister enviado: 768 graus Celsius para o ferro, 1120 para o cobalto, 335 para o níquel e 585 para a magnetita, Fe3O4. É importante deixar claro que o livro os apresenta como exemplos de temperaturas de Curie e que, em outras compilações, podem aparecer valores diferentes, dependendo da composição, da pureza e do critério experimental. A interpretação física é mais importante do que memorizar a tabela: o momento magnético local não necessariamente desaparece ao cruzar a temperatura de Curie. O que desaparece é a ordem coletiva que fazia os momentos contribuírem para uma magnetização espontânea. Acima da transição, a agitação térmica impede o alinhamento espontâneo e o material apresenta resposta paramagnética. Da mesma forma, no antiferromagnetismo, a temperatura de Néel marca a perda da ordem antiparalela. A transição térmica é, portanto, uma propriedade fundamental para selecionar materiais em motores, sensores e ímãs expostos a temperaturas elevadas.</aside>
+</section>
+
+<section data-background-image="https://www.zeiss.com/content/dam/rms/reference-master/applications/materials/energy-materials/permanent-magnets/kerr-effect_axio-imager-1x1.jpg/_jcr_content/renditions/original.image_file.1024.683.1%2C347%2C1040%2C1040.file/kerr-effect_axio-imager-1x1.jpg" data-background-size="cover">
+  <div class="eyebrow">19 · Callister · Seção 20.7</div>
+  <h2>Domínios magnéticos: ordem local, cancelamento global</h2>
+  <div class="two-thirds">
+    <div>
+      <p class="subhead">Um ferromagneto pode estar dividido em regiões microscópicas, cada uma magnetizada até próximo da saturação.</p>
+      <ul class="bullets">
+        <li>Dentro de um domínio, os momentos estão alinhados.</li>
+        <li>Domínios vizinhos podem apontar em direções diferentes.</li>
+        <li>Paredes de domínio separam regiões de magnetização distinta.</li>
+        <li>Em uma amostra desmagnetizada, a soma vetorial pode resultar próxima de zero.</li>
+      </ul>
+      <div class="callout"><p>O campo aplicado move paredes de domínio e altera o tamanho relativo das regiões magnetizadas.</p></div>
+    </div>
+    <svg class="diagram" viewBox="0 0 520 340" role="img" aria-label="Domínios com diferentes orientações">
+      <rect x="25" y="25" width="470" height="280" rx="14" fill="#102a3a" stroke="#6e91a0"/>
+      <path d="M25 25L175 25L175 305L25 305Z" fill="#143c4c"/><path d="M175 25L340 25L340 305L175 305Z" fill="#1a3148"/><path d="M340 25L495 25L495 305L340 305Z" fill="#214353"/>
+      <path d="M175 25Q158 100 175 165Q192 240 175 305M340 25Q355 90 340 165Q325 245 340 305" stroke="#ffc477" stroke-width="3" fill="none" stroke-dasharray="5 4"/>
+      <g stroke="#79e1d4" stroke-width="4"><path d="M65 110V50M110 110V50M65 50L65 42M110 50L110 42"/></g>
+      <g stroke="#ffc477" stroke-width="4"><path d="M220 50V110M270 50V110M220 110L220 118M270 110L270 118"/></g>
+      <g stroke="#83baff" stroke-width="4"><path d="M390 110V50M440 110V50M390 50L390 42M440 50L440 42"/></g>
+      <g stroke="#79e1d4" stroke-width="4"><path d="M65 240V180M110 240V180"/></g>
+      <g stroke="#ffc477" stroke-width="4"><path d="M220 180V240M270 180V240"/></g>
+      <g stroke="#83baff" stroke-width="4"><path d="M390 240V180M440 240V180"/></g>
+      <text x="55" y="285">domínio A</text><text x="208" y="285">domínio B</text><text x="378" y="285">domínio C</text>
+    </svg>
+  </div>
+  <div class="image-credit">Imagem de fundo: micrografia Kerr de domínios em ímã NdFeB · ZEISS</div>
+  <div class="source">Base: Callister, seção 20.7, pp. 751–754; figura 20.11–20.13.</div>
+  <aside class="notes">Callister descreve que materiais ferromagnéticos e ferrimagnéticos abaixo da temperatura de Curie são compostos por regiões chamadas domínios. Dentro de cada domínio, os momentos de dipolo estão alinhados mutuamente e a região apresenta magnetização próxima da saturação. O que muda de um domínio para outro é a direção dessa magnetização. As regiões são separadas por paredes ou contornos de domínio, nas quais a orientação dos momentos varia gradualmente. Em uma amostra macroscópica desmagnetizada, as diferentes direções podem se compensar por soma vetorial, fazendo a magnetização resultante ser aproximadamente nula, embora cada domínio esteja magnetizado. Quando aplicamos um campo externo, os domínios favoravelmente orientados crescem à custa dos menos favoráveis, por movimento das paredes. Com campos maiores, ocorre rotação da magnetização até se aproximar da saturação. A imagem de fundo, obtida por microscopia Kerr, evidencia que os domínios são estruturas reais observáveis por técnicas especializadas. O desenho sobreposto simplifica a organização para fins didáticos e não reproduz a micrografia.</aside>
+</section>
+
+<section data-background-image="https://www.chinasiliconsteel.com/Content/uploads/2023979243/20230525172502022a5c11a2db4ec3accc0ac0a121891a.jpg?size=550x0" data-background-size="cover">
+  <div class="eyebrow">20 · Callister · Seção 20.7</div>
+  <h2>Histerese: o material guarda a história do campo</h2>
+  <div class="two-thirds">
+    <div>
+      <p class="subhead">A resposta B–H não percorre o mesmo caminho quando o campo é aumentado e depois invertido.</p>
+      <ul class="bullets">
+        <li><strong>Saturação:</strong> os domínios estão praticamente alinhados.</li>
+        <li><strong>Remanência (B<sub>r</sub>):</strong> fluxo residual quando H volta a zero.</li>
+        <li><strong>Coercividade (H<sub>c</sub>):</strong> campo inverso necessário para levar B a zero.</li>
+        <li><strong>Área do ciclo:</strong> energia dissipada por ciclo e por volume.</li>
+      </ul>
+    </div>
+    <svg class="diagram" viewBox="0 0 560 410" role="img" aria-label="Laço de histerese B-H com saturação, remanência e coercividade">
+      <path d="M48 204H520M280 365V28" class="axis"/>
+      <text x="512" y="230">H</text><text x="292" y="28">B</text><text x="22" y="211">0</text>
+      <path d="M85 75C115 70 136 88 165 125C194 162 218 175 280 175C342 175 366 162 395 125C424 88 445 70 475 75" stroke="#79e1d4" stroke-width="4" fill="none"/>
+      <path d="M475 75C445 80 424 96 395 130C366 164 342 236 280 236C218 236 194 244 165 279C136 313 115 330 85 333" stroke="#79e1d4" stroke-width="4" fill="none"/>
+      <path d="M85 333C115 328 136 310 165 276C194 242 218 236 280 236C342 236 366 244 395 278C424 312 445 330 475 333" stroke="#ffc477" stroke-width="2" fill="none" opacity=".8"/>
+      <path d="M280 175V204M280 236V204M165 204V175M395 204V236" stroke="#ffc477" stroke-width="2" stroke-dasharray="5 5"/>
+      <path d="M165 175H280M280 236H395" stroke="#83baff" stroke-width="2" stroke-dasharray="5 5"/>
+      <text x="296" y="168" fill="#ffc477">+Bᵣ</text><text x="296" y="255" fill="#ffc477">−Bᵣ</text>
+      <text x="135" y="225" fill="#83baff">−Hc</text><text x="392" y="225" fill="#83baff">+Hc</text>
+      <text x="80" y="55">−saturação</text><text x="385" y="55">+saturação</text>
+    </svg>
+  </div>
+  <div class="source">Base: Callister, seção 20.7, pp. 752–754; figuras 20.13–20.15.</div>
+  <aside class="notes">A histerese é a defasagem entre a resposta magnética do material e o campo aplicado. Quando começamos a aumentar H em uma amostra inicialmente desmagnetizada, os domínios favoráveis crescem e a magnetização aumenta até atingir a saturação. Se o campo é reduzido, a curva não retorna pela mesma trajetória. Quando H chega a zero, ainda permanece uma densidade de fluxo magnético: essa é a remanência, indicada por Br. Para reduzir B a zero, é necessário aplicar um campo no sentido oposto; a magnitude desse campo é chamada coercividade, Hc. Ao continuar aumentando o campo inverso, a amostra atinge saturação na direção oposta. Invertendo novamente o campo, completa-se o ciclo de histerese. A explicação microscópica envolve a dificuldade de mover as paredes de domínio: defeitos, inclusões, tensões e outras barreiras fazem com que a estrutura não acompanhe instantaneamente a inversão do campo. A área do ciclo representa a energia dissipada por unidade de volume em cada ciclo de magnetização. O gráfico é esquemático e não corresponde a dados experimentais de um material específico.</aside>
+</section>
+
+<section data-background-image="https://www.chinasiliconsteel.com/Content/uploads/2023979243/20230525172502022a5c11a2db4ec3accc0ac0a121891a.jpg?size=550x0" data-background-size="cover">
+  <div class="eyebrow">21 · Seleção magnética</div>
+  <h2>Materiais macios e duros: escolher pela curva</h2>
+  <div class="grid2">
+    <div class="panel">
+      <h3 class="accent">Magneticamente macios</h3>
+      <p>Baixa coercividade, alta permeabilidade e ciclo estreito. Magnetizam e desmagnetizam com facilidade.</p>
+      <div class="statline"><div><div class="big">H<sub>c</sub> baixo</div><div class="caption">campo inverso menor</div></div></div>
+      <ul class="bullets"><li>Aço elétrico silicioso laminado: núcleos de transformadores e motores.</li><li>Ferritas macias: núcleos de alta frequência e indutores.</li><li>Permalloy: blindagem e componentes de alta permeabilidade.</li></ul>
+    </div>
+    <div class="panel">
+      <h3 class="amber">Magneticamente duros</h3>
+      <p>Alta remanência e coercividade. Mantêm a magnetização mesmo após retirar o campo externo.</p>
+      <div class="statline"><div><div class="big">H<sub>c</sub> alto</div><div class="caption">resistência à desmagnetização</div></div></div>
+      <ul class="bullets"><li>NdFeB: motores compactos, alto-falantes e atuadores.</li><li>SmCo: ímãs permanentes para temperaturas mais elevadas.</li><li>Ferritas duras e AlNiCo: ímãs econômicos e aplicações específicas.</li></ul>
+    </div>
+  </div>
+  <div class="callout"><p>Maciez magnética reduz perdas em campos alternados; dureza magnética preserva a magnetização em ímãs permanentes.</p></div>
+  <div class="source">Base: Cullity & Graham, caps. 13–14; Callister, seção 20.7.</div>
+  <aside class="notes">A curva de histerese permite comparar materiais e escolher aquele que melhor atende a uma aplicação. Materiais magneticamente macios apresentam baixa coercividade e ciclo estreito. Eles são fáceis de magnetizar e desmagnetizar, o que é desejável em núcleos submetidos a campos alternados, como transformadores, motores e indutores. O aço elétrico silicioso é empregado em núcleos laminados; as lâminas reduzem correntes parasitas e a composição contribui para controlar as perdas. Ferritas macias são úteis em núcleos de alta frequência, e ligas como permalloy podem oferecer alta permeabilidade. Materiais magneticamente duros, por outro lado, apresentam coercividade e remanência elevadas. Eles precisam resistir à desmagnetização para funcionar como ímãs permanentes. NdFeB oferece alto produto energético e permite dispositivos compactos; SmCo é interessante em aplicações de temperatura mais elevada; ferritas duras e AlNiCo continuam relevantes em aplicações nas quais custo, estabilidade ou temperatura definem a escolha. A decisão de engenharia considera também corrosão, fragilidade, custo e temperatura máxima de operação.</aside>
+</section>
+
+<section data-background-image="https://images.squarespace-cdn.com/content/v1/6005f53e3294c75624341398/87199c35-4d91-4bfc-ab37-ead1ef1accd0/Screenshot%2B2025-12-22%2Bat%2B9.53.46%E2%80%AFAM.png?format=2500w" data-background-size="cover">
+  <div class="eyebrow">22 · Síntese</div>
+  <h2>Do momento atômico à tecnologia</h2>
+  <div class="flow" style="margin-top:24px">
+    <div class="step"><div class="label">Escala atômica</div><h3>Spin e órbita</h3><p class="small">Origem dos momentos</p></div><div class="arrow">→</div>
+    <div class="step"><div class="label">Escala coletiva</div><h3>Interações</h3><p class="small">Dia, para, ferro e antiferro</p></div><div class="arrow">→</div>
+    <div class="step"><div class="label">Resposta do sólido</div><h3>Domínios e histerese</h3><p class="small">Memória magnética e perdas</p></div><div class="arrow">→</div>
+    <div class="step"><div class="label">Fronteira quântica</div><h3>Supercondutividade</h3><p class="small">Correntes sem dissipação resistiva</p></div>
+  </div>
+  <div class="grid3" style="margin-top:27px">
+    <div class="panel"><div class="label">Energia</div><p>Transformadores e motores exigem materiais macios e perdas controladas.</p></div>
+    <div class="panel"><div class="label">Dispositivos</div><p>Ímãs duros e anisotropia sustentam motores compactos, sensores e armazenamento.</p></div>
+    <div class="panel"><div class="label">Campos extremos</div><p>Supercondutores viabilizam magnetos intensos, SQUIDs e grandes instalações científicas.</p></div>
+  </div>
+  <div class="source">Síntese dos três materiais-base e das aplicações complementares citadas.</div>
+  <aside class="notes">Podemos fechar retomando o caminho da apresentação. O magnetismo começa na escala eletrônica, com os momentos associados ao spin e ao movimento orbital. Em sólidos, esses momentos interagem e se organizam de maneiras diferentes, produzindo diamagnetismo, paramagnetismo, ferromagnetismo e antiferromagnetismo. A estrutura cristalina, a temperatura, as paredes de domínio e a anisotropia determinam como o material responde ao campo e se consegue preservar uma magnetização. A curva de histerese conecta a física microscópica à engenharia: materiais macios são escolhidos para reduzir perdas em campos alternados, enquanto materiais duros são escolhidos para manter magnetização permanente. A supercondutividade acrescenta outro fenômeno quântico coletivo, no qual pares de Cooper e coerência macroscópica permitem resistividade nula e uma resposta magnética característica. Em aplicações, isso torna possíveis ímãs intensos e estáveis, sensores muito sensíveis e instalações de pesquisa. A mensagem central é que o desempenho tecnológico depende de entender a relação entre estrutura, interações, temperatura e propriedades magnéticas.</aside>
+</section>
+
+<section data-background-color="#071521" data-background-image="https://s.deascuola.it/minisiti/genesis/reticoli_cristallini/images/cella3.png" data-background-size="cover">
+  <div class="eyebrow">23 · Fontes e referências</div>
+  <h2>Referências bibliográficas</h2>
+  <ol class="reference-list">
+    <li><strong>CALLISTER, William D.; RETHWISCH, David G.</strong> Excerto fornecido: seção 20.6, “Influência da temperatura sobre o comportamento magnético”, e seção 20.7, “Domínios e histereses”, pp. impressas 751–754. Base para temperaturas de Curie e Néel, domínios, saturação, remanência e coercividade.</li>
+    <li><strong>CULLITY, B. D.; GRAHAM, C. D.</strong> <em>Introduction to Magnetic Materials</em>. 2. ed. IEEE Press, 2009. Excerto fornecido: capítulos 3–7 e 13–16. Base para momentos eletrônicos, dia/paramagnetismo, ferro/antiferromagnetismo, anisotropia, materiais magnéticos macios/duros e supercondutividade.</li>
+    <li><strong>PDF de Supercondutividade fornecido.</strong> Capítulos VII–X. Base para interação elétron–rede, fônons, pares de Cooper, teoria BCS e propriedades do estado supercondutor.</li>
+    <li><strong>Complementação externa:</strong> <a href="https://sciencedemonstrations.fas.harvard.edu/presentations/meissner-effect" target="_blank" rel="noreferrer">Harvard Natural Sciences — Meissner Effect</a>; <a href="https://spectrum.ieee.org/the-worlds-most-powerful-mri-takes-shape" target="_blank" rel="noreferrer">IEEE Spectrum — MRI supercondutor</a>; <a href="https://www.tme.com/br/pt/news/library-articles/page/78582/supercondutividade-aplicacoes-e-perspectivas/" target="_blank" rel="noreferrer">TME Brazil — aplicações e perspectivas</a>.</li>
+  </ol>
+  <div class="rule"></div>
+  <p class="tiny">Conteúdo conceitual dos slides fundamentado prioritariamente nos três PDFs enviados. Aplicações, exemplos de engenharia e imagens foram complementados por fontes externas e identificados como tais. Diagramas de BCS, momentos, domínios, Meissner e histerese são esquemas autorais para fins didáticos.</p>
+  <div class="source">Imagens e créditos de uso: consulte README.md no repositório.</div>
+  <aside class="notes">As referências principais desta apresentação são os três materiais fornecidos. O trecho de Callister corresponde às seções 20.6 e 20.7, nas páginas impressas 751 a 754, e sustenta a discussão sobre influência da temperatura, temperaturas de Curie e Néel, domínios e histerese. Cullity e Graham fornecem a fundamentação dos momentos magnéticos eletrônicos, dos diferentes tipos de ordenamento, da anisotropia e dos materiais magnéticos macios e duros; o PDF enviado contém os capítulos 3 a 7 e 13 a 16 da segunda edição. O PDF de Supercondutividade, capítulos VII a X, fundamenta a explicação da interação elétron–rede, dos fônons, dos pares de Cooper e da teoria BCS. As fontes externas foram usadas para complementar exemplos de aplicações, especialmente a demonstração do efeito Meissner, a aplicação em magnetos para ressonância magnética e aplicações tecnológicas adicionais. As imagens fotográficas possuem créditos listados no README. Os diagramas vetoriais apresentados ao longo dos slides foram reconstruídos para fins didáticos e não são reproduções das figuras dos livros.</aside>
+</section>
+
+</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+<script>
+  Reveal.initialize({
+    width: 1440,
+    height: 810,
+    margin: 0.035,
+    minScale: 0.45,
+    maxScale: 1.35,
+    controls: true,
+    progress: true,
+    slideNumber: "c/t",
+    hash: true,
+    history: true,
+    center: false,
+    transition: "fade",
+    backgroundTransition: "fade",
+    controlsTutorial: true,
+    plugins: [ RevealNotes ]
+  });
+</script>
+</body>
+</html>
