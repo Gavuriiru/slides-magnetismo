@@ -57,7 +57,7 @@ Fontes consultadas para exemplos de aplicações e explicações complementares:
 
 As imagens abaixo são carregadas diretamente dos sites de origem; não foram copiadas para este repositório:
 
-- **Demonstração de levitação de supercondutor:** [Michele Gargiulo — The Floating Magnet Explained](https://www.michelegargiulo.com/blog/floating-magnet-levitation). A imagem da demonstração mostra YBCO resfriado com nitrogênio líquido.
+- **Slide 01 — Demonstração de levitação de supercondutor:** [Ainur physicist — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Magnet_levitating_on_top_of_superconductor_cooled_by_liquid_nitrogen.jpg), 4.048 × 3.036 px, CC BY 4.0.
 - **Rede cristalina cúbica:** [DeA Scuola — Reticoli cristallini](https://s.deascuola.it/minisiti/genesis/reticoli_cristallini/index.html).
 - **Magneto supercondutor de ressonância magnética:** [IEEE Spectrum](https://spectrum.ieee.org/the-worlds-most-powerful-mri-takes-shape).
 - **Micrografia de domínios magnéticos:** [ZEISS — Magnetic Domains](https://www.zeiss.com/microscopy/us/applications/materials-science/energy-materials/permanent-magnets.html).
@@ -70,8 +70,8 @@ As imagens são usadas como fundos ilustrativos e mantêm seus créditos nos res
 
 Os 25 slides usam agora **25 imagens de fundo distintas**, com endereços diretos para os arquivos originais (parâmetro de largura solicitado de até 2.400 px, quando disponível). As páginas abaixo identificam autoria, origem e licença de cada arquivo. A imagem é escurecida por uma sobreposição em gradiente para manter o texto legível, sem ocultar a fotografia.
 
-- Slide 01 — [Magnet levitating on top of superconductor cooled by liquid nitrogen](https://commons.wikimedia.org/wiki/File:Magnet_levitating_on_top_of_superconductor_cooled_by_liquid_nitrogen.jpg)
-- Slide 02 — [Rotação spin](https://commons.wikimedia.org/wiki/File:Rotação_spin.svg)
+- Slide 01 — [Magnet levitating on top of superconductor cooled by liquid nitrogen](https://commons.wikimedia.org/wiki/File:Magnet_levitating_on_top_of_superconductor_cooled_by_liquid_nitrogen.jpg) — 4.048 × 3.036 px
+- Slide 02 — [Visualisation magnetic field](https://commons.wikimedia.org/wiki/File:Visualisation_magnetic_field.jpg) — 4.160 × 3.120 px
 - Slide 03 — [Crystal lattice composition](https://commons.wikimedia.org/wiki/File:Crystal_lattice_composition.png)
 - Slide 04 — [Types of Magnetism](https://commons.wikimedia.org/wiki/File:Types_of_Magnetism.jpg)
 - Slide 05 — [Superconducting magnet cutaway 2](https://commons.wikimedia.org/wiki/File:Superconducting_magnet_cutaway_2.jpg)
@@ -86,7 +86,7 @@ Os 25 slides usam agora **25 imagens de fundo distintas**, com endereços direto
 - Slide 14 — [MRI Scanner](https://commons.wikimedia.org/wiki/File:MRI_Scanner.jpg)
 - Slide 15 — [Accélérateur de science](https://commons.wikimedia.org/wiki/File:Accélérateur_de_science.jpg)
 - Slide 16 — [Diamagnetism levitation simple experiment](https://commons.wikimedia.org/wiki/File:Diamagnetism_levitation_simple_experiment.jpg)
-- Slide 17 — [Ferromagnetic domains in spiral pattern for Fe60Al40](https://commons.wikimedia.org/wiki/File:Ferromagnetic_domains_in_spiral_pattern_for_Fe60Al40.jpg)
+- Slide 17 — [Magnetic domains of grain oriented silicon or electrical steel 2](https://commons.wikimedia.org/wiki/File:Magnetic_domains_of_grain_oriented_silicon_or_electrical_steel_2.png) — 2.048 × 1.272 px
 - Slide 18 — [Magnetic domains of grain oriented silicon or electrical steel](https://commons.wikimedia.org/wiki/File:Magnetic_domains_of_grain_oriented_silicon_or_electrical_steel.png)
 - Slide 19 — [Liquid oxygen in a magnet](https://commons.wikimedia.org/wiki/File:Liquid_oxygen_in_a_magnet.jpg)
 - Slide 20 — [Curie temp1](https://commons.wikimedia.org/wiki/File:Curie_temp1.PNG)
