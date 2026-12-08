@@ -578,17 +578,51 @@
         <li><strong>Área do ciclo:</strong> energia dissipada por ciclo e por volume.</li>
       </ul>
     </div>
-    <svg class="diagram" viewBox="0 0 560 410" role="img" aria-label="Laço de histerese B-H com saturação, remanência e coercividade">
-      <path d="M48 204H520M280 365V28" class="axis"/>
-      <text x="512" y="230">H</text><text x="292" y="28">B</text><text x="22" y="211">0</text>
-      <path d="M85 75C115 70 136 88 165 125C194 162 218 175 280 175C342 175 366 162 395 125C424 88 445 70 475 75" stroke="#79e1d4" stroke-width="4" fill="none"/>
-      <path d="M475 75C445 80 424 96 395 130C366 164 342 236 280 236C218 236 194 244 165 279C136 313 115 330 85 333" stroke="#79e1d4" stroke-width="4" fill="none"/>
-      <path d="M85 333C115 328 136 310 165 276C194 242 218 236 280 236C342 236 366 244 395 278C424 312 445 330 475 333" stroke="#ffc477" stroke-width="2" fill="none" opacity=".8"/>
-      <path d="M280 175V204M280 236V204M165 204V175M395 204V236" stroke="#ffc477" stroke-width="2" stroke-dasharray="5 5"/>
-      <path d="M165 175H280M280 236H395" stroke="#83baff" stroke-width="2" stroke-dasharray="5 5"/>
-      <text x="296" y="168" fill="#ffc477">+Bᵣ</text><text x="296" y="255" fill="#ffc477">−Bᵣ</text>
-      <text x="135" y="225" fill="#83baff">−Hc</text><text x="392" y="225" fill="#83baff">+Hc</text>
-      <text x="80" y="55">−saturação</text><text x="385" y="55">+saturação</text>
+    <svg class="diagram" viewBox="0 0 560 410" role="img" aria-label="Laço de histerese magnética B-H com saturação, remanência e coercividade">
+      <defs>
+        <marker id="bh-axis-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#b8cbd3"/></marker>
+        <marker id="bh-loop-arrow" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7" fill="#83baff"/></marker>
+      </defs>
+      <!-- Eixos -->
+      <path d="M38 205H526M280 376V26" class="axis" marker-end="url(#bh-axis-arrow)"/>
+      <text x="530" y="218">H</text>
+      <text x="294" y="30">B</text>
+      <text x="264" y="224" class="mutetext">0</text>
+
+      <!-- Limites de saturação -->
+      <path d="M280 70H505M55 340H280" stroke="#9fb4be" stroke-width="1.6" stroke-dasharray="6 6" opacity=".72" fill="none"/>
+      <circle cx="280" cy="70" r="4.5" fill="#83baff"/>
+      <circle cx="280" cy="340" r="4.5" fill="#83baff"/>
+      <text x="226" y="64" fill="#83baff">+Bₛ</text>
+      <text x="226" y="360" fill="#83baff">−Bₛ</text>
+
+      <!-- Laço fechado: ramo superior de retorno e ramo inferior de subida -->
+      <path d="M505 70
+               C425 70 385 82 355 112
+               C325 142 260 185 195 205
+               C145 220 145 305 55 340
+               C145 340 190 330 238 292
+               C285 254 310 218 365 205
+               C425 188 420 70 505 70"
+            stroke="#83baff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+      <!-- Setas indicam o sentido de percurso do ciclo -->
+      <path d="M389 91C375 96 363 104 350 116" stroke="#83baff" stroke-width="4" fill="none" marker-end="url(#bh-loop-arrow)"/>
+      <path d="M143 280C135 293 128 306 116 318" stroke="#83baff" stroke-width="4" fill="none" marker-end="url(#bh-loop-arrow)"/>
+      <path d="M139 340C158 339 174 336 190 330" stroke="#83baff" stroke-width="4" fill="none" marker-end="url(#bh-loop-arrow)"/>
+      <path d="M371 201C379 188 384 174 386 158" stroke="#83baff" stroke-width="4" fill="none" marker-end="url(#bh-loop-arrow)"/>
+
+      <!-- Remanência: B quando H = 0 -->
+      <circle cx="280" cy="177" r="6" fill="#83baff"/>
+      <circle cx="280" cy="260" r="6" fill="#83baff"/>
+      <text x="220" y="169" fill="#edc58e">+Bᵣ</text>
+      <text x="220" y="281" fill="#edc58e">−Bᵣ</text>
+
+      <!-- Coercividade: H quando B = 0 -->
+      <circle cx="195" cy="205" r="6" fill="#83baff"/>
+      <circle cx="365" cy="205" r="6" fill="#83baff"/>
+      <text x="126" y="231" fill="#edc58e">−H꜀</text>
+      <text x="372" y="231" fill="#edc58e">+H꜀</text>
     </svg>
   </div>
   <div class="source">Base: Callister, seção 20.7, pp. 752–754; figuras 20.13–20.15.</div>
