@@ -255,7 +255,7 @@
 
 
   <style id="targeted-background-visibility-fixes">
-    /* Ajustes de visibilidade para os slides 1, 2 e 17 (capa = índice 0). */
+    /* Ajustes de visibilidade para as imagens dos slides de campo magnético, spin e anisotropia. */
     .reveal .backgrounds .slide-background:nth-child(2):after{
       background:linear-gradient(100deg,rgba(3,10,19,.66) 0%,rgba(4,13,23,.42) 50%,rgba(4,13,23,.24) 100%),
                  linear-gradient(0deg,rgba(3,10,18,.18),transparent 58%);
@@ -264,7 +264,7 @@
       background:linear-gradient(100deg,rgba(3,10,19,.82) 0%,rgba(4,13,23,.62) 50%,rgba(4,13,23,.38) 100%),
                  linear-gradient(0deg,rgba(3,10,18,.22),transparent 58%);
     }
-    .reveal .backgrounds .slide-background:nth-child(18):after{
+    .reveal .backgrounds .slide-background:nth-child(7):after{
       background:linear-gradient(100deg,rgba(3,10,19,.75) 0%,rgba(4,13,23,.50) 50%,rgba(4,13,23,.28) 100%),
                  linear-gradient(0deg,rgba(3,10,18,.18),transparent 58%);
     }
@@ -359,8 +359,233 @@
   <aside class="notes">Podemos organizar aqui cinco comportamentos magnéticos importantes. No diamagnetismo, o campo aplicado induz uma resposta que se opõe a ele; por isso, a susceptibilidade magnética é negativa. No paramagnetismo, os átomos ou íons possuem momentos magnéticos permanentes, mas, na ausência de campo, suas orientações ficam desordenadas. Quando aplicamos um campo, ocorre um alinhamento parcial a favor dele, produzindo susceptibilidade positiva. No ferromagnetismo, a interação entre os momentos favorece o alinhamento paralelo e pode produzir magnetização espontânea, mesmo sem campo externo. No antiferromagnetismo, os momentos se organizam em sub-redes antiparalelas com magnitudes iguais ou muito próximas; assim, uma sub-rede compensa a outra e a magnetização líquida é nula ou muito pequena. No ferrimagnetismo, também existem sub-redes antiparalelas, mas as contribuições têm magnitudes diferentes. O cancelamento é incompleto e sobra uma magnetização resultante. A magnetita, Fe3O4, é um exemplo clássico de material ferrimagnético. Portanto, ferrimagnetismo não é sinônimo de ferromagnetismo: ambos podem apresentar magnetização espontânea, mas a organização microscópica dos momentos é distinta. Nas próximas partes, veremos como esses comportamentos se relacionam à temperatura, aos domínios e à escolha dos materiais.</aside>
 </section>
 
+<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Diamagnetism_levitation_simple_experiment.jpg?width=2400" data-background-size="cover">
+  <div class="eyebrow">04 · Cullity & Graham · Cap. 3</div>
+  <h2>Diamagnetismo e paramagnetismo</h2>
+  <div class="grid2">
+    <div class="panel">
+      <h3 class="pink">Diamagnetismo</h3>
+      <svg class="diagram" viewBox="0 0 420 150" role="img" aria-label="Momento induzido oposto ao campo">
+        <path d="M28 72H390" stroke="#83baff" stroke-width="3"/>
+        <path d="M375 62L390 72L375 82" stroke="#83baff" stroke-width="3" fill="none"/>
+        <path d="M210 45V108" stroke="#ff9eae" stroke-width="4"/>
+        <path d="M201 98L210 110L219 98" stroke="#ff9eae" stroke-width="3" fill="none"/>
+        <text x="26" y="42">H aplicado →</text><text x="226" y="116" class="mutetext">momento induzido ←</text>
+      </svg>
+      <ul class="bullets"><li>Resposta induzida contrária ao campo.</li><li>Susceptibilidade pequena e negativa.</li><li>Fraca dependência com a temperatura.</li></ul>
+      <p class="small">Exemplos: água, bismuto, cobre e materiais com camadas eletrônicas completas.</p>
+    </div>
+    <div class="panel">
+      <h3 class="accent">Paramagnetismo</h3>
+      <svg class="diagram" viewBox="0 0 420 150" role="img" aria-label="Momentos atômicos que se alinham parcialmente">
+        <g stroke="#ffc477" stroke-width="4" fill="none"><path d="M56 105L56 48M135 105L135 61M214 105L214 38M293 105L293 70M372 105L372 47"/></g>
+        <g stroke="#79e1d4" stroke-width="2" fill="none"><path d="M48 58L56 43L64 58M127 71L135 56L143 71M206 48L214 33L222 48M285 80L293 65L301 80M364 57L372 42L380 57"/></g>
+        <text x="22" y="132" class="mutetext">alinhamento parcial com H →</text>
+      </svg>
+      <ul class="bullets"><li>Átomos/íons possuem momentos permanentes.</li><li>O campo produz alinhamento parcial: χ positiva.</li><li>Agitação térmica enfraquece o alinhamento.</li></ul>
+      <p class="small">Exemplos: oxigênio molecular, alumínio e alguns sais de metais de transição e terras raras.</p>
+    </div>
+  </div>
+  <div class="source">Base: Cullity & Graham, cap. 3, seções 3.4–3.6.</div>
+  <aside class="notes">No diamagnetismo, a resposta aparece quando aplicamos um campo magnético. O campo modifica o movimento orbital dos elétrons e induz um momento que se opõe à variação aplicada. O resultado é uma susceptibilidade pequena e negativa. O Cullity observa que substâncias com camadas eletrônicas fechadas, como gases nobres, muitos compostos moleculares e sólidos iônicos como NaCl, apresentam esse comportamento. O diamagnetismo não é, em geral, muito sensível à temperatura. No paramagnetismo, por outro lado, existem momentos atômicos permanentes porque o cancelamento eletrônico é incompleto. Sem campo, esses momentos apontam em direções variadas e a magnetização resultante é aproximadamente nula. Ao aplicar um campo, parte deles tende a orientar-se na direção do campo, produzindo susceptibilidade positiva. A agitação térmica compete com essa tendência. Por isso, para muitos paramagnetos simples, a susceptibilidade diminui quando a temperatura aumenta, de acordo com a lei de Curie, ou com a lei de Curie–Weiss em uma descrição mais geral. Ao remover o campo, a magnetização macroscópica paramagnética desaparece, sem remanência típica de um ferromagneto.</aside>
+</section>
+
+<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Ferromagnetic_domains_in_spiral_pattern_for_Fe60Al40.jpg?width=2400" data-background-size="cover">
+  <div class="eyebrow">05 · Cullity & Graham · Caps. 4–6</div>
+  <h2>Ferromagnetismo, antiferromagnetismo e ferrimagnetismo</h2>
+  <div class="grid3">
+    <div class="panel">
+      <h3 class="accent">Ferro</h3>
+      <svg class="diagram" viewBox="0 0 300 110"><g stroke="#79e1d4" stroke-width="4"><path d="M25 80V25M75 80V25M125 80V25M175 80V25M225 80V25M275 80V25"/></g><g fill="#79e1d4"><path d="M17 35L25 20L33 35M67 35L75 20L83 35M117 35L125 20L133 35M167 35L175 20L183 35M217 35L225 20L233 35M267 35L275 20L283 35"/></g></svg>
+      <p>Interação de troca favorece o alinhamento paralelo. Há magnetização espontânea abaixo de T<sub>c</sub>.</p>
+      <p class="small">Fe, Co e Ni; motores, geradores, sensores e ímãs.</p>
+    </div>
+    <div class="panel">
+      <h3 class="amber">Antiferro</h3>
+      <svg class="diagram" viewBox="0 0 300 110"><g stroke="#ffc477" stroke-width="4"><path d="M25 80V25M75 25V80M125 80V25M175 25V80M225 80V25M275 25V80"/></g><g fill="#ffc477"><path d="M17 35L25 20L33 35M67 70L75 85L83 70M117 35L125 20L133 35M167 70L175 85L183 70M217 35L225 20L233 35M267 70L275 85L283 70"/></g></svg>
+      <p>Sub-redes antiparalelas de magnitudes iguais: o momento resultante se compensa.</p>
+      <p class="small">MnO, NiO e Cr<sub>2</sub>O<sub>3</sub>; pesquisa em spintrônica.</p>
+    </div>
+    <div class="panel">
+      <h3 class="pink">Ferrimagnetismo</h3>
+      <svg class="diagram" viewBox="0 0 300 110"><g stroke="#ff9eae" stroke-width="4"><path d="M25 80V25M75 25V80M125 80V25M175 25V80M225 80V25M275 25V80"/></g><g fill="#ff9eae"><path d="M17 35L25 20L33 35M67 70L75 85L83 70M117 35L125 20L133 35M167 70L175 85L183 70M217 35L225 20L233 35M267 70L275 85L283 70"/></g><path d="M150 10V0" stroke="#fff" stroke-width="3"/></svg>
+      <p>Sub-redes opostas, porém desiguais: resta magnetização líquida.</p>
+      <p class="small">Fe<sub>3</sub>O<sub>4</sub> e ferritas; núcleos, antenas e ímãs cerâmicos.</p>
+    </div>
+  </div>
+  <p class="tiny">As setas representam a orientação relativa dos momentos, não os tamanhos reais nem a estrutura cristalina de cada composto.</p>
+  
+  <div class="source">Base: Cullity & Graham, caps. 4–6; Callister, seção 20.6 (Fe<sub>3</sub>O<sub>4</sub> ferrimagnético).</div>
+  <aside class="notes">No ferromagnetismo, a interação de troca favorece o alinhamento paralelo dos momentos vizinhos. Abaixo da temperatura de Curie, existe ordem magnética espontânea, ainda que uma amostra macroscópica desmagnetizada possa ter domínios com orientações diferentes. Ferro, cobalto e níquel são exemplos clássicos. No antiferromagnetismo, a interação favorece alinhamento antiparalelo entre sub-redes. Quando os momentos das sub-redes têm magnitudes iguais, a soma vetorial se cancela e a magnetização líquida fica muito pequena. Óxidos como MnO e NiO são exemplos didáticos. Já o ferrimagnetismo também possui sub-redes antiparalelas, mas seus momentos não se compensam completamente. A magnetita, Fe3O4, é um exemplo importante; Callister a utiliza ao discutir a variação da magnetização com a temperatura. As ferritas são compostos cerâmicos relevantes em núcleos magnéticos, componentes de radiofrequência e ímãs. A distinção entre ferro, antiferro e ferri é decisiva para interpretar a magnetização observada e escolher o material adequado.</aside>
+</section>
+
+<section data-background-image="https://upload.wikimedia.org/wikipedia/commons/4/40/Vecteur_d%27aimantation_%28M%29_dans_un_rep%C3%A8re_cristallographique_pour_un_r%C3%A9seau_cubique.jpg" data-background-size="contain" data-background-position="center">
+  <div class="eyebrow">06 · Cullity & Graham · Cap. 7</div>
+  <h2>Anisotropia magnética: há direções preferenciais</h2>
+  <div class="two-thirds">
+    <div>
+      <p class="subhead">A energia necessária para magnetizar um cristal depende da direção escolhida.</p>
+      <div class="split-list">
+        <div><b>Eixo fácil</b><span>Direção de menor energia magnética; a magnetização se orienta com mais facilidade.</span></div>
+        <div><b>Eixo difícil</b><span>Direção de maior energia; exige campo maior para atingir a mesma orientação.</span></div>
+        <div><b>Origem cristalina</b><span>Acoplamento spin–órbita conecta os momentos à rede cristalina.</span></div>
+        <div><b>Outras contribuições</b><span>Forma, tensão mecânica e anisotropia induzida por processamento.</span></div>
+      </div>
+    </div>
+    <svg class="diagram" viewBox="0 0 500 360" role="img" aria-label="Eixo fácil e eixo difícil de magnetização">
+      <circle cx="250" cy="175" r="115" stroke="#547a8d" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+      <path d="M250 175L420 175" stroke="#79e1d4" stroke-width="5"/><path d="M402 163L422 175L402 187" stroke="#79e1d4" stroke-width="4" fill="none"/>
+      <path d="M250 175L250 32" stroke="#ffc477" stroke-width="5"/><path d="M238 50L250 30L262 50" stroke="#ffc477" stroke-width="4" fill="none"/>
+      <path d="M250 175L135 290" stroke="#83baff" stroke-width="2" stroke-dasharray="5 5"/>
+      <circle cx="250" cy="175" r="8" fill="#fff"/>
+      <text x="336" y="205" fill="#79e1d4">eixo fácil</text><text x="268" y="42" fill="#ffc477">eixo difícil</text>
+      <text x="80" y="322" class="mutetext">esquema ilustrativo de anisotropia uniaxial</text>
+    </svg>
+  </div>
+  <div class="callout"><p>Aplicação: a anisotropia ajuda a estabilizar a magnetização em ímãs permanentes e em elementos de armazenamento magnético.</p></div>
+  <div class="image-credit">Vetor de magnetização em eixos cristalográficos cúbicos · INSA-4GP-gr4bis · CC BY-SA 4.0</div>
+  <div class="source">Base: Cullity & Graham, cap. 7, especialmente seção 7.5; cap. 14, ímãs permanentes.</div>
+  <aside class="notes">Anisotropia magnética significa que as propriedades ou a energia magnética dependem da direção em que a magnetização aponta. Em um cristal, existem direções mais favoráveis, chamadas eixos fáceis, e direções menos favoráveis, chamadas eixos difíceis. A anisotropia magnetocristalina está relacionada principalmente ao acoplamento entre spin e órbita: a orientação dos momentos fica ligada, indiretamente, à simetria da rede cristalina. Cullity ressalta que não existe uma regra simples que permita prever o eixo fácil apenas observando a direção de maior densidade atômica. Além da contribuição cristalina, a forma do corpo pode favorecer determinadas orientações por causa do campo desmagnetizante; tensões e deformações também podem modificar a anisotropia por magnetostricção. Em ímãs permanentes, uma anisotropia elevada ajuda a resistir à rotação da magnetização e contribui para a coercividade. Materiais como NdFeB, SmCo e ferritas hexagonais aproveitam essa característica. Em dispositivos de armazenamento magnético, a estabilidade da direção da magnetização é igualmente importante para preservar a informação.</aside>
+</section>
+
+<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Liquid_oxygen_in_a_magnet.jpg?width=2400" data-background-size="cover">
+  <div class="eyebrow">07 · Callister · Seção 20.6</div>
+  <h2>Temperatura: ordem magnética sob agitação</h2>
+  <div class="two-thirds">
+    <div>
+      <p class="subhead">O aumento da temperatura intensifica as vibrações térmicas e dificulta o alinhamento dos momentos.</p>
+      <div class="panel" style="margin-top:16px">
+        <div class="label">Ferromagnéticos e ferrimagnéticos</div>
+        <h3>Temperatura de Curie · T<sub>c</sub></h3>
+        <p>A magnetização espontânea diminui com o aquecimento e desaparece na transição. Acima de T<sub>c</sub>, o material torna-se paramagnético.</p>
+      </div>
+      <div class="panel" style="margin-top:12px">
+        <div class="label">Antiferromagnéticos</div>
+        <h3>Temperatura de Néel · T<sub>N</sub></h3>
+        <p>A ordem antiparalela desaparece; acima de T<sub>N</sub>, o material também passa a ser paramagnético.</p>
+      </div>
+    </div>
+    <svg class="diagram" viewBox="0 0 520 360" role="img" aria-label="Magnetização de saturação em função da temperatura">
+      <path d="M60 35V295H475" class="axis"/>
+      <path d="M60 55C170 55 240 66 295 92C344 114 362 170 372 290" stroke="#79e1d4" stroke-width="4" fill="none"/>
+      <path d="M60 115C155 115 225 128 280 156C324 184 340 218 350 290" stroke="#ffc477" stroke-width="4" fill="none"/>
+      <path d="M370 35V295M350 35V295" class="axis dash" opacity=".5"/>
+      <text x="387" y="52">T</text><text x="70" y="24">M<tspan baseline-shift="sub">s</tspan></text>
+      <text x="335" y="320">T<tspan baseline-shift="sub">c</tspan></text><text x="307" y="342" class="mutetext">esquemático</text>
+      <text x="100" y="80" fill="#79e1d4">ferro</text><text x="100" y="145" fill="#ffc477">ferri</text>
+    </svg>
+  </div>
+  <div class="source">Base: Callister, seção 20.6, p. 751; figura 20.10 no PDF fornecido.</div>
+  <aside class="notes">Callister explica que a temperatura influencia o comportamento magnético porque o aquecimento aumenta a magnitude das vibrações térmicas dos átomos. Essas vibrações competem com as forças de acoplamento entre os momentos magnéticos. Em materiais ferromagnéticos e ferrimagnéticos, a magnetização de saturação diminui progressivamente à medida que a temperatura sobe. Quando a temperatura de Curie é atingida, a ordem espontânea desaparece e o material passa a apresentar comportamento paramagnético. Para o antiferromagnetismo, a temperatura característica recebe o nome de temperatura de Néel. Acima dela, o ordenamento antiparalelo também desaparece. O gráfico do slide é uma representação qualitativa: Callister apresenta no PDF curvas para ferro puro e magnetita, Fe3O4. O texto informa valores de Curie para ferro, cobalto, níquel e Fe3O4 de 768, 1120, 335 e 585 graus Celsius, respectivamente. Esses valores serão destacados no próximo slide para mostrar que cada material possui uma estabilidade térmica própria.</aside>
+</section>
+
+<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Curie_temp1.PNG?width=2400" data-background-size="cover">
+  <div class="eyebrow">08 · Temperaturas características</div>
+  <h2>Curie e Néel: limites da ordem magnética</h2>
+  <div class="grid2">
+    <div class="panel">
+      <div class="label">Temperaturas de Curie indicadas no Callister</div>
+      <div class="statline"><div><div class="big">768 °C</div><div class="caption">Ferro (Fe)</div></div><div><div class="big">1120 °C</div><div class="caption">Cobalto (Co)</div></div></div>
+      <div class="statline"><div><div class="big">335 °C</div><div class="caption">Níquel (Ni)</div></div><div><div class="big">585 °C</div><div class="caption">Magnetita (Fe<sub>3</sub>O<sub>4</sub>)</div></div></div>
+    </div>
+    <div class="panel">
+      <div class="label">Interpretação física</div>
+      <h3>O calor desorganiza o alinhamento</h3>
+      <p>A temperatura não apaga os momentos atômicos; ela destrói a ordem coletiva que produzia magnetização espontânea ou ordenamento antiferromagnético.</p>
+      <div class="callout"><p>Acima de T<sub>c</sub> ou T<sub>N</sub>, a resposta passa a ser paramagnética.</p></div>
+    </div>
+  </div>
+  <p class="tiny">Os valores acima foram transcritos do trecho da seção 20.6 do PDF enviado; podem diferir de tabelas de referência que adotem outros critérios/valores experimentais.</p>
+  <div class="source">Base: Callister, seção 20.6, p. 751.</div>
+  <aside class="notes">Aqui estão os valores exatamente como aparecem no trecho de Callister enviado: 768 graus Celsius para o ferro, 1120 para o cobalto, 335 para o níquel e 585 para a magnetita, Fe3O4. É importante deixar claro que o livro os apresenta como exemplos de temperaturas de Curie e que, em outras compilações, podem aparecer valores diferentes, dependendo da composição, da pureza e do critério experimental. A interpretação física é mais importante do que memorizar a tabela: o momento magnético local não necessariamente desaparece ao cruzar a temperatura de Curie. O que desaparece é a ordem coletiva que fazia os momentos contribuírem para uma magnetização espontânea. Acima da transição, a agitação térmica impede o alinhamento espontâneo e o material apresenta resposta paramagnética. Da mesma forma, no antiferromagnetismo, a temperatura de Néel marca a perda da ordem antiparalela. A transição térmica é, portanto, uma propriedade fundamental para selecionar materiais em motores, sensores e ímãs expostos a temperaturas elevadas.</aside>
+</section>
+
+<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Magnetic_stripe_domains.jpg?width=2400" data-background-size="cover">
+  <div class="eyebrow">09 · Callister · Seção 20.7</div>
+  <h2>Domínios magnéticos: ordem local, cancelamento global</h2>
+  <div class="two-thirds">
+    <div>
+      <p class="subhead">Um ferromagneto pode estar dividido em regiões microscópicas, cada uma magnetizada até próximo da saturação.</p>
+      <ul class="bullets">
+        <li>Dentro de um domínio, os momentos estão alinhados.</li>
+        <li>Domínios vizinhos podem apontar em direções diferentes.</li>
+        <li>Paredes de domínio separam regiões de magnetização distinta.</li>
+        <li>Em uma amostra desmagnetizada, a soma vetorial pode resultar próxima de zero.</li>
+      </ul>
+      <div class="callout"><p>O campo aplicado move paredes de domínio e altera o tamanho relativo das regiões magnetizadas.</p></div>
+    </div>
+    <svg class="diagram" viewBox="0 0 520 340" role="img" aria-label="Domínios com diferentes orientações">
+      <rect x="25" y="25" width="470" height="280" rx="14" fill="#102a3a" stroke="#6e91a0"/>
+      <path d="M25 25L175 25L175 305L25 305Z" fill="#143c4c"/><path d="M175 25L340 25L340 305L175 305Z" fill="#1a3148"/><path d="M340 25L495 25L495 305L340 305Z" fill="#214353"/>
+      <path d="M175 25Q158 100 175 165Q192 240 175 305M340 25Q355 90 340 165Q325 245 340 305" stroke="#ffc477" stroke-width="3" fill="none" stroke-dasharray="5 4"/>
+      <g stroke="#79e1d4" stroke-width="4"><path d="M65 110V50M110 110V50M65 50L65 42M110 50L110 42"/></g>
+      <g stroke="#ffc477" stroke-width="4"><path d="M220 50V110M270 50V110M220 110L220 118M270 110L270 118"/></g>
+      <g stroke="#83baff" stroke-width="4"><path d="M390 110V50M440 110V50M390 50L390 42M440 50L440 42"/></g>
+      <g stroke="#79e1d4" stroke-width="4"><path d="M65 240V180M110 240V180"/></g>
+      <g stroke="#ffc477" stroke-width="4"><path d="M220 180V240M270 180V240"/></g>
+      <g stroke="#83baff" stroke-width="4"><path d="M390 240V180M440 240V180"/></g>
+      <text x="55" y="285">domínio A</text><text x="208" y="285">domínio B</text><text x="378" y="285">domínio C</text>
+    </svg>
+  </div>
+  
+  <div class="source">Base: Callister, seção 20.7, pp. 751–754; figura 20.11–20.13.</div>
+  <aside class="notes">Callister descreve que materiais ferromagnéticos e ferrimagnéticos abaixo da temperatura de Curie são compostos por regiões chamadas domínios. Dentro de cada domínio, os momentos de dipolo estão alinhados mutuamente e a região apresenta magnetização próxima da saturação. O que muda de um domínio para outro é a direção dessa magnetização. As regiões são separadas por paredes ou contornos de domínio, nas quais a orientação dos momentos varia gradualmente. Em uma amostra macroscópica desmagnetizada, as diferentes direções podem se compensar por soma vetorial, fazendo a magnetização resultante ser aproximadamente nula, embora cada domínio esteja magnetizado. Quando aplicamos um campo externo, os domínios favoravelmente orientados crescem à custa dos menos favoráveis, por movimento das paredes. Com campos maiores, ocorre rotação da magnetização até se aproximar da saturação. A imagem de fundo, obtida por microscopia Kerr, evidencia que os domínios são estruturas reais observáveis por técnicas especializadas. O desenho sobreposto simplifica a organização para fins didáticos e não reproduz a micrografia.</aside>
+</section>
+
+<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/B-H_loops.png?width=2400" data-background-size="cover">
+  <div class="eyebrow">10 · Callister · Seção 20.7</div>
+  <h2>Histerese: o material guarda a história do campo</h2>
+  <div class="two-thirds">
+    <div>
+      <p class="subhead">A resposta B–H não percorre o mesmo caminho quando o campo é aumentado e depois invertido.</p>
+      <ul class="bullets">
+        <li><strong>Saturação:</strong> os domínios estão praticamente alinhados.</li>
+        <li><strong>Remanência (B<sub>r</sub>):</strong> fluxo residual quando H volta a zero.</li>
+        <li><strong>Coercividade (H<sub>c</sub>):</strong> campo inverso necessário para levar B a zero.</li>
+        <li><strong>Área do ciclo:</strong> energia dissipada por ciclo e por volume.</li>
+      </ul>
+    </div>
+    <svg class="diagram" viewBox="0 0 560 410" role="img" aria-label="Laço de histerese B-H com saturação, remanência e coercividade">
+      <path d="M48 204H520M280 365V28" class="axis"/>
+      <text x="512" y="230">H</text><text x="292" y="28">B</text><text x="22" y="211">0</text>
+      <path d="M85 75C115 70 136 88 165 125C194 162 218 175 280 175C342 175 366 162 395 125C424 88 445 70 475 75" stroke="#79e1d4" stroke-width="4" fill="none"/>
+      <path d="M475 75C445 80 424 96 395 130C366 164 342 236 280 236C218 236 194 244 165 279C136 313 115 330 85 333" stroke="#79e1d4" stroke-width="4" fill="none"/>
+      <path d="M85 333C115 328 136 310 165 276C194 242 218 236 280 236C342 236 366 244 395 278C424 312 445 330 475 333" stroke="#ffc477" stroke-width="2" fill="none" opacity=".8"/>
+      <path d="M280 175V204M280 236V204M165 204V175M395 204V236" stroke="#ffc477" stroke-width="2" stroke-dasharray="5 5"/>
+      <path d="M165 175H280M280 236H395" stroke="#83baff" stroke-width="2" stroke-dasharray="5 5"/>
+      <text x="296" y="168" fill="#ffc477">+Bᵣ</text><text x="296" y="255" fill="#ffc477">−Bᵣ</text>
+      <text x="135" y="225" fill="#83baff">−Hc</text><text x="392" y="225" fill="#83baff">+Hc</text>
+      <text x="80" y="55">−saturação</text><text x="385" y="55">+saturação</text>
+    </svg>
+  </div>
+  <div class="source">Base: Callister, seção 20.7, pp. 752–754; figuras 20.13–20.15.</div>
+  <aside class="notes">A histerese é a defasagem entre a resposta magnética do material e o campo aplicado. Quando começamos a aumentar H em uma amostra inicialmente desmagnetizada, os domínios favoráveis crescem e a magnetização aumenta até atingir a saturação. Se o campo é reduzido, a curva não retorna pela mesma trajetória. Quando H chega a zero, ainda permanece uma densidade de fluxo magnético: essa é a remanência, indicada por Br. Para reduzir B a zero, é necessário aplicar um campo no sentido oposto; a magnitude desse campo é chamada coercividade, Hc. Ao continuar aumentando o campo inverso, a amostra atinge saturação na direção oposta. Invertendo novamente o campo, completa-se o ciclo de histerese. A explicação microscópica envolve a dificuldade de mover as paredes de domínio: defeitos, inclusões, tensões e outras barreiras fazem com que a estrutura não acompanhe instantaneamente a inversão do campo. A área do ciclo representa a energia dissipada por unidade de volume em cada ciclo de magnetização. O gráfico é esquemático e não corresponde a dados experimentais de um material específico.</aside>
+</section>
+
+<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Ferromagnet_magnetization_and_magnetic_domains_and_hysteresis.svg?width=2400" data-background-size="cover">
+  <div class="eyebrow">11 · Seleção magnética</div>
+  <h2>Materiais macios e duros: escolher pela curva</h2>
+  <div class="grid2">
+    <div class="panel">
+      <h3 class="accent">Magneticamente macios</h3>
+      <p>Baixa coercividade, alta permeabilidade e ciclo estreito. Magnetizam e desmagnetizam com facilidade.</p>
+      <div class="statline"><div><div class="big">H<sub>c</sub> baixo</div><div class="caption">campo inverso menor</div></div></div>
+      <ul class="bullets"><li>Aço elétrico silicioso laminado: núcleos de transformadores e motores.</li><li>Ferritas macias: núcleos de alta frequência e indutores.</li><li>Permalloy: blindagem e componentes de alta permeabilidade.</li></ul>
+    </div>
+    <div class="panel">
+      <h3 class="amber">Magneticamente duros</h3>
+      <p>Alta remanência e coercividade. Mantêm a magnetização mesmo após retirar o campo externo.</p>
+      <div class="statline"><div><div class="big">H<sub>c</sub> alto</div><div class="caption">resistência à desmagnetização</div></div></div>
+      <ul class="bullets"><li>NdFeB: motores compactos, alto-falantes e atuadores.</li><li>SmCo: ímãs permanentes para temperaturas mais elevadas.</li><li>Ferritas duras e AlNiCo: ímãs econômicos e aplicações específicas.</li></ul>
+    </div>
+  </div>
+  <div class="callout"><p>Maciez magnética reduz perdas em campos alternados; dureza magnética preserva a magnetização em ímãs permanentes.</p></div>
+  <div class="source">Base: Cullity & Graham, caps. 13–14; Callister, seção 20.7.</div>
+  <aside class="notes">A curva de histerese permite comparar materiais e escolher aquele que melhor atende a uma aplicação. Materiais magneticamente macios apresentam baixa coercividade e ciclo estreito. Eles são fáceis de magnetizar e desmagnetizar, o que é desejável em núcleos submetidos a campos alternados, como transformadores, motores e indutores. O aço elétrico silicioso é empregado em núcleos laminados; as lâminas reduzem correntes parasitas e a composição contribui para controlar as perdas. Ferritas macias são úteis em núcleos de alta frequência, e ligas como permalloy podem oferecer alta permeabilidade. Materiais magneticamente duros, por outro lado, apresentam coercividade e remanência elevadas. Eles precisam resistir à desmagnetização para funcionar como ímãs permanentes. NdFeB oferece alto produto energético e permite dispositivos compactos; SmCo é interessante em aplicações de temperatura mais elevada; ferritas duras e AlNiCo continuam relevantes em aplicações nas quais custo, estabilidade ou temperatura definem a escolha. A decisão de engenharia considera também corrosão, fragilidade, custo e temperatura máxima de operação.</aside>
+</section>
+
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Superconducting_magnet_cutaway_2.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">04 · Supercondutividade</div>
+  <div class="eyebrow">12 · Supercondutividade</div>
   <h2>Um estado eletrônico extraordinário</h2>
   <p class="subhead">Abaixo de condições críticas, certos materiais entram em um estado coletivo com resistividade nula e resposta magnética diamagnética característica.</p>
   <div class="grid3" style="margin-top:30px">
@@ -374,7 +599,7 @@
 </section>
 
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Wire_for_ITER_superconducting_magnets_(41809722091).jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">05 · Teoria microscópica</div>
+  <div class="eyebrow">13 · Teoria microscópica</div>
   <h2>BCS: a rede cristalina participa do pareamento</h2>
   <div class="two-thirds">
     <div>
@@ -409,7 +634,7 @@
 </section>
 
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/V3GaWire.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">06 · Pares de Cooper</div>
+  <div class="eyebrow">14 · Pares de Cooper</div>
   <h2>Dois elétrons, um estado coletivo</h2>
   <div class="grid2">
     <div class="panel">
@@ -442,7 +667,7 @@
 </section>
 
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Superconducting_magnet._The_effect_of_a_constant_magnetic_field.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">07 · Consequência física</div>
+  <div class="eyebrow">15 · Consequência física</div>
   <h2>Por que a resistência desaparece?</h2>
   <div class="grid2">
     <div class="panel">
@@ -472,7 +697,7 @@
 </section>
 
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Superconductor_vortex_effect_on_a_ferrofluid.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">08 · Propriedade magnética</div>
+  <div class="eyebrow">16 · Propriedade magnética</div>
   <h2>Resistividade nula ≠ efeito Meissner</h2>
   <div class="grid2">
     <div class="panel">
@@ -503,7 +728,7 @@
 </section>
 
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/W7-X_exhibit_superconductor.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">09 · Tipos de supercondutor</div>
+  <div class="eyebrow">17 · Tipos de supercondutor</div>
   <h2>Tipo I, tipo II e o estado misto</h2>
   <div class="grid2">
     <div class="panel">
@@ -535,7 +760,7 @@
 </section>
 
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Superconducting_Magnets_J-PARC.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">10 · Seleção de materiais</div>
+  <div class="eyebrow">18 · Seleção de materiais</div>
   <h2>Supercondutores: materiais e temperaturas críticas</h2>
   <table class="table">
     <thead><tr><th>Material</th><th>T<sub>c</sub> aprox.</th><th>Característica / uso</th></tr></thead>
@@ -554,7 +779,7 @@
 </section>
 
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Superconducting_Magnetic_Separator_Cryostat.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">11 · Engenharia de materiais</div>
+  <div class="eyebrow">19 · Engenharia de materiais</div>
   <h2>O supercondutor precisa virar um condutor utilizável</h2>
   <div class="grid3">
     <div class="panel"><div class="label">NbTi</div><div class="card-title">Fio multifilamentar</div><p>Filamentos finos de NbTi em matriz de cobre. Boa conformabilidade e estabilidade; padrão em muitas bobinas clínicas.</p></div>
@@ -573,7 +798,7 @@
 </section>
 
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Superconducting_magnet_cutaway.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">12 · Levitação magnética</div>
+  <div class="eyebrow">20 · Levitação magnética</div>
   <h2>Meissner e aprisionamento de fluxo</h2>
   <div class="two-thirds">
     <div>
@@ -604,7 +829,7 @@
 </section>
 
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/MRI_Scanner.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">12 · Aplicação médica</div>
+  <div class="eyebrow">21 · Aplicação médica</div>
   <h2>Ressonância magnética: campos estáveis e intensos</h2>
   <div class="two-thirds">
     <div>
@@ -633,7 +858,7 @@
 </section>
 
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Acc%C3%A9l%C3%A9rateur_de_science.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">13 · Aplicações avançadas</div>
+  <div class="eyebrow">22 · Aplicações avançadas</div>
   <h2>Onde mais a supercondutividade é decisiva?</h2>
   <div class="grid2">
     <div class="panel"><div class="label">Sensoriamento</div><h3>SQUID</h3><p>Dispositivo de interferência quântica supercondutora. Detecta variações magnéticas extremamente pequenas; utilizado em magnetometria e em algumas configurações de MEG.</p></div>
@@ -646,233 +871,8 @@
   <aside class="notes">Além da ressonância magnética, a supercondutividade é fundamental para sensores e grandes instalações científicas. O SQUID é um dispositivo baseado em circuitos supercondutores e junções Josephson, capaz de detectar variações magnéticas extremamente pequenas. Por isso, é utilizado em magnetometria de alta sensibilidade e em algumas aplicações de magnetoencefalografia, que investiga os campos associados à atividade cerebral. Em aceleradores como o LHC, magnetos supercondutores curvam e focalizam feixes de partículas, permitindo trajetórias controladas em grandes anéis. Em dispositivos de fusão por confinamento magnético, bobinas supercondutoras produzem campos intensos que ajudam a confinar o plasma. Também se estudam cabos de transmissão com alta capacidade de corrente e sistemas de armazenamento magnético de energia. É importante apresentar esses dois últimos como aplicações promissoras e demonstradas em projetos específicos, e não como soluções universais já disseminadas. A limitação comum é a infraestrutura de refrigeração e a necessidade de manter a estabilidade e a segurança do sistema.</aside>
 </section>
 
-<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Diamagnetism_levitation_simple_experiment.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">14 · Cullity & Graham · Cap. 3</div>
-  <h2>Diamagnetismo e paramagnetismo</h2>
-  <div class="grid2">
-    <div class="panel">
-      <h3 class="pink">Diamagnetismo</h3>
-      <svg class="diagram" viewBox="0 0 420 150" role="img" aria-label="Momento induzido oposto ao campo">
-        <path d="M28 72H390" stroke="#83baff" stroke-width="3"/>
-        <path d="M375 62L390 72L375 82" stroke="#83baff" stroke-width="3" fill="none"/>
-        <path d="M210 45V108" stroke="#ff9eae" stroke-width="4"/>
-        <path d="M201 98L210 110L219 98" stroke="#ff9eae" stroke-width="3" fill="none"/>
-        <text x="26" y="42">H aplicado →</text><text x="226" y="116" class="mutetext">momento induzido ←</text>
-      </svg>
-      <ul class="bullets"><li>Resposta induzida contrária ao campo.</li><li>Susceptibilidade pequena e negativa.</li><li>Fraca dependência com a temperatura.</li></ul>
-      <p class="small">Exemplos: água, bismuto, cobre e materiais com camadas eletrônicas completas.</p>
-    </div>
-    <div class="panel">
-      <h3 class="accent">Paramagnetismo</h3>
-      <svg class="diagram" viewBox="0 0 420 150" role="img" aria-label="Momentos atômicos que se alinham parcialmente">
-        <g stroke="#ffc477" stroke-width="4" fill="none"><path d="M56 105L56 48M135 105L135 61M214 105L214 38M293 105L293 70M372 105L372 47"/></g>
-        <g stroke="#79e1d4" stroke-width="2" fill="none"><path d="M48 58L56 43L64 58M127 71L135 56L143 71M206 48L214 33L222 48M285 80L293 65L301 80M364 57L372 42L380 57"/></g>
-        <text x="22" y="132" class="mutetext">alinhamento parcial com H →</text>
-      </svg>
-      <ul class="bullets"><li>Átomos/íons possuem momentos permanentes.</li><li>O campo produz alinhamento parcial: χ positiva.</li><li>Agitação térmica enfraquece o alinhamento.</li></ul>
-      <p class="small">Exemplos: oxigênio molecular, alumínio e alguns sais de metais de transição e terras raras.</p>
-    </div>
-  </div>
-  <div class="source">Base: Cullity & Graham, cap. 3, seções 3.4–3.6.</div>
-  <aside class="notes">No diamagnetismo, a resposta aparece quando aplicamos um campo magnético. O campo modifica o movimento orbital dos elétrons e induz um momento que se opõe à variação aplicada. O resultado é uma susceptibilidade pequena e negativa. O Cullity observa que substâncias com camadas eletrônicas fechadas, como gases nobres, muitos compostos moleculares e sólidos iônicos como NaCl, apresentam esse comportamento. O diamagnetismo não é, em geral, muito sensível à temperatura. No paramagnetismo, por outro lado, existem momentos atômicos permanentes porque o cancelamento eletrônico é incompleto. Sem campo, esses momentos apontam em direções variadas e a magnetização resultante é aproximadamente nula. Ao aplicar um campo, parte deles tende a orientar-se na direção do campo, produzindo susceptibilidade positiva. A agitação térmica compete com essa tendência. Por isso, para muitos paramagnetos simples, a susceptibilidade diminui quando a temperatura aumenta, de acordo com a lei de Curie, ou com a lei de Curie–Weiss em uma descrição mais geral. Ao remover o campo, a magnetização macroscópica paramagnética desaparece, sem remanência típica de um ferromagneto.</aside>
-</section>
-
-<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Ferromagnetic_domains_in_spiral_pattern_for_Fe60Al40.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">15 · Cullity & Graham · Caps. 4–6</div>
-  <h2>Ferromagnetismo, antiferromagnetismo e ferrimagnetismo</h2>
-  <div class="grid3">
-    <div class="panel">
-      <h3 class="accent">Ferro</h3>
-      <svg class="diagram" viewBox="0 0 300 110"><g stroke="#79e1d4" stroke-width="4"><path d="M25 80V25M75 80V25M125 80V25M175 80V25M225 80V25M275 80V25"/></g><g fill="#79e1d4"><path d="M17 35L25 20L33 35M67 35L75 20L83 35M117 35L125 20L133 35M167 35L175 20L183 35M217 35L225 20L233 35M267 35L275 20L283 35"/></g></svg>
-      <p>Interação de troca favorece o alinhamento paralelo. Há magnetização espontânea abaixo de T<sub>c</sub>.</p>
-      <p class="small">Fe, Co e Ni; motores, geradores, sensores e ímãs.</p>
-    </div>
-    <div class="panel">
-      <h3 class="amber">Antiferro</h3>
-      <svg class="diagram" viewBox="0 0 300 110"><g stroke="#ffc477" stroke-width="4"><path d="M25 80V25M75 25V80M125 80V25M175 25V80M225 80V25M275 25V80"/></g><g fill="#ffc477"><path d="M17 35L25 20L33 35M67 70L75 85L83 70M117 35L125 20L133 35M167 70L175 85L183 70M217 35L225 20L233 35M267 70L275 85L283 70"/></g></svg>
-      <p>Sub-redes antiparalelas de magnitudes iguais: o momento resultante se compensa.</p>
-      <p class="small">MnO, NiO e Cr<sub>2</sub>O<sub>3</sub>; pesquisa em spintrônica.</p>
-    </div>
-    <div class="panel">
-      <h3 class="pink">Ferrimagnetismo</h3>
-      <svg class="diagram" viewBox="0 0 300 110"><g stroke="#ff9eae" stroke-width="4"><path d="M25 80V25M75 25V80M125 80V25M175 25V80M225 80V25M275 25V80"/></g><g fill="#ff9eae"><path d="M17 35L25 20L33 35M67 70L75 85L83 70M117 35L125 20L133 35M167 70L175 85L183 70M217 35L225 20L233 35M267 70L275 85L283 70"/></g><path d="M150 10V0" stroke="#fff" stroke-width="3"/></svg>
-      <p>Sub-redes opostas, porém desiguais: resta magnetização líquida.</p>
-      <p class="small">Fe<sub>3</sub>O<sub>4</sub> e ferritas; núcleos, antenas e ímãs cerâmicos.</p>
-    </div>
-  </div>
-  <p class="tiny">As setas representam a orientação relativa dos momentos, não os tamanhos reais nem a estrutura cristalina de cada composto.</p>
-  
-  <div class="source">Base: Cullity & Graham, caps. 4–6; Callister, seção 20.6 (Fe<sub>3</sub>O<sub>4</sub> ferrimagnético).</div>
-  <aside class="notes">No ferromagnetismo, a interação de troca favorece o alinhamento paralelo dos momentos vizinhos. Abaixo da temperatura de Curie, existe ordem magnética espontânea, ainda que uma amostra macroscópica desmagnetizada possa ter domínios com orientações diferentes. Ferro, cobalto e níquel são exemplos clássicos. No antiferromagnetismo, a interação favorece alinhamento antiparalelo entre sub-redes. Quando os momentos das sub-redes têm magnitudes iguais, a soma vetorial se cancela e a magnetização líquida fica muito pequena. Óxidos como MnO e NiO são exemplos didáticos. Já o ferrimagnetismo também possui sub-redes antiparalelas, mas seus momentos não se compensam completamente. A magnetita, Fe3O4, é um exemplo importante; Callister a utiliza ao discutir a variação da magnetização com a temperatura. As ferritas são compostos cerâmicos relevantes em núcleos magnéticos, componentes de radiofrequência e ímãs. A distinção entre ferro, antiferro e ferri é decisiva para interpretar a magnetização observada e escolher o material adequado.</aside>
-</section>
-
-<section data-background-image="https://upload.wikimedia.org/wikipedia/commons/4/40/Vecteur_d%27aimantation_%28M%29_dans_un_rep%C3%A8re_cristallographique_pour_un_r%C3%A9seau_cubique.jpg" data-background-size="contain" data-background-position="center">
-  <div class="eyebrow">16 · Cullity & Graham · Cap. 7</div>
-  <h2>Anisotropia magnética: há direções preferenciais</h2>
-  <div class="two-thirds">
-    <div>
-      <p class="subhead">A energia necessária para magnetizar um cristal depende da direção escolhida.</p>
-      <div class="split-list">
-        <div><b>Eixo fácil</b><span>Direção de menor energia magnética; a magnetização se orienta com mais facilidade.</span></div>
-        <div><b>Eixo difícil</b><span>Direção de maior energia; exige campo maior para atingir a mesma orientação.</span></div>
-        <div><b>Origem cristalina</b><span>Acoplamento spin–órbita conecta os momentos à rede cristalina.</span></div>
-        <div><b>Outras contribuições</b><span>Forma, tensão mecânica e anisotropia induzida por processamento.</span></div>
-      </div>
-    </div>
-    <svg class="diagram" viewBox="0 0 500 360" role="img" aria-label="Eixo fácil e eixo difícil de magnetização">
-      <circle cx="250" cy="175" r="115" stroke="#547a8d" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
-      <path d="M250 175L420 175" stroke="#79e1d4" stroke-width="5"/><path d="M402 163L422 175L402 187" stroke="#79e1d4" stroke-width="4" fill="none"/>
-      <path d="M250 175L250 32" stroke="#ffc477" stroke-width="5"/><path d="M238 50L250 30L262 50" stroke="#ffc477" stroke-width="4" fill="none"/>
-      <path d="M250 175L135 290" stroke="#83baff" stroke-width="2" stroke-dasharray="5 5"/>
-      <circle cx="250" cy="175" r="8" fill="#fff"/>
-      <text x="336" y="205" fill="#79e1d4">eixo fácil</text><text x="268" y="42" fill="#ffc477">eixo difícil</text>
-      <text x="80" y="322" class="mutetext">esquema ilustrativo de anisotropia uniaxial</text>
-    </svg>
-  </div>
-  <div class="callout"><p>Aplicação: a anisotropia ajuda a estabilizar a magnetização em ímãs permanentes e em elementos de armazenamento magnético.</p></div>
-  <div class="image-credit">Vetor de magnetização em eixos cristalográficos cúbicos · INSA-4GP-gr4bis · CC BY-SA 4.0</div>
-  <div class="source">Base: Cullity & Graham, cap. 7, especialmente seção 7.5; cap. 14, ímãs permanentes.</div>
-  <aside class="notes">Anisotropia magnética significa que as propriedades ou a energia magnética dependem da direção em que a magnetização aponta. Em um cristal, existem direções mais favoráveis, chamadas eixos fáceis, e direções menos favoráveis, chamadas eixos difíceis. A anisotropia magnetocristalina está relacionada principalmente ao acoplamento entre spin e órbita: a orientação dos momentos fica ligada, indiretamente, à simetria da rede cristalina. Cullity ressalta que não existe uma regra simples que permita prever o eixo fácil apenas observando a direção de maior densidade atômica. Além da contribuição cristalina, a forma do corpo pode favorecer determinadas orientações por causa do campo desmagnetizante; tensões e deformações também podem modificar a anisotropia por magnetostricção. Em ímãs permanentes, uma anisotropia elevada ajuda a resistir à rotação da magnetização e contribui para a coercividade. Materiais como NdFeB, SmCo e ferritas hexagonais aproveitam essa característica. Em dispositivos de armazenamento magnético, a estabilidade da direção da magnetização é igualmente importante para preservar a informação.</aside>
-</section>
-
-<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Liquid_oxygen_in_a_magnet.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">17 · Callister · Seção 20.6</div>
-  <h2>Temperatura: ordem magnética sob agitação</h2>
-  <div class="two-thirds">
-    <div>
-      <p class="subhead">O aumento da temperatura intensifica as vibrações térmicas e dificulta o alinhamento dos momentos.</p>
-      <div class="panel" style="margin-top:16px">
-        <div class="label">Ferromagnéticos e ferrimagnéticos</div>
-        <h3>Temperatura de Curie · T<sub>c</sub></h3>
-        <p>A magnetização espontânea diminui com o aquecimento e desaparece na transição. Acima de T<sub>c</sub>, o material torna-se paramagnético.</p>
-      </div>
-      <div class="panel" style="margin-top:12px">
-        <div class="label">Antiferromagnéticos</div>
-        <h3>Temperatura de Néel · T<sub>N</sub></h3>
-        <p>A ordem antiparalela desaparece; acima de T<sub>N</sub>, o material também passa a ser paramagnético.</p>
-      </div>
-    </div>
-    <svg class="diagram" viewBox="0 0 520 360" role="img" aria-label="Magnetização de saturação em função da temperatura">
-      <path d="M60 35V295H475" class="axis"/>
-      <path d="M60 55C170 55 240 66 295 92C344 114 362 170 372 290" stroke="#79e1d4" stroke-width="4" fill="none"/>
-      <path d="M60 115C155 115 225 128 280 156C324 184 340 218 350 290" stroke="#ffc477" stroke-width="4" fill="none"/>
-      <path d="M370 35V295M350 35V295" class="axis dash" opacity=".5"/>
-      <text x="387" y="52">T</text><text x="70" y="24">M<tspan baseline-shift="sub">s</tspan></text>
-      <text x="335" y="320">T<tspan baseline-shift="sub">c</tspan></text><text x="307" y="342" class="mutetext">esquemático</text>
-      <text x="100" y="80" fill="#79e1d4">ferro</text><text x="100" y="145" fill="#ffc477">ferri</text>
-    </svg>
-  </div>
-  <div class="source">Base: Callister, seção 20.6, p. 751; figura 20.10 no PDF fornecido.</div>
-  <aside class="notes">Callister explica que a temperatura influencia o comportamento magnético porque o aquecimento aumenta a magnitude das vibrações térmicas dos átomos. Essas vibrações competem com as forças de acoplamento entre os momentos magnéticos. Em materiais ferromagnéticos e ferrimagnéticos, a magnetização de saturação diminui progressivamente à medida que a temperatura sobe. Quando a temperatura de Curie é atingida, a ordem espontânea desaparece e o material passa a apresentar comportamento paramagnético. Para o antiferromagnetismo, a temperatura característica recebe o nome de temperatura de Néel. Acima dela, o ordenamento antiparalelo também desaparece. O gráfico do slide é uma representação qualitativa: Callister apresenta no PDF curvas para ferro puro e magnetita, Fe3O4. O texto informa valores de Curie para ferro, cobalto, níquel e Fe3O4 de 768, 1120, 335 e 585 graus Celsius, respectivamente. Esses valores serão destacados no próximo slide para mostrar que cada material possui uma estabilidade térmica própria.</aside>
-</section>
-
-<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Curie_temp1.PNG?width=2400" data-background-size="cover">
-  <div class="eyebrow">18 · Temperaturas características</div>
-  <h2>Curie e Néel: limites da ordem magnética</h2>
-  <div class="grid2">
-    <div class="panel">
-      <div class="label">Temperaturas de Curie indicadas no Callister</div>
-      <div class="statline"><div><div class="big">768 °C</div><div class="caption">Ferro (Fe)</div></div><div><div class="big">1120 °C</div><div class="caption">Cobalto (Co)</div></div></div>
-      <div class="statline"><div><div class="big">335 °C</div><div class="caption">Níquel (Ni)</div></div><div><div class="big">585 °C</div><div class="caption">Magnetita (Fe<sub>3</sub>O<sub>4</sub>)</div></div></div>
-    </div>
-    <div class="panel">
-      <div class="label">Interpretação física</div>
-      <h3>O calor desorganiza o alinhamento</h3>
-      <p>A temperatura não apaga os momentos atômicos; ela destrói a ordem coletiva que produzia magnetização espontânea ou ordenamento antiferromagnético.</p>
-      <div class="callout"><p>Acima de T<sub>c</sub> ou T<sub>N</sub>, a resposta passa a ser paramagnética.</p></div>
-    </div>
-  </div>
-  <p class="tiny">Os valores acima foram transcritos do trecho da seção 20.6 do PDF enviado; podem diferir de tabelas de referência que adotem outros critérios/valores experimentais.</p>
-  <div class="source">Base: Callister, seção 20.6, p. 751.</div>
-  <aside class="notes">Aqui estão os valores exatamente como aparecem no trecho de Callister enviado: 768 graus Celsius para o ferro, 1120 para o cobalto, 335 para o níquel e 585 para a magnetita, Fe3O4. É importante deixar claro que o livro os apresenta como exemplos de temperaturas de Curie e que, em outras compilações, podem aparecer valores diferentes, dependendo da composição, da pureza e do critério experimental. A interpretação física é mais importante do que memorizar a tabela: o momento magnético local não necessariamente desaparece ao cruzar a temperatura de Curie. O que desaparece é a ordem coletiva que fazia os momentos contribuírem para uma magnetização espontânea. Acima da transição, a agitação térmica impede o alinhamento espontâneo e o material apresenta resposta paramagnética. Da mesma forma, no antiferromagnetismo, a temperatura de Néel marca a perda da ordem antiparalela. A transição térmica é, portanto, uma propriedade fundamental para selecionar materiais em motores, sensores e ímãs expostos a temperaturas elevadas.</aside>
-</section>
-
-<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Magnetic_stripe_domains.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">19 · Callister · Seção 20.7</div>
-  <h2>Domínios magnéticos: ordem local, cancelamento global</h2>
-  <div class="two-thirds">
-    <div>
-      <p class="subhead">Um ferromagneto pode estar dividido em regiões microscópicas, cada uma magnetizada até próximo da saturação.</p>
-      <ul class="bullets">
-        <li>Dentro de um domínio, os momentos estão alinhados.</li>
-        <li>Domínios vizinhos podem apontar em direções diferentes.</li>
-        <li>Paredes de domínio separam regiões de magnetização distinta.</li>
-        <li>Em uma amostra desmagnetizada, a soma vetorial pode resultar próxima de zero.</li>
-      </ul>
-      <div class="callout"><p>O campo aplicado move paredes de domínio e altera o tamanho relativo das regiões magnetizadas.</p></div>
-    </div>
-    <svg class="diagram" viewBox="0 0 520 340" role="img" aria-label="Domínios com diferentes orientações">
-      <rect x="25" y="25" width="470" height="280" rx="14" fill="#102a3a" stroke="#6e91a0"/>
-      <path d="M25 25L175 25L175 305L25 305Z" fill="#143c4c"/><path d="M175 25L340 25L340 305L175 305Z" fill="#1a3148"/><path d="M340 25L495 25L495 305L340 305Z" fill="#214353"/>
-      <path d="M175 25Q158 100 175 165Q192 240 175 305M340 25Q355 90 340 165Q325 245 340 305" stroke="#ffc477" stroke-width="3" fill="none" stroke-dasharray="5 4"/>
-      <g stroke="#79e1d4" stroke-width="4"><path d="M65 110V50M110 110V50M65 50L65 42M110 50L110 42"/></g>
-      <g stroke="#ffc477" stroke-width="4"><path d="M220 50V110M270 50V110M220 110L220 118M270 110L270 118"/></g>
-      <g stroke="#83baff" stroke-width="4"><path d="M390 110V50M440 110V50M390 50L390 42M440 50L440 42"/></g>
-      <g stroke="#79e1d4" stroke-width="4"><path d="M65 240V180M110 240V180"/></g>
-      <g stroke="#ffc477" stroke-width="4"><path d="M220 180V240M270 180V240"/></g>
-      <g stroke="#83baff" stroke-width="4"><path d="M390 240V180M440 240V180"/></g>
-      <text x="55" y="285">domínio A</text><text x="208" y="285">domínio B</text><text x="378" y="285">domínio C</text>
-    </svg>
-  </div>
-  
-  <div class="source">Base: Callister, seção 20.7, pp. 751–754; figura 20.11–20.13.</div>
-  <aside class="notes">Callister descreve que materiais ferromagnéticos e ferrimagnéticos abaixo da temperatura de Curie são compostos por regiões chamadas domínios. Dentro de cada domínio, os momentos de dipolo estão alinhados mutuamente e a região apresenta magnetização próxima da saturação. O que muda de um domínio para outro é a direção dessa magnetização. As regiões são separadas por paredes ou contornos de domínio, nas quais a orientação dos momentos varia gradualmente. Em uma amostra macroscópica desmagnetizada, as diferentes direções podem se compensar por soma vetorial, fazendo a magnetização resultante ser aproximadamente nula, embora cada domínio esteja magnetizado. Quando aplicamos um campo externo, os domínios favoravelmente orientados crescem à custa dos menos favoráveis, por movimento das paredes. Com campos maiores, ocorre rotação da magnetização até se aproximar da saturação. A imagem de fundo, obtida por microscopia Kerr, evidencia que os domínios são estruturas reais observáveis por técnicas especializadas. O desenho sobreposto simplifica a organização para fins didáticos e não reproduz a micrografia.</aside>
-</section>
-
-<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/B-H_loops.png?width=2400" data-background-size="cover">
-  <div class="eyebrow">20 · Callister · Seção 20.7</div>
-  <h2>Histerese: o material guarda a história do campo</h2>
-  <div class="two-thirds">
-    <div>
-      <p class="subhead">A resposta B–H não percorre o mesmo caminho quando o campo é aumentado e depois invertido.</p>
-      <ul class="bullets">
-        <li><strong>Saturação:</strong> os domínios estão praticamente alinhados.</li>
-        <li><strong>Remanência (B<sub>r</sub>):</strong> fluxo residual quando H volta a zero.</li>
-        <li><strong>Coercividade (H<sub>c</sub>):</strong> campo inverso necessário para levar B a zero.</li>
-        <li><strong>Área do ciclo:</strong> energia dissipada por ciclo e por volume.</li>
-      </ul>
-    </div>
-    <svg class="diagram" viewBox="0 0 560 410" role="img" aria-label="Laço de histerese B-H com saturação, remanência e coercividade">
-      <path d="M48 204H520M280 365V28" class="axis"/>
-      <text x="512" y="230">H</text><text x="292" y="28">B</text><text x="22" y="211">0</text>
-      <path d="M85 75C115 70 136 88 165 125C194 162 218 175 280 175C342 175 366 162 395 125C424 88 445 70 475 75" stroke="#79e1d4" stroke-width="4" fill="none"/>
-      <path d="M475 75C445 80 424 96 395 130C366 164 342 236 280 236C218 236 194 244 165 279C136 313 115 330 85 333" stroke="#79e1d4" stroke-width="4" fill="none"/>
-      <path d="M85 333C115 328 136 310 165 276C194 242 218 236 280 236C342 236 366 244 395 278C424 312 445 330 475 333" stroke="#ffc477" stroke-width="2" fill="none" opacity=".8"/>
-      <path d="M280 175V204M280 236V204M165 204V175M395 204V236" stroke="#ffc477" stroke-width="2" stroke-dasharray="5 5"/>
-      <path d="M165 175H280M280 236H395" stroke="#83baff" stroke-width="2" stroke-dasharray="5 5"/>
-      <text x="296" y="168" fill="#ffc477">+Bᵣ</text><text x="296" y="255" fill="#ffc477">−Bᵣ</text>
-      <text x="135" y="225" fill="#83baff">−Hc</text><text x="392" y="225" fill="#83baff">+Hc</text>
-      <text x="80" y="55">−saturação</text><text x="385" y="55">+saturação</text>
-    </svg>
-  </div>
-  <div class="source">Base: Callister, seção 20.7, pp. 752–754; figuras 20.13–20.15.</div>
-  <aside class="notes">A histerese é a defasagem entre a resposta magnética do material e o campo aplicado. Quando começamos a aumentar H em uma amostra inicialmente desmagnetizada, os domínios favoráveis crescem e a magnetização aumenta até atingir a saturação. Se o campo é reduzido, a curva não retorna pela mesma trajetória. Quando H chega a zero, ainda permanece uma densidade de fluxo magnético: essa é a remanência, indicada por Br. Para reduzir B a zero, é necessário aplicar um campo no sentido oposto; a magnitude desse campo é chamada coercividade, Hc. Ao continuar aumentando o campo inverso, a amostra atinge saturação na direção oposta. Invertendo novamente o campo, completa-se o ciclo de histerese. A explicação microscópica envolve a dificuldade de mover as paredes de domínio: defeitos, inclusões, tensões e outras barreiras fazem com que a estrutura não acompanhe instantaneamente a inversão do campo. A área do ciclo representa a energia dissipada por unidade de volume em cada ciclo de magnetização. O gráfico é esquemático e não corresponde a dados experimentais de um material específico.</aside>
-</section>
-
-<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Ferromagnet_magnetization_and_magnetic_domains_and_hysteresis.svg?width=2400" data-background-size="cover">
-  <div class="eyebrow">21 · Seleção magnética</div>
-  <h2>Materiais macios e duros: escolher pela curva</h2>
-  <div class="grid2">
-    <div class="panel">
-      <h3 class="accent">Magneticamente macios</h3>
-      <p>Baixa coercividade, alta permeabilidade e ciclo estreito. Magnetizam e desmagnetizam com facilidade.</p>
-      <div class="statline"><div><div class="big">H<sub>c</sub> baixo</div><div class="caption">campo inverso menor</div></div></div>
-      <ul class="bullets"><li>Aço elétrico silicioso laminado: núcleos de transformadores e motores.</li><li>Ferritas macias: núcleos de alta frequência e indutores.</li><li>Permalloy: blindagem e componentes de alta permeabilidade.</li></ul>
-    </div>
-    <div class="panel">
-      <h3 class="amber">Magneticamente duros</h3>
-      <p>Alta remanência e coercividade. Mantêm a magnetização mesmo após retirar o campo externo.</p>
-      <div class="statline"><div><div class="big">H<sub>c</sub> alto</div><div class="caption">resistência à desmagnetização</div></div></div>
-      <ul class="bullets"><li>NdFeB: motores compactos, alto-falantes e atuadores.</li><li>SmCo: ímãs permanentes para temperaturas mais elevadas.</li><li>Ferritas duras e AlNiCo: ímãs econômicos e aplicações específicas.</li></ul>
-    </div>
-  </div>
-  <div class="callout"><p>Maciez magnética reduz perdas em campos alternados; dureza magnética preserva a magnetização em ímãs permanentes.</p></div>
-  <div class="source">Base: Cullity & Graham, caps. 13–14; Callister, seção 20.7.</div>
-  <aside class="notes">A curva de histerese permite comparar materiais e escolher aquele que melhor atende a uma aplicação. Materiais magneticamente macios apresentam baixa coercividade e ciclo estreito. Eles são fáceis de magnetizar e desmagnetizar, o que é desejável em núcleos submetidos a campos alternados, como transformadores, motores e indutores. O aço elétrico silicioso é empregado em núcleos laminados; as lâminas reduzem correntes parasitas e a composição contribui para controlar as perdas. Ferritas macias são úteis em núcleos de alta frequência, e ligas como permalloy podem oferecer alta permeabilidade. Materiais magneticamente duros, por outro lado, apresentam coercividade e remanência elevadas. Eles precisam resistir à desmagnetização para funcionar como ímãs permanentes. NdFeB oferece alto produto energético e permite dispositivos compactos; SmCo é interessante em aplicações de temperatura mais elevada; ferritas duras e AlNiCo continuam relevantes em aplicações nas quais custo, estabilidade ou temperatura definem a escolha. A decisão de engenharia considera também corrosão, fragilidade, custo e temperatura máxima de operação.</aside>
-</section>
-
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Sparc_february_2018.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">22 · Síntese</div>
+  <div class="eyebrow">23 · Síntese</div>
   <h2>Do momento atômico à tecnologia</h2>
   <div class="flow" style="margin-top:24px">
     <div class="step"><div class="label">Escala atômica</div><h3>Spin e órbita</h3><p class="small">Origem dos momentos</p></div><div class="arrow">→</div>
@@ -890,7 +890,7 @@
 </section>
 
 <section data-background-color="#071521" data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Crystal_systems.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">23 · Fontes e referências</div>
+  <div class="eyebrow">24 · Fontes e referências</div>
   <h2>Referências bibliográficas</h2>
   <ol class="reference-list">
     <li><strong>CALLISTER, William D.; RETHWISCH, David G.</strong> Excerto fornecido: seção 20.6, “Influência da temperatura sobre o comportamento magnético”, e seção 20.7, “Domínios e histereses”, pp. impressas 751–754. Base para temperaturas de Curie e Néel, domínios, saturação, remanência e coercividade.</li>
@@ -903,7 +903,6 @@
   <div class="source">Imagens e créditos de uso: consulte README.md no repositório.</div>
   <aside class="notes">As referências principais desta apresentação são os três materiais fornecidos. O trecho de Callister corresponde às seções 20.6 e 20.7, nas páginas impressas 751 a 754, e sustenta a discussão sobre influência da temperatura, temperaturas de Curie e Néel, domínios e histerese. Cullity e Graham fornecem a fundamentação dos momentos magnéticos eletrônicos, dos diferentes tipos de ordenamento, da anisotropia e dos materiais magnéticos macios e duros; o PDF enviado contém os capítulos 3 a 7 e 13 a 16 da segunda edição. O PDF de Supercondutividade, capítulos VII a X, fundamenta a explicação da interação elétron–rede, dos fônons, dos pares de Cooper e da teoria BCS. As fontes externas foram usadas para complementar exemplos de aplicações, especialmente a demonstração do efeito Meissner, a aplicação em magnetos para ressonância magnética e aplicações tecnológicas adicionais. As imagens fotográficas possuem créditos listados no README. Os diagramas vetoriais apresentados ao longo dos slides foram reconstruídos para fins didáticos e não são reproduções das figuras dos livros.</aside>
 </section>
-
 </div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
