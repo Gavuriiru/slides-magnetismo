@@ -465,20 +465,93 @@
         <div><b>Outras contribuições</b><span>Forma, tensão mecânica e anisotropia induzida por processamento.</span></div>
       </div>
     </div>
-    <svg class="diagram" viewBox="0 0 500 360" role="img" aria-label="Eixo fácil e eixo difícil de magnetização">
-      <circle cx="250" cy="175" r="115" stroke="#547a8d" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
-      <path d="M250 175L420 175" stroke="#79e1d4" stroke-width="5"/><path d="M402 163L422 175L402 187" stroke="#79e1d4" stroke-width="4" fill="none"/>
-      <path d="M250 175L250 32" stroke="#ffc477" stroke-width="5"/><path d="M238 50L250 30L262 50" stroke="#ffc477" stroke-width="4" fill="none"/>
-      <path d="M250 175L135 290" stroke="#83baff" stroke-width="2" stroke-dasharray="5 5"/>
-      <circle cx="250" cy="175" r="8" fill="#fff"/>
-      <text x="336" y="205" fill="#79e1d4">eixo fácil</text><text x="268" y="42" fill="#ffc477">eixo difícil</text>
-      <text x="80" y="322" class="mutetext">esquema ilustrativo de anisotropia uniaxial</text>
-    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" class="diagram anisotropy-graph" role="img" aria-label="Curvas de magnetização em função do campo magnético para as direções cristalográficas [100], [110] e [111] em ferro e níquel">
+  <style>
+    .axis-line{stroke:#b8cbd3;stroke-width:1.5;fill:none}
+    .grid-line{stroke:#526b7b;stroke-width:1.2;fill:none}
+    .tick-line{stroke:#bdced7;stroke-width:1.5;fill:none}
+    .curve-fe{stroke:#edc58e;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .curve-ni{stroke:#83e5d6;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .pointer-line{stroke:#d6e3ea;stroke-width:1.3;fill:none}
+    .text-label{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14.5px;fill:#e5edf1}
+    .text-italic{font-style:italic}
+    .text-super{font-size:10.5px}
+  </style>
+  <defs>
+    <marker id="anisotropy-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 1.5L8 5L0 8.5Z" fill="#d6e3ea"/>
+    </marker>
+  </defs>
+
+  <!-- Grade e eixos -->
+  <line x1="172" y1="30" x2="172" y2="430" class="grid-line"/>
+  <line x1="264" y1="30" x2="264" y2="430" class="grid-line"/>
+  <line x1="356" y1="30" x2="356" y2="430" class="grid-line"/>
+  <line x1="448" y1="30" x2="448" y2="430" class="grid-line"/>
+  <line x1="80" y1="230" x2="540" y2="230" class="grid-line"/>
+
+  <!-- Marcações -->
+  <line x1="172" y1="430" x2="172" y2="420" class="tick-line"/>
+  <line x1="264" y1="430" x2="264" y2="420" class="tick-line"/>
+  <line x1="356" y1="430" x2="356" y2="420" class="tick-line"/>
+  <line x1="448" y1="430" x2="448" y2="420" class="tick-line"/>
+  <line x1="172" y1="30" x2="172" y2="40" class="tick-line"/>
+  <line x1="264" y1="30" x2="264" y2="40" class="tick-line"/>
+  <line x1="356" y1="30" x2="356" y2="40" class="tick-line"/>
+  <line x1="448" y1="30" x2="448" y2="40" class="tick-line"/>
+  <line x1="80" y1="230" x2="90" y2="230" class="tick-line"/>
+  <line x1="540" y1="230" x2="530" y2="230" class="tick-line"/>
+
+  <!-- Ferro: curvas para as direções cristalográficas -->
+  <path d="M80 430L81.5 230C82.5 140 86 112 102 96C112 88 122 88 135 88L512 88" class="curve-fe"/>
+  <path d="M80 430L81.5 230C82.5 208 86 196 108 182C165 150 270 116 356 102C405 94 435 90 446 90" class="curve-fe"/>
+  <path d="M80 430L81.5 265C83 242 92 222 128 198C195 162 285 128 356 102C402 88 445 86 512 86" class="curve-fe"/>
+
+  <!-- Níquel: curvas para as direções cristalográficas -->
+  <path d="M80 430L81.5 360C83 342 90 333 108 333L498 333" class="curve-ni"/>
+  <path d="M80 430L81.5 372C83 360 96 352 130 344C168 336 200 333 227 333L498 333" class="curve-ni"/>
+  <path d="M80 430L81.5 380C84 368 105 360 155 348C195 339 220 333 241 333L498 333" class="curve-ni"/>
+
+  <!-- Moldura do campo de dados -->
+  <rect x="80" y="30" width="460" height="400" class="axis-line"/>
+
+  <!-- Escala da magnetização -->
+  <text x="72" y="35" text-anchor="end" class="text-label">2,0</text>
+  <text x="72" y="235" text-anchor="end" class="text-label">1,0</text>
+  <text x="72" y="434" text-anchor="end" class="text-label">0</text>
+
+  <!-- Escala do campo magnético -->
+  <text x="80" y="452" text-anchor="middle" class="text-label">0</text>
+  <text x="172" y="452" text-anchor="middle" class="text-label">10.000</text>
+  <text x="264" y="452" text-anchor="middle" class="text-label">20.000</text>
+  <text x="356" y="452" text-anchor="middle" class="text-label">30.000</text>
+  <text x="448" y="452" text-anchor="middle" class="text-label">40.000</text>
+  <text x="540" y="452" text-anchor="middle" class="text-label">50.000</text>
+  <text x="310" y="482" text-anchor="middle" class="text-label">Intensidade do campo magnético, <tspan class="text-italic">H</tspan> (A/m)</text>
+  <text x="26" y="230" text-anchor="middle" transform="rotate(-90 26 230)" class="text-label">Magnetização, <tspan class="text-italic">M</tspan> (10<tspan dy="-5" class="text-super">6</tspan><tspan dy="5"> A/m)</tspan></text>
+
+  <!-- Direções e identificação dos materiais -->
+  <text x="150" y="76" text-anchor="middle" class="text-label">[100]</text>
+  <text x="342" y="76" text-anchor="middle" class="text-label">Ferro</text>
+  <text x="168" y="138" text-anchor="middle" class="text-label">[110]</text>
+  <text x="218" y="180" text-anchor="middle" class="text-label">[111]</text>
+
+  <text x="103" y="318" text-anchor="middle" class="text-label">A</text>
+  <text x="225" y="318" text-anchor="middle" class="text-label">B</text>
+  <text x="242" y="318" text-anchor="middle" class="text-label">C</text>
+  <text x="378" y="320" text-anchor="middle" class="text-label">Níquel</text>
+  <text x="135" y="302" text-anchor="middle" class="text-label">[111]</text>
+  <line x1="130" y1="307" x2="117" y2="331" class="pointer-line" marker-end="url(#anisotropy-arrow)"/>
+  <text x="122" y="385" text-anchor="middle" class="text-label">[110]</text>
+  <line x1="120" y1="369" x2="115" y2="351" class="pointer-line" marker-end="url(#anisotropy-arrow)"/>
+  <text x="184" y="385" text-anchor="middle" class="text-label">[100]</text>
+  <line x1="180" y1="369" x2="165" y2="349" class="pointer-line" marker-end="url(#anisotropy-arrow)"/>
+</svg>
   </div>
   <div class="callout"><p>Aplicação: a anisotropia ajuda a estabilizar a magnetização em ímãs permanentes e em elementos de armazenamento magnético.</p></div>
   <div class="image-credit">Vetor de magnetização em eixos cristalográficos cúbicos · INSA-4GP-gr4bis · CC BY-SA 4.0</div>
   <div class="source">Base: Cullity & Graham, cap. 7, especialmente seção 7.5; cap. 14, ímãs permanentes.</div>
-  <aside class="notes">Anisotropia magnética significa que as propriedades ou a energia magnética dependem da direção em que a magnetização aponta. Em um cristal, existem direções mais favoráveis, chamadas eixos fáceis, e direções menos favoráveis, chamadas eixos difíceis. A anisotropia magnetocristalina está relacionada principalmente ao acoplamento entre spin e órbita: a orientação dos momentos fica ligada, indiretamente, à simetria da rede cristalina. Cullity ressalta que não existe uma regra simples que permita prever o eixo fácil apenas observando a direção de maior densidade atômica. Além da contribuição cristalina, a forma do corpo pode favorecer determinadas orientações por causa do campo desmagnetizante; tensões e deformações também podem modificar a anisotropia por magnetostricção. Em ímãs permanentes, uma anisotropia elevada ajuda a resistir à rotação da magnetização e contribui para a coercividade. Materiais como NdFeB, SmCo e ferritas hexagonais aproveitam essa característica. Em dispositivos de armazenamento magnético, a estabilidade da direção da magnetização é igualmente importante para preservar a informação.</aside>
+  <aside class="notes">Anisotropia magnética significa que as propriedades ou a energia magnética dependem da direção em que a magnetização aponta. Em um cristal, existem direções mais favoráveis, chamadas eixos fáceis, e direções menos favoráveis, chamadas eixos difíceis. O gráfico compara a magnetização em função do campo aplicado para diferentes direções cristalográficas no ferro e no níquel. As curvas não coincidem: a intensidade de campo necessária para aproximar a magnetização da saturação depende da direção escolhida, evidenciando a anisotropia. A anisotropia magnetocristalina está relacionada principalmente ao acoplamento entre spin e órbita: a orientação dos momentos fica ligada, indiretamente, à simetria da rede cristalina. Cullity ressalta que não existe uma regra simples que permita prever o eixo fácil apenas observando a direção de maior densidade atômica. Além da contribuição cristalina, a forma do corpo pode favorecer determinadas orientações por causa do campo desmagnetizante; tensões e deformações também podem modificar a anisotropia por magnetostricção. Em ímãs permanentes, uma anisotropia elevada ajuda a resistir à rotação da magnetização e contribui para a coercividade. Materiais como NdFeB, SmCo e ferritas hexagonais aproveitam essa característica. Em dispositivos de armazenamento magnético, a estabilidade da direção da magnetização é igualmente importante para preservar a informação.</aside>
 </section>
 
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Liquid_oxygen_in_a_magnet.jpg?width=2400" data-background-size="cover">
