@@ -365,22 +365,42 @@
   <div class="grid2">
     <div class="panel">
       <h3 class="pink">Diamagnetismo</h3>
-      <svg class="diagram" viewBox="0 0 420 150" role="img" aria-label="Momento induzido oposto ao campo">
-        <path d="M28 72H390" stroke="#83baff" stroke-width="3"/>
-        <path d="M375 62L390 72L375 82" stroke="#83baff" stroke-width="3" fill="none"/>
-        <path d="M210 45V108" stroke="#ff9eae" stroke-width="4"/>
-        <path d="M201 98L210 110L219 98" stroke="#ff9eae" stroke-width="3" fill="none"/>
-        <text x="26" y="42">H aplicado →</text><text x="226" y="116" class="mutetext">momento induzido ←</text>
+      <svg class="diagram" viewBox="0 0 420 150" role="img" aria-label="Campo aplicado para a direita e momento diamagnético induzido em sentido oposto">
+        <defs>
+          <marker id="diaFieldArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#83baff"/></marker>
+          <marker id="diaMomentArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9eae"/></marker>
+        </defs>
+        <text x="28" y="27">Campo aplicado (H)</text>
+        <line x1="38" y1="48" x2="382" y2="48" stroke="#83baff" stroke-width="3" marker-end="url(#diaFieldArrow)"/>
+        <circle cx="210" cy="100" r="5" fill="#f5f7f8"/>
+        <line x1="370" y1="100" x2="50" y2="100" stroke="#ff9eae" stroke-width="4" marker-end="url(#diaMomentArrow)"/>
+        <text x="130" y="132" class="mutetext">momento induzido (μ) em sentido oposto</text>
       </svg>
       <ul class="bullets"><li>Resposta induzida contrária ao campo.</li><li>Susceptibilidade pequena e negativa.</li><li>Fraca dependência com a temperatura.</li></ul>
       <p class="small">Exemplos: água, bismuto, cobre e materiais com camadas eletrônicas completas.</p>
     </div>
     <div class="panel">
       <h3 class="accent">Paramagnetismo</h3>
-      <svg class="diagram" viewBox="0 0 420 150" role="img" aria-label="Momentos atômicos que se alinham parcialmente">
-        <g stroke="#ffc477" stroke-width="4" fill="none"><path d="M56 105L56 48M135 105L135 61M214 105L214 38M293 105L293 70M372 105L372 47"/></g>
-        <g stroke="#79e1d4" stroke-width="2" fill="none"><path d="M48 58L56 43L64 58M127 71L135 56L143 71M206 48L214 33L222 48M285 80L293 65L301 80M364 57L372 42L380 57"/></g>
-        <text x="22" y="132" class="mutetext">alinhamento parcial com H →</text>
+      <svg class="diagram" viewBox="0 0 420 170" role="img" aria-label="Campo magnético aplicado para a direita e momentos paramagnéticos de mesmo módulo com orientação parcialmente favorecida pelo campo">
+        <defs>
+          <marker id="paraFieldArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#83baff"/></marker>
+          <marker id="paraMomentArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ffc477"/></marker>
+        </defs>
+        <text x="24" y="22">Campo aplicado (H)</text>
+        <line x1="30" y1="42" x2="390" y2="42" stroke="#83baff" stroke-width="3" marker-end="url(#paraFieldArrow)"/>
+        <g fill="#f5f7f8" opacity=".9">
+          <circle cx="48" cy="104" r="4"/><circle cx="112" cy="104" r="4"/><circle cx="176" cy="104" r="4"/>
+          <circle cx="240" cy="104" r="4"/><circle cx="304" cy="104" r="4"/><circle cx="368" cy="104" r="4"/>
+        </g>
+        <g stroke="#ffc477" stroke-width="4" stroke-linecap="round" marker-end="url(#paraMomentArrow)">
+          <line x1="48" y1="104" x2="77" y2="80"/>
+          <line x1="112" y1="104" x2="143" y2="113"/>
+          <line x1="176" y1="104" x2="205" y2="83"/>
+          <line x1="240" y1="104" x2="269" y2="115"/>
+          <line x1="304" y1="104" x2="333" y2="83"/>
+          <line x1="368" y1="104" x2="399" y2="98"/>
+        </g>
+        <text x="28" y="151" class="mutetext">μ de mesmo módulo; orientações tendem a acompanhar H</text>
       </svg>
       <ul class="bullets"><li>Átomos/íons possuem momentos permanentes.</li><li>O campo produz alinhamento parcial: χ positiva.</li><li>Agitação térmica enfraquece o alinhamento.</li></ul>
       <p class="small">Exemplos: oxigênio molecular, alumínio e alguns sais de metais de transição e terras raras.</p>
@@ -408,12 +428,25 @@
     </div>
     <div class="panel">
       <h3 class="pink">Ferrimagnetismo</h3>
-      <svg class="diagram" viewBox="0 0 300 110"><g stroke="#ff9eae" stroke-width="4"><path d="M25 80V25M75 25V80M125 80V25M175 25V80M225 80V25M275 25V80"/></g><g fill="#ff9eae"><path d="M17 35L25 20L33 35M67 70L75 85L83 70M117 35L125 20L133 35M167 70L175 85L183 70M217 35L225 20L233 35M267 70L275 85L283 70"/></g><path d="M150 10V0" stroke="#fff" stroke-width="3"/></svg>
+      <svg class="diagram" viewBox="0 0 300 150" role="img" aria-label="Sub-redes ferrimagnéticas antiparalelas com momentos de magnitudes diferentes">
+        <defs><marker id="ferriArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9eae"/></marker></defs>
+        <line x1="15" y1="88" x2="285" y2="88" stroke="#7f96a3" stroke-width="1.5" stroke-dasharray="4 5"/>
+        <g stroke="#ff9eae" stroke-width="4" stroke-linecap="round" marker-end="url(#ferriArrow)">
+          <line x1="32" y1="88" x2="32" y2="22"/>
+          <line x1="77" y1="88" x2="77" y2="121"/>
+          <line x1="122" y1="88" x2="122" y2="22"/>
+          <line x1="167" y1="88" x2="167" y2="121"/>
+          <line x1="212" y1="88" x2="212" y2="22"/>
+          <line x1="257" y1="88" x2="257" y2="121"/>
+        </g>
+        <g fill="#ff9eae"><circle cx="32" cy="88" r="4"/><circle cx="77" cy="88" r="4"/><circle cx="122" cy="88" r="4"/><circle cx="167" cy="88" r="4"/><circle cx="212" cy="88" r="4"/><circle cx="257" cy="88" r="4"/></g>
+        <text x="18" y="143" class="mutetext">μA &gt; μB · antiparalelos, módulos diferentes</text>
+      </svg>
       <p>Sub-redes opostas, porém desiguais: resta magnetização líquida.</p>
       <p class="small">Fe<sub>3</sub>O<sub>4</sub> e ferritas; núcleos, antenas e ímãs cerâmicos.</p>
     </div>
   </div>
-  <p class="tiny">As setas representam a orientação relativa dos momentos, não os tamanhos reais nem a estrutura cristalina de cada composto.</p>
+  <p class="tiny">Nos esquemas, o comprimento das setas representa qualitativamente o módulo dos momentos: iguais no antiferromagnetismo e diferentes no ferrimagnetismo.</p>
   
   <div class="source">Base: Cullity & Graham, caps. 4–6; Callister, seção 20.6 (Fe<sub>3</sub>O<sub>4</sub> ferrimagnético).</div>
   <aside class="notes">No ferromagnetismo, a interação de troca favorece o alinhamento paralelo dos momentos vizinhos. Abaixo da temperatura de Curie, existe ordem magnética espontânea, ainda que uma amostra macroscópica desmagnetizada possa ter domínios com orientações diferentes. Ferro, cobalto e níquel são exemplos clássicos. No antiferromagnetismo, a interação favorece alinhamento antiparalelo entre sub-redes. Quando os momentos das sub-redes têm magnitudes iguais, a soma vetorial se cancela e a magnetização líquida fica muito pequena. Óxidos como MnO e NiO são exemplos didáticos. Já o ferrimagnetismo também possui sub-redes antiparalelas, mas seus momentos não se compensam completamente. A magnetita, Fe3O4, é um exemplo importante; Callister a utiliza ao discutir a variação da magnetização com a temperatura. As ferritas são compostos cerâmicos relevantes em núcleos magnéticos, componentes de radiofrequência e ímãs. A distinção entre ferro, antiferro e ferri é decisiva para interpretar a magnetização observada e escolher o material adequado.</aside>
