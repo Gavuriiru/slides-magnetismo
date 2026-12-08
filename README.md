@@ -17,7 +17,7 @@ Apresentação acadêmica em português brasileiro, construída com [reveal.js](
 - **O**: visão geral (overview).
 - **?**: ajuda com os atalhos.
 
-A apresentação usa reveal.js e fontes hospedadas em CDN/Google Fonts, além de imagens externas. Portanto, é necessária conexão com a internet para carregar todos os recursos. Os diagramas de BCS, momentos eletrônicos, Meissner, domínios e histerese são vetores embutidos no HTML; o laço de histerese não precisa baixar um SVG externo para aparecer.
+A apresentação usa reveal.js e fontes hospedadas em CDN/Google Fonts, além de imagens externas. Portanto, é necessária conexão com a internet para carregar todos os recursos. Os diagramas de BCS, momentos eletrônicos, Meissner, domínios, o gráfico de temperatura magnética (slide 07) e o laço de histerese são vetores embutidos no HTML; os gráficos não precisam baixar SVGs externos para aparecer.
 
 ## Publicar com GitHub Pages
 
