@@ -17,7 +17,7 @@ Apresentação acadêmica em português brasileiro, construída com [reveal.js](
 - **O**: visão geral (overview).
 - **?**: ajuda com os atalhos.
 
-A apresentação usa reveal.js e fontes hospedadas em CDN/Google Fonts, além de imagens externas. Portanto, é necessária conexão com a internet para carregar todos os recursos. Os diagramas de BCS, momentos eletrônicos, Meissner, domínios e histerese são SVGs autorais embutidos no HTML.
+A apresentação usa reveal.js e fontes hospedadas em CDN/Google Fonts, além de imagens externas. Portanto, é necessária conexão com a internet para carregar todos os recursos. Os diagramas de BCS, momentos eletrônicos, Meissner e domínios são SVGs autorais embutidos no HTML. O laço do slide 10 é uma adaptação de um SVG da Wikimedia Commons, com atribuição e licença indicadas abaixo.
 
 ## Publicar com GitHub Pages
 
@@ -105,4 +105,4 @@ Os 25 slides usam 25 imagens de fundo distintas. A lista abaixo segue a nova ord
 - O valor de temperatura de Curie do níquel (335 °C) foi mantido conforme o trecho de Callister disponibilizado, mesmo que outras tabelas possam apresentar valores de referência diferentes.
 - A expulsão total de fluxo é válida no regime Meissner; supercondutores do tipo II apresentam penetração de fluxo quantizado no estado misto, entre os campos críticos (H_{c1}) e (H_{c2}).
 - A teoria BCS descreve supercondutores convencionais; não se deve assumir que a versão simples do mecanismo elétron–fônon explique integralmente todos os supercondutores não convencionais, como os cupratos.
-- Diagramas vetoriais são esquemas didáticos autorais, não desenhos em escala ou reprodução de figuras protegidas dos livros.
+- Diagramas vetoriais são esquemas didáticos autorais, não desenhos em escala ou reprodução de figuras protegidas dos livros. **Exceção:** o laço de histerese do slide 10 foi adaptado de Ndthe, [HysteresisSVG.svg](https://commons.wikimedia.org/wiki/File:HysteresisSVG.svg), Wikimedia Commons, licença [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). O original representa histerese ferroelétrica (D–E); nesta apresentação, o desenho foi recolorido e os rótulos foram adaptados para as grandezas magnéticas B–H. A adaptação mantém a licença CC BY-SA 3.0.
