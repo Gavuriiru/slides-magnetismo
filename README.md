@@ -60,8 +60,8 @@ As imagens abaixo são carregadas diretamente dos sites de origem; não foram co
 - **Magneto supercondutor de ressonância magnética:** [IEEE Spectrum](https://spectrum.ieee.org/the-worlds-most-powerful-mri-takes-shape).
 - **Slide 01 — Campo magnético visualizado com limalhas de ferro:** [Timovn — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Visualisation_magnetic_field.jpg), 4.160 × 3.120 px, CC BY 4.0.
 - **Slide 02 — Representação histórica do spin eletrônico:** [Vysotsky — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ElectronSpinLeiden2017.jpg), 5.472 × 3.648 px, CC BY-SA 4.0.
-- **Slide 17 — Vetor de magnetização em eixos cristalográficos cúbicos:** [INSA-4GP-gr4bis — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vecteur_d%27aimantation_%28M%29_dans_un_rep%C3%A8re_cristallographique_pour_un_r%C3%A9seau_cubique.jpg), 1.760 × 1.092 px, CC BY-SA 4.0.
-- **Slide 20 — Micrografia de domínios em granada de ferro-bismuto:** [DMGualtieri — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Magnetic_stripe_domains.jpg), 640 × 480 px, CC BY-SA 3.0.
+- **Slide 06 — Vetor de magnetização em eixos cristalográficos cúbicos:** [INSA-4GP-gr4bis — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vecteur_d%27aimantation_%28M%29_dans_un_rep%C3%A8re_cristallographique_pour_un_r%C3%A9seau_cubique.jpg), 1.760 × 1.092 px, CC BY-SA 4.0.
+- **Slide 09 — Micrografia de domínios em granada de ferro-bismuto:** [DMGualtieri — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Magnetic_stripe_domains.jpg), 640 × 480 px, CC BY-SA 3.0.
 - **Núcleos de transformadores com aço elétrico:** [GNEE Electric — Electrical Steel Transformer Cores](https://www.chinasiliconsteel.com/Content/uploads/2023979243/20230525172502022a5c11a2db4ec3accc0ac0a121891a.jpg?size=550x0).
 
 As imagens são usadas como fundos ilustrativos e mantêm seus créditos nos respectivos sites. Para redistribuição comercial ou publicação fora do contexto acadêmico, confirme as licenças junto aos titulares ou substitua-as por imagens com licença compatível.
@@ -69,33 +69,33 @@ As imagens são usadas como fundos ilustrativos e mantêm seus créditos nos res
 
 ## Imagens de fundo por slide — Wikimedia Commons
 
-Os 25 slides usam agora **25 imagens de fundo distintas**, com endereços diretos para os arquivos originais (parâmetro de largura solicitado de até 2.400 px, quando disponível). As páginas abaixo identificam autoria, origem e licença de cada arquivo. A imagem é escurecida por uma sobreposição em gradiente para manter o texto legível, sem ocultar a fotografia.
+Os 25 slides usam 25 imagens de fundo distintas. A lista abaixo segue a nova ordem da apresentação, considerando a capa como slide 00. As páginas indicadas identificam autoria, origem e licença de cada arquivo.
 
-- Slide 00 — [Magnet levitating on top of superconductor cooled by liquid nitrogen](https://commons.wikimedia.org/wiki/File:Magnet_levitating_on_top_of_superconductor_cooled_by_liquid_nitrogen.jpg) — 4.048 × 3.036 px
-- Slide 01 — [Visualisation magnetic field](https://commons.wikimedia.org/wiki/File:Visualisation_magnetic_field.jpg) — 4.160 × 3.120 px
-- Slide 02 — [ElectronSpinLeiden2017](https://commons.wikimedia.org/wiki/File:ElectronSpinLeiden2017.jpg) — 5.472 × 3.648 px
-- Slide 03 — [Types of Magnetism](https://commons.wikimedia.org/wiki/File:Types_of_Magnetism.jpg)
-- Slide 04 — [Superconducting magnet cutaway 2](https://commons.wikimedia.org/wiki/File:Superconducting_magnet_cutaway_2.jpg)
-- Slide 05 — [Wire for ITER superconducting magnets](https://commons.wikimedia.org/wiki/File:Wire_for_ITER_superconducting_magnets_(41809722091).jpg)
-- Slide 06 — [V3GaWire](https://commons.wikimedia.org/wiki/File:V3GaWire.jpg)
-- Slide 07 — [Superconducting magnet — constant magnetic field](https://commons.wikimedia.org/wiki/File:Superconducting_magnet._The_effect_of_a_constant_magnetic_field.jpg)
-- Slide 08 — [Superconductor vortex effect on a ferrofluid](https://commons.wikimedia.org/wiki/File:Superconductor_vortex_effect_on_a_ferrofluid.jpg)
-- Slide 09 — [W7-X exhibit superconductor](https://commons.wikimedia.org/wiki/File:W7-X_exhibit_superconductor.jpg)
-- Slide 10 — [Superconducting Magnets J-PARC](https://commons.wikimedia.org/wiki/File:Superconducting_Magnets_J-PARC.jpg)
-- Slide 11 — [Superconducting Magnetic Separator Cryostat](https://commons.wikimedia.org/wiki/File:Superconducting_Magnetic_Separator_Cryostat.jpg)
-- Slide 12 — [Superconducting magnet cutaway](https://commons.wikimedia.org/wiki/File:Superconducting_magnet_cutaway.jpg)
-- Slide 13 — [MRI Scanner](https://commons.wikimedia.org/wiki/File:MRI_Scanner.jpg)
-- Slide 14 — [Accélérateur de science](https://commons.wikimedia.org/wiki/File:Accélérateur_de_science.jpg)
-- Slide 15 — [Diamagnetism levitation simple experiment](https://commons.wikimedia.org/wiki/File:Diamagnetism_levitation_simple_experiment.jpg)
-- Slide 16 — [Ferromagnetic domains in spiral pattern for Fe60Al40](https://commons.wikimedia.org/wiki/File:Ferromagnetic_domains_in_spiral_pattern_for_Fe60Al40.jpg)
-- Slide 17 — [Vetor de magnetização em eixos cristalográficos cúbicos](https://commons.wikimedia.org/wiki/File:Vecteur_d%27aimantation_%28M%29_dans_un_rep%C3%A8re_cristallographique_pour_un_r%C3%A9seau_cubique.jpg) — 1.760 × 1.092 px
-- Slide 18 — [Liquid oxygen in a magnet](https://commons.wikimedia.org/wiki/File:Liquid_oxygen_in_a_magnet.jpg)
-- Slide 19 — [Curie temp1](https://commons.wikimedia.org/wiki/File:Curie_temp1.PNG)
-- Slide 20 — [Magnetic stripe domains](https://commons.wikimedia.org/wiki/File:Magnetic_stripe_domains.jpg)
-- Slide 21 — [B-H loops](https://commons.wikimedia.org/wiki/File:B-H_loops.png)
-- Slide 22 — [Ferromagnet magnetization, domains and hysteresis](https://commons.wikimedia.org/wiki/File:Ferromagnet_magnetization_and_magnetic_domains_and_hysteresis.svg)
-- Slide 23 — [Sparc february 2018](https://commons.wikimedia.org/wiki/File:Sparc_february_2018.jpg)
-- Slide 24 — [Crystal systems](https://commons.wikimedia.org/wiki/File:Crystal_systems.jpg)
+- Slide 00 — [Demonstração de levitação de supercondutor](https://commons.wikimedia.org/wiki/File:Magnet_levitating_on_top_of_superconductor_cooled_by_liquid_nitrogen.jpg)
+- Slide 01 — [Visualização de campo magnético](https://commons.wikimedia.org/wiki/File:Visualisation_magnetic_field.jpg)
+- Slide 02 — [Representação histórica do spin eletrônico](https://commons.wikimedia.org/wiki/File:ElectronSpinLeiden2017.jpg)
+- Slide 03 — [Tipos de magnetismo](https://commons.wikimedia.org/wiki/File:Types_of_Magnetism.jpg)
+- Slide 04 — [Experimento de levitação diamagnética](https://commons.wikimedia.org/wiki/File:Diamagnetism_levitation_simple_experiment.jpg)
+- Slide 05 — [Domínios ferromagnéticos em padrão espiral de Fe60Al40](https://commons.wikimedia.org/wiki/File:Ferromagnetic_domains_in_spiral_pattern_for_Fe60Al40.jpg)
+- Slide 06 — [Vetor de magnetização em eixos cristalográficos cúbicos](https://commons.wikimedia.org/wiki/File:Vecteur_d%27aimantation_%28M%29_dans_un_rep%C3%A8re_cristallographique_pour_un_r%C3%A9seau_cubique.jpg)
+- Slide 07 — [Oxigênio líquido em um campo magnético](https://commons.wikimedia.org/wiki/File:Liquid_oxygen_in_a_magnet.jpg)
+- Slide 08 — [Temperatura de Curie](https://commons.wikimedia.org/wiki/File:Curie_temp1.PNG)
+- Slide 09 — [Domínios magnéticos em faixas](https://commons.wikimedia.org/wiki/File:Magnetic_stripe_domains.jpg)
+- Slide 10 — [Ciclos de histerese B–H](https://commons.wikimedia.org/wiki/File:B-H_loops.png)
+- Slide 11 — [Magnetização ferromagnética, domínios e histerese](https://commons.wikimedia.org/wiki/File:Ferromagnet_magnetization_and_magnetic_domains_and_hysteresis.svg)
+- Slide 12 — [Corte de magneto supercondutor](https://commons.wikimedia.org/wiki/File:Superconducting_magnet_cutaway_2.jpg)
+- Slide 13 — [Fio para magnetos supercondutores do ITER](https://commons.wikimedia.org/wiki/File:Wire_for_ITER_superconducting_magnets_(41809722091).jpg)
+- Slide 14 — [Fio supercondutor de V3Ga](https://commons.wikimedia.org/wiki/File:V3GaWire.jpg)
+- Slide 15 — [Magneto supercondutor sob campo magnético constante](https://commons.wikimedia.org/wiki/File:Superconducting_magnet._The_effect_of_a_constant_magnetic_field.jpg)
+- Slide 16 — [Efeito de vórtices de supercondutor em ferrofluido](https://commons.wikimedia.org/wiki/File:Superconductor_vortex_effect_on_a_ferrofluid.jpg)
+- Slide 17 — [Exposição do supercondutor W7-X](https://commons.wikimedia.org/wiki/File:W7-X_exhibit_superconductor.jpg)
+- Slide 18 — [Magnetos supercondutores do J-PARC](https://commons.wikimedia.org/wiki/File:Superconducting_Magnets_J-PARC.jpg)
+- Slide 19 — [Criostato separador magnético supercondutor](https://commons.wikimedia.org/wiki/File:Superconducting_Magnetic_Separator_Cryostat.jpg)
+- Slide 20 — [Corte de magneto supercondutor](https://commons.wikimedia.org/wiki/File:Superconducting_magnet_cutaway.jpg)
+- Slide 21 — [Scanner de ressonância magnética](https://commons.wikimedia.org/wiki/File:MRI_Scanner.jpg)
+- Slide 22 — [Acelerador científico](https://commons.wikimedia.org/wiki/File:Accélérateur_de_science.jpg)
+- Slide 23 — [Projeto SPARC](https://commons.wikimedia.org/wiki/File:Sparc_february_2018.jpg)
+- Slide 24 — [Sistemas cristalinos](https://commons.wikimedia.org/wiki/File:Crystal_systems.jpg)
 
 **Licenças e atribuição:** cada arquivo mantém a licença indicada em sua própria página do Commons. Antes de reutilizar isoladamente qualquer imagem fora desta apresentação, confira a licença específica e reproduza a atribuição exigida pelo autor. Arquivos CC BY e CC BY-SA exigem crédito; CC0 e domínio público têm condições diferentes. A apresentação não reivindica autoria das fotografias.
 
