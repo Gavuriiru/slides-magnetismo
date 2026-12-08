@@ -498,18 +498,104 @@
         <p>A ordem antiparalela desaparece; acima de T<sub>N</sub>, o material também passa a ser paramagnético.</p>
       </div>
     </div>
-    <svg class="diagram" viewBox="0 0 520 360" role="img" aria-label="Magnetização de saturação em função da temperatura">
-      <path d="M60 35V295H475" class="axis"/>
-      <path d="M60 55C170 55 240 66 295 92C344 114 362 170 372 290" stroke="#79e1d4" stroke-width="4" fill="none"/>
-      <path d="M60 115C155 115 225 128 280 156C324 184 340 218 350 290" stroke="#ffc477" stroke-width="4" fill="none"/>
-      <path d="M370 35V295M350 35V295" class="axis dash" opacity=".5"/>
-      <text x="387" y="52">T</text><text x="70" y="24">M<tspan baseline-shift="sub">s</tspan></text>
-      <text x="335" y="320">T<tspan baseline-shift="sub">c</tspan></text><text x="307" y="342" class="mutetext">esquemático</text>
-      <text x="100" y="80" fill="#79e1d4">ferro</text><text x="100" y="145" fill="#ffc477">ferri</text>
-    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 540" width="100%" height="auto" class="diagram">
+  <style>
+    .axis-line { stroke: #d6e3ea; stroke-width: 1.5; fill: none; }
+    .grid-line { stroke: #526b7b; stroke-width: 0.75; fill: none; }
+    .tick-line { stroke: #bdced7; stroke-width: 1.25; fill: none; }
+    .label-text { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 14px; fill: #e5edf1; }
+    .axis-title { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; fill: #e5edf1; }
+    .italic-bold { font-weight: bold; font-style: italic; }
+    .curve-fe { stroke: #83e5d6; stroke-width: 3.6; fill: none; stroke-linecap: round; }
+    .curve-fe3o4 { stroke: #edc58e; stroke-width: 3.6; fill: none; stroke-linecap: round; }
+  </style>
+
+  <rect width="650" height="540" fill="#0a1b2b" />
+
+  <line x1="95" y1="370" x2="555" y2="370" class="grid-line" />
+  <line x1="95" y1="275" x2="555" y2="275" class="grid-line" />
+  <line x1="95" y1="180" x2="555" y2="180" class="grid-line" />
+
+  <line x1="121.4" y1="85" x2="121.4" y2="465" class="grid-line" />
+  <line x1="193.7" y1="85" x2="193.7" y2="465" class="grid-line" />
+  <line x1="266.0" y1="85" x2="266.0" y2="465" class="grid-line" />
+  <line x1="338.2" y1="85" x2="338.2" y2="465" class="grid-line" />
+  <line x1="410.5" y1="85" x2="410.5" y2="465" class="grid-line" />
+  <line x1="482.7" y1="85" x2="482.7" y2="465" class="grid-line" />
+
+  <line x1="121.4" y1="465" x2="121.4" y2="457" class="tick-line" />
+  <line x1="193.7" y1="465" x2="193.7" y2="457" class="tick-line" />
+  <line x1="266.0" y1="465" x2="266.0" y2="457" class="tick-line" />
+  <line x1="338.2" y1="465" x2="338.2" y2="457" class="tick-line" />
+  <line x1="410.5" y1="465" x2="410.5" y2="457" class="tick-line" />
+  <line x1="482.7" y1="465" x2="482.7" y2="457" class="tick-line" />
+
+  <text x="121.4" y="485" text-anchor="middle" class="label-text">–200</text>
+  <text x="193.7" y="485" text-anchor="middle" class="label-text">0</text>
+  <text x="266.0" y="485" text-anchor="middle" class="label-text">200</text>
+  <text x="338.2" y="485" text-anchor="middle" class="label-text">400</text>
+  <text x="410.5" y="485" text-anchor="middle" class="label-text">600</text>
+  <text x="482.7" y="485" text-anchor="middle" class="label-text">800</text>
+  <text x="555.0" y="485" text-anchor="middle" class="label-text">1000</text>
+  <text x="325" y="518" text-anchor="middle" class="axis-title">Temperatura (°C)</text>
+
+  <line x1="107.0" y1="85" x2="107.0" y2="95" class="tick-line" />
+  <line x1="187.3" y1="85" x2="187.3" y2="95" class="tick-line" />
+  <line x1="267.6" y1="85" x2="267.6" y2="95" class="tick-line" />
+  <line x1="347.9" y1="85" x2="347.9" y2="95" class="tick-line" />
+  <line x1="428.1" y1="85" x2="428.1" y2="95" class="tick-line" />
+  <line x1="508.4" y1="85" x2="508.4" y2="95" class="tick-line" />
+
+  <text x="107.0" y="75" text-anchor="middle" class="label-text">–400</text>
+  <text x="187.3" y="75" text-anchor="middle" class="label-text">0</text>
+  <text x="267.6" y="75" text-anchor="middle" class="label-text">400</text>
+  <text x="347.9" y="75" text-anchor="middle" class="label-text">800</text>
+  <text x="428.1" y="75" text-anchor="middle" class="label-text">1200</text>
+  <text x="508.4" y="75" text-anchor="middle" class="label-text">1600</text>
+  <text x="325" y="38" text-anchor="middle" class="axis-title">Temperatura (°F)</text>
+
+  <text x="87" y="470" text-anchor="end" class="label-text">0</text>
+  <text x="87" y="375" text-anchor="end" class="label-text">0,5</text>
+  <text x="87" y="280" text-anchor="end" class="label-text">1,0</text>
+  <text x="87" y="185" text-anchor="end" class="label-text">1,5</text>
+  <text x="87" y="90" text-anchor="end" class="label-text">2,0</text>
+  <text x="35" y="275" text-anchor="middle" transform="rotate(-90 35 275)" class="axis-title">
+    Magnetização de saturação, <tspan class="italic-bold">M</tspan><tspan dy="3" font-size="11" class="italic-bold">s</tspan><tspan dy="-3"> (10</tspan><tspan dy="-5" font-size="11">6</tspan><tspan dy="5"> A/m)</tspan>
+  </text>
+
+  <line x1="546" y1="87.0" x2="555" y2="87.0" class="tick-line" />
+  <line x1="546" y1="162.6" x2="555" y2="162.6" class="tick-line" />
+  <line x1="546" y1="238.2" x2="555" y2="238.2" class="tick-line" />
+  <line x1="546" y1="313.8" x2="555" y2="313.8" class="tick-line" />
+  <line x1="546" y1="389.4" x2="555" y2="389.4" class="tick-line" />
+
+  <text x="563" y="470" text-anchor="start" class="label-text">0</text>
+  <text x="563" y="394.4" text-anchor="start" class="label-text">5.000</text>
+  <text x="563" y="318.8" text-anchor="start" class="label-text">10.000</text>
+  <text x="563" y="243.2" text-anchor="start" class="label-text">15.000</text>
+  <text x="563" y="167.6" text-anchor="start" class="label-text">20.000</text>
+  <text x="563" y="92.0" text-anchor="start" class="label-text">25.000</text>
+  <text x="628" y="275" text-anchor="middle" transform="rotate(-90 628 275)" class="axis-title">
+    Densidade do fluxo de saturação, <tspan class="italic-bold">B</tspan><tspan dy="3" font-size="11" class="italic-bold">s</tspan><tspan dy="-3"> (gauss)</tspan>
+  </text>
+
+  <rect x="95" y="85" width="460" height="380" class="axis-line" />
+
+  <path d="M 95,136.3
+           C 150,136.5 215,138.5 266,146.5
+           C 315,154.5 365,173.0 405,213.0
+           C 442,250.0 468,325.0 471.2,465" class="curve-fe" />
+
+  <path d="M 95,368.1
+           C 155,368.5 215,372.5 266,383.5
+           C 318,395.0 368,418.0 405.1,465" class="curve-fe3o4" />
+
+  <text x="392" y="192" class="label-text" style="fill:#83e5d6;font-weight:600">Fe puro</text>
+  <text x="322" y="425" class="label-text" style="fill:#edc58e;font-weight:600">Fe<tspan dy="4" font-size="11">3</tspan><tspan dy="-4">O</tspan><tspan dy="4" font-size="11">4</tspan></text>
+</svg>
   </div>
   <div class="source">Base: Callister, seção 20.6, p. 751; figura 20.10 no PDF fornecido.</div>
-  <aside class="notes">Callister explica que a temperatura influencia o comportamento magnético porque o aquecimento aumenta a magnitude das vibrações térmicas dos átomos. Essas vibrações competem com as forças de acoplamento entre os momentos magnéticos. Em materiais ferromagnéticos e ferrimagnéticos, a magnetização de saturação diminui progressivamente à medida que a temperatura sobe. Quando a temperatura de Curie é atingida, a ordem espontânea desaparece e o material passa a apresentar comportamento paramagnético. Para o antiferromagnetismo, a temperatura característica recebe o nome de temperatura de Néel. Acima dela, o ordenamento antiparalelo também desaparece. O gráfico do slide é uma representação qualitativa: Callister apresenta no PDF curvas para ferro puro e magnetita, Fe3O4. O texto informa valores de Curie para ferro, cobalto, níquel e Fe3O4 de 768, 1120, 335 e 585 graus Celsius, respectivamente. Esses valores serão destacados no próximo slide para mostrar que cada material possui uma estabilidade térmica própria.</aside>
+  <aside class="notes">Callister explica que a temperatura influencia o comportamento magnético porque o aquecimento aumenta a magnitude das vibrações térmicas dos átomos. Essas vibrações competem com as forças de acoplamento entre os momentos magnéticos. Em materiais ferromagnéticos e ferrimagnéticos, a magnetização de saturação diminui progressivamente à medida que a temperatura sobe. Quando a temperatura de Curie é atingida, a ordem espontânea desaparece e o material passa a apresentar comportamento paramagnético. Para o antiferromagnetismo, a temperatura característica recebe o nome de temperatura de Néel. Acima dela, o ordenamento antiparalelo também desaparece. O gráfico apresenta as curvas de magnetização de saturação para ferro puro e magnetita, Fe3O4. A temperatura aparece em graus Celsius no eixo horizontal inferior e em Fahrenheit no eixo superior. A escala vertical à esquerda mostra a magnetização de saturação, Ms, em milhões de ampères por metro; a escala à direita expressa a densidade de fluxo de saturação, Bs, em gauss. Observa-se que o ferro puro mantém a ordem magnética até uma temperatura mais elevada do que a magnetita. O texto informa valores de Curie para ferro, cobalto, níquel e Fe3O4 de 768, 1120, 335 e 585 graus Celsius, respectivamente. Esses valores serão destacados no próximo slide para mostrar que cada material possui uma estabilidade térmica própria.</aside>
 </section>
 
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Curie_temp1.PNG?width=2400" data-background-size="cover">
