@@ -255,18 +255,18 @@
 
 
   <style id="targeted-background-visibility-fixes">
-    /* Mais presença fotográfica nos três fundos corrigidos, sem comprometer a leitura. */
-    .reveal .backgrounds .slide-background:nth-child(1):after{
-      background:linear-gradient(100deg,rgba(3,10,19,.66) 0%,rgba(4,13,23,.40) 52%,rgba(4,13,23,.20) 100%),
-                 linear-gradient(0deg,rgba(3,10,18,.20),transparent 58%);
-    }
+    /* Ajustes de visibilidade para os slides 1, 2 e 17 (capa = índice 0). */
     .reveal .backgrounds .slide-background:nth-child(2):after{
-      background:linear-gradient(100deg,rgba(3,10,19,.82) 0%,rgba(4,13,23,.58) 50%,rgba(4,13,23,.30) 100%),
-                 linear-gradient(0deg,rgba(3,10,18,.20),transparent 58%);
+      background:linear-gradient(100deg,rgba(3,10,19,.66) 0%,rgba(4,13,23,.42) 50%,rgba(4,13,23,.24) 100%),
+                 linear-gradient(0deg,rgba(3,10,18,.18),transparent 58%);
     }
-    .reveal .backgrounds .slide-background:nth-child(17):after{
-      background:linear-gradient(100deg,rgba(3,10,19,.78) 0%,rgba(4,13,23,.54) 50%,rgba(4,13,23,.28) 100%),
-                 linear-gradient(0deg,rgba(3,10,18,.20),transparent 58%);
+    .reveal .backgrounds .slide-background:nth-child(3):after{
+      background:linear-gradient(100deg,rgba(3,10,19,.82) 0%,rgba(4,13,23,.62) 50%,rgba(4,13,23,.38) 100%),
+                 linear-gradient(0deg,rgba(3,10,18,.22),transparent 58%);
+    }
+    .reveal .backgrounds .slide-background:nth-child(18):after{
+      background:linear-gradient(100deg,rgba(3,10,19,.75) 0%,rgba(4,13,23,.50) 50%,rgba(4,13,23,.28) 100%),
+                 linear-gradient(0deg,rgba(3,10,18,.18),transparent 58%);
     }
   </style>
 
@@ -275,7 +275,7 @@
 <div class="reveal">
 <div class="slides">
 
-<section class="cover" data-background-image="https://upload.wikimedia.org/wikipedia/commons/3/38/Magnet_levitating_on_top_of_superconductor_cooled_by_liquid_nitrogen.jpg" data-background-size="cover" data-background-position="center">
+<section class="cover" data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Magnet_levitating_on_top_of_superconductor_cooled_by_liquid_nitrogen.jpg?width=2400" data-background-size="cover" data-background-position="center">
   <div class="cover-grid">
     <div>
       <div class="cover-mark">Ciência dos materiais · Física do estado sólido</div>
@@ -310,7 +310,7 @@
   <aside class="notes">Magnetismo é o conjunto de fenômenos associados à interação entre campos magnéticos e matéria. Sua origem microscópica está principalmente nos elétrons. O movimento orbital da carga eletrônica contribui para um momento magnético, e o spin do elétron também possui um momento magnético intrínseco. O momento total de um átomo é a soma vetorial das contribuições de seus elétrons. Em camadas eletrônicas completas, muitos momentos se cancelam; quando o cancelamento é incompleto, o átomo pode conservar um momento resultante. Em um sólido, não basta olhar para um átomo isolado: é preciso considerar como os momentos interagem com os vizinhos e com a rede cristalina. É essa combinação que explica por que uma substância pode ser diamagnética, paramagnética, ferromagnética ou antiferromagnética. A imagem de rede cristalina serve como referência visual: a organização atômica fornece o ambiente no qual os elétrons e seus momentos interagem.</aside>
 </section>
 
-<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Crystal_lattice_composition.png?width=2400" data-background-size="cover">
+<section data-background-image="https://upload.wikimedia.org/wikipedia/commons/4/48/ElectronSpinLeiden2017.jpg" data-background-size="cover" data-background-position="center">
   <div class="eyebrow">02 · Escala atômica</div>
   <h2>Do elétron ao momento magnético</h2>
   <div class="two-thirds">
@@ -339,6 +339,7 @@
       <text x="408" y="265">momento resultante</text>
     </svg>
   </div>
+  <div class="image-credit">Representação histórica do spin eletrônico · Vysotsky · CC BY-SA 4.0</div>
   <div class="source">Base: Cullity & Graham, cap. 3, seção 3.2–3.3.</div>
   <aside class="notes">O Cullity apresenta duas origens para o momento magnético eletrônico: o movimento orbital e o spin. O movimento orbital pode ser relacionado, de maneira intuitiva, a uma carga em circulação, que equivale a uma corrente e produz um momento magnético. O spin é uma propriedade quântica universal do elétron e também está associado a um momento magnético. É importante não interpretar o spin como uma rotação mecânica literal de uma pequena esfera: essa imagem serve apenas como recurso visual. Em um átomo com muitos elétrons, os momentos são grandezas vetoriais e precisam ser somados. Quando os momentos se cancelam completamente, o átomo não apresenta momento permanente resultante. Quando o cancelamento é parcial, permanece um momento magnético. Essa distinção é essencial para entender a diferença entre materiais constituídos por átomos sem momento permanente e materiais com momentos atômicos não compensados.</aside>
 </section>
@@ -676,7 +677,7 @@
   <aside class="notes">No diamagnetismo, a resposta aparece quando aplicamos um campo magnético. O campo modifica o movimento orbital dos elétrons e induz um momento que se opõe à variação aplicada. O resultado é uma susceptibilidade pequena e negativa. O Cullity observa que substâncias com camadas eletrônicas fechadas, como gases nobres, muitos compostos moleculares e sólidos iônicos como NaCl, apresentam esse comportamento. O diamagnetismo não é, em geral, muito sensível à temperatura. No paramagnetismo, por outro lado, existem momentos atômicos permanentes porque o cancelamento eletrônico é incompleto. Sem campo, esses momentos apontam em direções variadas e a magnetização resultante é aproximadamente nula. Ao aplicar um campo, parte deles tende a orientar-se na direção do campo, produzindo susceptibilidade positiva. A agitação térmica compete com essa tendência. Por isso, para muitos paramagnetos simples, a susceptibilidade diminui quando a temperatura aumenta, de acordo com a lei de Curie, ou com a lei de Curie–Weiss em uma descrição mais geral. Ao remover o campo, a magnetização macroscópica paramagnética desaparece, sem remanência típica de um ferromagneto.</aside>
 </section>
 
-<section data-background-image="https://upload.wikimedia.org/wikipedia/commons/a/a1/Magnetic_domains_of_grain_oriented_silicon_or_electrical_steel_2.png" data-background-size="cover">
+<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Ferromagnetic_domains_in_spiral_pattern_for_Fe60Al40.jpg?width=2400" data-background-size="cover">
   <div class="eyebrow">15 · Cullity & Graham · Caps. 4–6</div>
   <h2>Ferromagnetismo, antiferromagnetismo e ferrimagnetismo</h2>
   <div class="grid3">
@@ -700,12 +701,12 @@
     </div>
   </div>
   <p class="tiny">As setas representam a orientação relativa dos momentos, não os tamanhos reais nem a estrutura cristalina de cada composto.</p>
-  <div class="image-credit">Domínios magnéticos em aço elétrico orientado · Matesy · CC BY-SA 3.0</div>
+  
   <div class="source">Base: Cullity & Graham, caps. 4–6; Callister, seção 20.6 (Fe<sub>3</sub>O<sub>4</sub> ferrimagnético).</div>
   <aside class="notes">No ferromagnetismo, a interação de troca favorece o alinhamento paralelo dos momentos vizinhos. Abaixo da temperatura de Curie, existe ordem magnética espontânea, ainda que uma amostra macroscópica desmagnetizada possa ter domínios com orientações diferentes. Ferro, cobalto e níquel são exemplos clássicos. No antiferromagnetismo, a interação favorece alinhamento antiparalelo entre sub-redes. Quando os momentos das sub-redes têm magnitudes iguais, a soma vetorial se cancela e a magnetização líquida fica muito pequena. Óxidos como MnO e NiO são exemplos didáticos. Já o ferrimagnetismo também possui sub-redes antiparalelas, mas seus momentos não se compensam completamente. A magnetita, Fe3O4, é um exemplo importante; Callister a utiliza ao discutir a variação da magnetização com a temperatura. As ferritas são compostos cerâmicos relevantes em núcleos magnéticos, componentes de radiofrequência e ímãs. A distinção entre ferro, antiferro e ferri é decisiva para interpretar a magnetização observada e escolher o material adequado.</aside>
 </section>
 
-<section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Magnetic_domains_of_grain_oriented_silicon_or_electrical_steel.png?width=2400" data-background-size="cover">
+<section data-background-image="https://upload.wikimedia.org/wikipedia/commons/4/40/Vecteur_d%27aimantation_%28M%29_dans_un_rep%C3%A8re_cristallographique_pour_un_r%C3%A9seau_cubique.jpg" data-background-size="contain" data-background-position="center">
   <div class="eyebrow">16 · Cullity & Graham · Cap. 7</div>
   <h2>Anisotropia magnética: há direções preferenciais</h2>
   <div class="two-thirds">
@@ -729,6 +730,7 @@
     </svg>
   </div>
   <div class="callout"><p>Aplicação: a anisotropia ajuda a estabilizar a magnetização em ímãs permanentes e em elementos de armazenamento magnético.</p></div>
+  <div class="image-credit">Vetor de magnetização em eixos cristalográficos cúbicos · INSA-4GP-gr4bis · CC BY-SA 4.0</div>
   <div class="source">Base: Cullity & Graham, cap. 7, especialmente seção 7.5; cap. 14, ímãs permanentes.</div>
   <aside class="notes">Anisotropia magnética significa que as propriedades ou a energia magnética dependem da direção em que a magnetização aponta. Em um cristal, existem direções mais favoráveis, chamadas eixos fáceis, e direções menos favoráveis, chamadas eixos difíceis. A anisotropia magnetocristalina está relacionada principalmente ao acoplamento entre spin e órbita: a orientação dos momentos fica ligada, indiretamente, à simetria da rede cristalina. Cullity ressalta que não existe uma regra simples que permita prever o eixo fácil apenas observando a direção de maior densidade atômica. Além da contribuição cristalina, a forma do corpo pode favorecer determinadas orientações por causa do campo desmagnetizante; tensões e deformações também podem modificar a anisotropia por magnetostricção. Em ímãs permanentes, uma anisotropia elevada ajuda a resistir à rotação da magnetização e contribui para a coercividade. Materiais como NdFeB, SmCo e ferritas hexagonais aproveitam essa característica. Em dispositivos de armazenamento magnético, a estabilidade da direção da magnetização é igualmente importante para preservar a informação.</aside>
 </section>
@@ -812,7 +814,7 @@
       <text x="55" y="285">domínio A</text><text x="208" y="285">domínio B</text><text x="378" y="285">domínio C</text>
     </svg>
   </div>
-  <div class="image-credit">Micrografia de domínios magnéticos em granada de ferro-bismuto · DMGualtieri · CC BY-SA 3.0</div>
+  
   <div class="source">Base: Callister, seção 20.7, pp. 751–754; figura 20.11–20.13.</div>
   <aside class="notes">Callister descreve que materiais ferromagnéticos e ferrimagnéticos abaixo da temperatura de Curie são compostos por regiões chamadas domínios. Dentro de cada domínio, os momentos de dipolo estão alinhados mutuamente e a região apresenta magnetização próxima da saturação. O que muda de um domínio para outro é a direção dessa magnetização. As regiões são separadas por paredes ou contornos de domínio, nas quais a orientação dos momentos varia gradualmente. Em uma amostra macroscópica desmagnetizada, as diferentes direções podem se compensar por soma vetorial, fazendo a magnetização resultante ser aproximadamente nula, embora cada domínio esteja magnetizado. Quando aplicamos um campo externo, os domínios favoravelmente orientados crescem à custa dos menos favoráveis, por movimento das paredes. Com campos maiores, ocorre rotação da magnetização até se aproximar da saturação. A imagem de fundo, obtida por microscopia Kerr, evidencia que os domínios são estruturas reais observáveis por técnicas especializadas. O desenho sobreposto simplifica a organização para fins didáticos e não reproduz a micrografia.</aside>
 </section>
