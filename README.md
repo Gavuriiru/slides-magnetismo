@@ -17,7 +17,7 @@ Apresentação acadêmica em português brasileiro, construída com [reveal.js](
 - **O**: visão geral (overview).
 - **?**: ajuda com os atalhos.
 
-A apresentação usa reveal.js e fontes hospedadas em CDN/Google Fonts, além de imagens externas. Portanto, é necessária conexão com a internet para carregar todos os recursos. Os diagramas de BCS, momentos eletrônicos, Meissner, domínios, o gráfico de temperatura magnética (slide 07) e o laço de histerese são vetores embutidos no HTML; os gráficos não precisam baixar SVGs externos para aparecer.
+A apresentação usa reveal.js e fontes hospedadas em CDN/Google Fonts, além de imagens externas. Portanto, é necessária conexão com a internet para carregar todos os recursos. Os diagramas de BCS, momentos eletrônicos, Meissner, o gráfico de temperatura (slide 07) e o laço de histerese estão embutidos no HTML. As figuras 20.11–20.13 de domínios magnéticos são SVGs locais na pasta `assets/`, sem dependência de serviços externos.
 
 ## Publicar com GitHub Pages
 
@@ -30,7 +30,11 @@ A apresentação usa reveal.js e fontes hospedadas em CDN/Google Fonts, além de
 
 ```
 .
-├── index.html   # Slides reveal.js + diagramas SVG + notas do apresentador
+├── index.html   # Slides reveal.js + notas do apresentador
+├── assets/
+│   ├── callister-20.11.svg  # Domínios magnéticos e parede
+│   ├── callister-20.12.svg  # Parede de Bloch
+│   └── callister-20.13.svg  # Magnetização sob campo aplicado
 └── README.md    # Instruções, fontes e créditos
 ```
 
@@ -43,6 +47,8 @@ O conteúdo conceitual foi estruturado prioritariamente a partir dos três PDFs 
 - **PDF de Supercondutividade** — capítulos VII–X: interação elétron–rede, fônons, pares de Cooper, teoria BCS e propriedades do estado supercondutor.
 
 As notas de apresentação também estão em cada slide e foram escritas como texto contínuo, pronto para leitura.
+
+As figuras 20.11, 20.12 e 20.13, fornecidas em SVG para o slide 09, foram mantidas como arquivos vetoriais locais, com remoção dos fundos brancos e adaptação das cores para o tema escuro. A sequência ilustra os domínios vizinhos, a parede de Bloch e a evolução da magnetização sob campo aplicado.
 
 ## Complementação externa
 
