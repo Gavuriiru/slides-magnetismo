@@ -578,56 +578,46 @@
         <li><strong>Área do ciclo:</strong> energia dissipada por ciclo e por volume.</li>
       </ul>
     </div>
-    <svg class="diagram" viewBox="0 0 560 410" role="img" aria-label="Laço de histerese magnética B-H com saturação, remanência e coercividade">
+    <svg class="diagram" viewBox="0 0 892 752" role="img" aria-label="Laço de histerese magnética B-H, adaptado do diagrama de histerese ferroelétrica de Ndthe">
       <defs>
-        <marker id="bh-axis-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#b8cbd3"/></marker>
-        <marker id="bh-loop-arrow" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto"><path d="M0,0 L7,3.5 L0,7" fill="#83baff"/></marker>
+        <filter id="hysteresis-theme-colors" color-interpolation-filters="sRGB">
+          <feComponentTransfer>
+            <feFuncR type="table" tableValues="1 0"/>
+            <feFuncG type="table" tableValues="1 0"/>
+            <feFuncB type="table" tableValues="1 0"/>
+          </feComponentTransfer>
+        </filter>
       </defs>
-      <!-- Eixos -->
-      <path d="M38 205H526M280 376V26" class="axis" marker-end="url(#bh-axis-arrow)"/>
-      <text x="530" y="218">H</text>
-      <text x="294" y="30">B</text>
-      <text x="264" y="224" class="mutetext">0</text>
 
-      <!-- Limites de saturação -->
-      <path d="M280 70H505M55 340H280" stroke="#9fb4be" stroke-width="1.6" stroke-dasharray="6 6" opacity=".72" fill="none"/>
-      <circle cx="280" cy="70" r="4.5" fill="#83baff"/>
-      <circle cx="280" cy="340" r="4.5" fill="#83baff"/>
-      <text x="226" y="64" fill="#83baff">+Bₛ</text>
-      <text x="226" y="360" fill="#83baff">-Bₛ</text>
+      <!-- Diagrama vetorial original: a inversão RGB converte azul em âmbar,
+           vermelho em turquesa e eixos/legendas pretos em branco. -->
+      <image href="https://upload.wikimedia.org/wikipedia/commons/4/43/HysteresisSVG.svg"
+             x="0" y="0" width="892" height="752"
+             preserveAspectRatio="xMidYMid meet"
+             filter="url(#hysteresis-theme-colors)"/>
 
-      <!-- Laço fechado: ramo superior de retorno e ramo inferior de subida -->
-      <path d="M505 70
-               C420 70 380 78 350 105
-               C320 132 310 145 280 145
-               C250 145 225 178 195 205
-               C145 232 145 306 55 340
-               C145 340 180 332 220 300
-               C250 273 260 265 280 265
-               C310 265 335 230 365 205
-               C420 183 420 70 505 70"
-            stroke="#83baff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <!-- Máscaras que retiram os rótulos ferroelétricos D/E do original. -->
+      <g fill="#081725">
+        <rect x="328" y="3" width="96" height="67" rx="2"/>
+        <rect x="322" y="78" width="104" height="72" rx="2"/>
+        <rect x="319" y="158" width="108" height="75" rx="2"/>
+        <rect x="181" y="326" width="126" height="75" rx="2"/>
+        <rect x="550" y="423" width="91" height="75" rx="2"/>
+        <rect x="790" y="345" width="78" height="66" rx="2"/>
+      </g>
 
-      <!-- Setas indicam o sentido de percurso do ciclo -->
-      <path d="M390 81C378 85 366 94 355 105" stroke="#83baff" stroke-width="4" fill="none" marker-end="url(#bh-loop-arrow)"/>
-      <path d="M143 280C135 293 128 306 116 318" stroke="#83baff" stroke-width="4" fill="none" marker-end="url(#bh-loop-arrow)"/>
-      <path d="M139 340C158 339 174 336 190 330" stroke="#83baff" stroke-width="4" fill="none" marker-end="url(#bh-loop-arrow)"/>
-      <path d="M373 202C385 198 393 190 400 180" stroke="#83baff" stroke-width="4" fill="none" marker-end="url(#bh-loop-arrow)"/>
-
-      <!-- Remanência: B quando H = 0 -->
-      <circle cx="280" cy="145" r="6" fill="#83baff"/>
-      <circle cx="280" cy="265" r="6" fill="#83baff"/>
-      <text x="220" y="138" fill="#edc58e">+Bᵣ</text>
-      <text x="220" y="286" fill="#edc58e">-Bᵣ</text>
-
-      <!-- Coercividade: H quando B = 0 -->
-      <circle cx="195" cy="205" r="6" fill="#83baff"/>
-      <circle cx="365" cy="205" r="6" fill="#83baff"/>
-      <text x="126" y="231" fill="#edc58e">-H<tspan baseline-shift="sub" font-size="11">c</tspan></text>
-      <text x="372" y="231" fill="#edc58e">+H<tspan baseline-shift="sub" font-size="11">c</tspan></text>
+      <!-- Substituição por grandezas da histerese magnética B-H. -->
+      <g fill="#f5f7f8" font-family="Georgia, 'Times New Roman', serif" font-style="italic">
+        <text x="354" y="62" font-size="58">B</text>
+        <text x="337" y="132" font-size="52">B<tspan baseline-shift="sub" font-size="30">s</tspan></text>
+        <text x="337" y="216" font-size="52">B<tspan baseline-shift="sub" font-size="30">r</tspan></text>
+        <text x="188" y="383" font-size="49">−H<tspan baseline-shift="sub" font-size="28">c</tspan></text>
+        <text x="568" y="477" font-size="49">H<tspan baseline-shift="sub" font-size="28">c</tspan></text>
+        <text x="800" y="402" font-size="55">H</text>
+      </g>
     </svg>
   </div>
-  <div class="source">Base: Callister, seção 20.7, pp. 752–754; figuras 20.13–20.15.</div>
+  <div class="source">Base conceitual: Callister, seção 20.7, pp. 752–754. Curva adaptada de <a href="https://commons.wikimedia.org/wiki/File:HysteresisSVG.svg" target="_blank" rel="noreferrer">Ndthe — HysteresisSVG.svg</a> (CC BY-SA 3.0): cores e rótulos adaptados de D–E ferroelétrico para B–H magnético.</div>
   <aside class="notes">A histerese é a defasagem entre a resposta magnética do material e o campo aplicado. Quando começamos a aumentar H em uma amostra inicialmente desmagnetizada, os domínios favoráveis crescem e a magnetização aumenta até atingir a saturação. Se o campo é reduzido, a curva não retorna pela mesma trajetória. Quando H chega a zero, ainda permanece uma densidade de fluxo magnético: essa é a remanência, indicada por Br. Para reduzir B a zero, é necessário aplicar um campo no sentido oposto; a magnitude desse campo é chamada coercividade, Hc. Ao continuar aumentando o campo inverso, a amostra atinge saturação na direção oposta. Invertendo novamente o campo, completa-se o ciclo de histerese. A explicação microscópica envolve a dificuldade de mover as paredes de domínio: defeitos, inclusões, tensões e outras barreiras fazem com que a estrutura não acompanhe instantaneamente a inversão do campo. A área do ciclo representa a energia dissipada por unidade de volume em cada ciclo de magnetização. O gráfico é esquemático e não corresponde a dados experimentais de um material específico.</aside>
 </section>
 
