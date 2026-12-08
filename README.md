@@ -51,7 +51,6 @@ Fontes consultadas para exemplos de aplicações e explicações complementares:
 - [Harvard Natural Sciences — Meissner Effect](https://sciencedemonstrations.fas.harvard.edu/presentations/meissner-effect): demonstração com YBCO e nitrogênio líquido.
 - [IEEE Spectrum — The World's Most Powerful MRI Takes Shape](https://spectrum.ieee.org/the-worlds-most-powerful-mri-takes-shape): magneto supercondutor de pesquisa para ressonância magnética.
 - [TME Brazil — Supercondutividade: aplicações e perspectivas](https://www.tme.com/br/pt/news/library-articles/page/78582/supercondutividade-aplicacoes-e-perspectivas/): panorama de aplicações e limitações tecnológicas.
-- [ZEISS — Imaging Microstructures, Defects, and Magnetic Domains](https://www.zeiss.com/microscopy/us/applications/materials-science/energy-materials/permanent-magnets.html): imagem de microscopia Kerr de domínios magnéticos.
 
 ## Créditos das imagens de fundo
 
@@ -60,7 +59,9 @@ As imagens abaixo são carregadas diretamente dos sites de origem; não foram co
 - **Slide 01 — Demonstração de levitação de supercondutor:** [Ainur physicist — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Magnet_levitating_on_top_of_superconductor_cooled_by_liquid_nitrogen.jpg), 4.048 × 3.036 px, CC BY 4.0.
 - **Rede cristalina cúbica:** [DeA Scuola — Reticoli cristallini](https://s.deascuola.it/minisiti/genesis/reticoli_cristallini/index.html).
 - **Magneto supercondutor de ressonância magnética:** [IEEE Spectrum](https://spectrum.ieee.org/the-worlds-most-powerful-mri-takes-shape).
-- **Micrografia de domínios magnéticos:** [ZEISS — Magnetic Domains](https://www.zeiss.com/microscopy/us/applications/materials-science/energy-materials/permanent-magnets.html).
+- **Slide 02 — Campo magnético visualizado com limalhas de ferro:** [Timovn — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Visualisation_magnetic_field.jpg), 4.160 × 3.120 px, CC BY 4.0.
+- **Slide 17 — Domínios magnéticos em aço elétrico orientado:** [Matesy — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Magnetic_domains_of_grain_oriented_silicon_or_electrical_steel_2.png), 2.048 × 1.272 px, CC BY-SA 3.0.
+- **Slide 21 — Micrografia de domínios em granada de ferro-bismuto:** [DMGualtieri — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Magnetic_stripe_domains.jpg), 640 × 480 px, CC BY-SA 3.0.
 - **Núcleos de transformadores com aço elétrico:** [GNEE Electric — Electrical Steel Transformer Cores](https://www.chinasiliconsteel.com/Content/uploads/2023979243/20230525172502022a5c11a2db4ec3accc0ac0a121891a.jpg?size=550x0).
 
 As imagens são usadas como fundos ilustrativos e mantêm seus créditos nos respectivos sites. Para redistribuição comercial ou publicação fora do contexto acadêmico, confirme as licenças junto aos titulares ou substitua-as por imagens com licença compatível.
