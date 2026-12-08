@@ -46,6 +46,7 @@
     .grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
     .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
     .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .grid5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
     .panel{background:linear-gradient(145deg,rgba(15,42,58,.86),rgba(7,22,34,.78));border:1px solid var(--line);border-radius:18px;padding:20px 22px;box-shadow:var(--shadow)}
     .panel p{margin:.2em 0 0}
     .panel .label{font:500 .47em "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);margin-bottom:.55em}
@@ -109,6 +110,7 @@
       .source{left:38px;bottom:18px}
       .slide-tag,.image-credit{right:38px}
       .grid4{grid-template-columns:repeat(2,1fr)}
+      .grid5{grid-template-columns:repeat(2,minmax(0,1fr))}
       .cover-grid{grid-template-columns:1fr;align-content:center;gap:10px}
       .cover-meta{margin:5px 0}
     }
@@ -343,16 +345,17 @@
 
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Types_of_Magnetism.jpg?width=2400" data-background-size="cover">
   <div class="eyebrow">03 · Visão geral</div>
-  <h2>Quatro respostas magnéticas fundamentais</h2>
-  <p class="subhead">A classificação depende da existência de momentos permanentes e da forma como eles se organizam.</p>
-  <div class="grid4" style="margin-top:28px">
+  <h2>Cinco respostas e ordens magnéticas</h2>
+  <p class="subhead">A classificação considera como a matéria responde ao campo e como seus momentos magnéticos se organizam.</p>
+  <div class="grid5" style="margin-top:28px">
     <div class="panel"><div class="chapter-number">01</div><h3>Diamagnetismo</h3><p>Momento induzido <span class="pink">oposto</span> ao campo aplicado.</p><span class="pill">χ &lt; 0</span></div>
-    <div class="panel"><div class="chapter-number">02</div><h3>Paramagnetismo</h3><p>Momentos permanentes tendem a alinhar-se <span class="accent">com</span> o campo.</p><span class="pill">χ &gt; 0</span></div>
-    <div class="panel"><div class="chapter-number">03</div><h3>Ferromagnetismo</h3><p>Ordem paralela espontânea e magnetização intensa.</p><span class="pill">ordem paralela</span></div>
-    <div class="panel"><div class="chapter-number">04</div><h3>Antiferromagnetismo</h3><p>Sub-redes antiparalelas que se compensam.</p><span class="pill">ordem antiparalela</span></div>
+    <div class="panel"><div class="chapter-number">02</div><h3>Paramagnetismo</h3><p>Momentos permanentes alinham-se parcialmente <span class="accent">com</span> o campo.</p><span class="pill">χ &gt; 0</span></div>
+    <div class="panel"><div class="chapter-number">03</div><h3>Ferromagnetismo</h3><p>Momentos ordenados paralelamente; pode haver magnetização espontânea.</p><span class="pill">ordem paralela</span></div>
+    <div class="panel"><div class="chapter-number">04</div><h3>Antiferromagnetismo</h3><p>Sub-redes antiparalelas de magnitudes iguais se compensam.</p><span class="pill">compensação total</span></div>
+    <div class="panel"><div class="chapter-number">05</div><h3>Ferrimagnetismo</h3><p>Sub-redes antiparalelas de magnitudes diferentes deixam magnetização líquida.</p><span class="pill">compensação parcial</span></div>
   </div>
-  <div class="source">Base: Cullity & Graham, caps. 3–5; complementação: cap. 6, ferrimagnetismo.</div>
-  <aside class="notes">Antes de estudar cada caso, vale organizar a classificação. No diamagnetismo, a resposta magnética é induzida pelo campo e se opõe a ele; a susceptibilidade é negativa. No paramagnetismo, existem momentos atômicos permanentes, mas, sem campo, suas orientações são aleatórias. O campo produz um alinhamento parcial e a susceptibilidade é positiva. No ferromagnetismo, a interação entre momentos favorece o alinhamento paralelo e pode produzir magnetização espontânea. No antiferromagnetismo, os momentos se organizam em sub-redes com sentidos opostos e magnitudes que se compensam. Essas quatro categorias não esgotam todos os comportamentos: o ferrimagnetismo, por exemplo, também apresenta sub-redes antiparalelas, mas com cancelamento incompleto. Vamos manter essa distinção em mente porque a magnetita, Fe3O4, é ferrimagnética e não deve ser confundida com um ferromagneto simples.</aside>
+  <div class="source">Base: Cullity & Graham, caps. 3–6; Callister, seção 20.6 (magnetita ferrimagnética).</div>
+  <aside class="notes">Podemos organizar aqui cinco comportamentos magnéticos importantes. No diamagnetismo, o campo aplicado induz uma resposta que se opõe a ele; por isso, a susceptibilidade magnética é negativa. No paramagnetismo, os átomos ou íons possuem momentos magnéticos permanentes, mas, na ausência de campo, suas orientações ficam desordenadas. Quando aplicamos um campo, ocorre um alinhamento parcial a favor dele, produzindo susceptibilidade positiva. No ferromagnetismo, a interação entre os momentos favorece o alinhamento paralelo e pode produzir magnetização espontânea, mesmo sem campo externo. No antiferromagnetismo, os momentos se organizam em sub-redes antiparalelas com magnitudes iguais ou muito próximas; assim, uma sub-rede compensa a outra e a magnetização líquida é nula ou muito pequena. No ferrimagnetismo, também existem sub-redes antiparalelas, mas as contribuições têm magnitudes diferentes. O cancelamento é incompleto e sobra uma magnetização resultante. A magnetita, Fe3O4, é um exemplo clássico de material ferrimagnético. Portanto, ferrimagnetismo não é sinônimo de ferromagnetismo: ambos podem apresentar magnetização espontânea, mas a organização microscópica dos momentos é distinta. Nas próximas partes, veremos como esses comportamentos se relacionam à temperatura, aos domínios e à escolha dos materiais.</aside>
 </section>
 
 <section data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Superconducting_magnet_cutaway_2.jpg?width=2400" data-background-size="cover">
