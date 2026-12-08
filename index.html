@@ -285,6 +285,45 @@
     }
   </style>
 
+
+  <style id="closing-slide">
+    .reveal .slides section.closing{
+      display:flex;flex-direction:column;justify-content:center;
+      padding:54px 78px 58px;isolation:isolate
+    }
+    .closing-content{position:relative;z-index:2;max-width:820px;margin-left:5%;margin-top:-12px}
+    .closing-title{
+      font:700 5.35em/.9 "Space Grotesk",sans-serif!important;
+      letter-spacing:-.085em!important;color:#fff!important;
+      margin:0 0 .18em!important;text-shadow:0 14px 55px rgba(0,0,0,.28)
+    }
+    .closing-title span{color:#83e5d6;text-shadow:0 0 42px rgba(131,229,214,.22)}
+    .closing-content .subhead{font-size:1.12em!important;max-width:600px}
+    .closing-content .rule{width:310px;margin:27px 0 22px}
+    .closing-orbit{
+      position:absolute;z-index:0;right:3%;top:50%;transform:translateY(-50%);
+      width:min(48%,660px);opacity:.8;pointer-events:none
+    }
+    .closing-orbit svg{display:block;width:100%;height:auto;overflow:visible}
+    .closing-foot{
+      position:absolute;left:78px;bottom:27px;
+      font:500 10px "DM Mono",monospace;letter-spacing:.16em;color:rgba(196,216,225,.62)
+    }
+    .closing-foot span{color:#83e5d6;padding:0 7px}
+    @media(max-width:900px){
+      .reveal .slides section.closing{padding:39px 38px 48px}
+      .closing-content{margin-left:0;max-width:72%}
+      .closing-title{font-size:4.35em!important}
+      .closing-orbit{right:-12%;width:60%;opacity:.56}
+      .closing-foot{left:38px;bottom:18px}
+    }
+    @media(max-width:560px){
+      .closing-content{max-width:88%}
+      .closing-orbit{right:-27%;width:78%;opacity:.35}
+      .closing-title{font-size:3.65em!important}
+    }
+  </style>
+
 </head>
 <body>
 <div class="reveal">
@@ -1185,19 +1224,41 @@
   <aside class="notes">Podemos fechar retomando o caminho da apresentação. O magnetismo começa na escala eletrônica, com os momentos associados ao spin e ao movimento orbital. Em sólidos, esses momentos interagem e se organizam de maneiras diferentes, produzindo diamagnetismo, paramagnetismo, ferromagnetismo e antiferromagnetismo. A estrutura cristalina, a temperatura, as paredes de domínio e a anisotropia determinam como o material responde ao campo e se consegue preservar uma magnetização. A curva de histerese conecta a física microscópica à engenharia: materiais macios são escolhidos para reduzir perdas em campos alternados, enquanto materiais duros são escolhidos para manter magnetização permanente. A supercondutividade acrescenta outro fenômeno quântico coletivo, no qual pares de Cooper e coerência macroscópica permitem resistividade nula e uma resposta magnética característica. Em aplicações, isso torna possíveis ímãs intensos e estáveis, sensores muito sensíveis e instalações de pesquisa. A mensagem central é que o desempenho tecnológico depende de entender a relação entre estrutura, interações, temperatura e propriedades magnéticas.</aside>
 </section>
 
-<section data-background-color="#071521" data-background-image="https://commons.wikimedia.org/wiki/Special:FilePath/Crystal_systems.jpg?width=2400" data-background-size="cover">
-  <div class="eyebrow">24 · Fontes e referências</div>
-  <h2>Referências bibliográficas</h2>
-  <ol class="reference-list">
-    <li><strong>CALLISTER, William D.; RETHWISCH, David G.</strong> Excerto fornecido: seção 20.6, “Influência da temperatura sobre o comportamento magnético”, e seção 20.7, “Domínios e histereses”, pp. impressas 751–754. Base para temperaturas de Curie e Néel, domínios, saturação, remanência e coercividade.</li>
-    <li><strong>CULLITY, B. D.; GRAHAM, C. D.</strong> <em>Introduction to Magnetic Materials</em>. 2. ed. IEEE Press, 2009. Excerto fornecido: capítulos 3–7 e 13–16. Base para momentos eletrônicos, dia/paramagnetismo, ferro/antiferromagnetismo, anisotropia, materiais magnéticos macios/duros e supercondutividade.</li>
-    <li><strong>PDF de Supercondutividade fornecido.</strong> Capítulos VII–X. Base para interação elétron–rede, fônons, pares de Cooper, teoria BCS e propriedades do estado supercondutor.</li>
-    <li><strong>Complementação externa:</strong> <a href="https://sciencedemonstrations.fas.harvard.edu/presentations/meissner-effect" target="_blank" rel="noreferrer">Harvard Natural Sciences — Meissner Effect</a>; <a href="https://spectrum.ieee.org/the-worlds-most-powerful-mri-takes-shape" target="_blank" rel="noreferrer">IEEE Spectrum — MRI supercondutor</a>; <a href="https://www.tme.com/br/pt/news/library-articles/page/78582/supercondutividade-aplicacoes-e-perspectivas/" target="_blank" rel="noreferrer">TME Brazil — aplicações e perspectivas</a>.</li>
-  </ol>
-  <div class="rule"></div>
-  <p class="tiny">Conteúdo conceitual dos slides fundamentado prioritariamente nos três PDFs enviados. Aplicações, exemplos de engenharia e imagens foram complementados por fontes externas e identificados como tais. Diagramas de BCS, momentos, domínios, Meissner e histerese são esquemas autorais para fins didáticos.</p>
-  <div class="source">Imagens e créditos de uso: consulte README.md no repositório.</div>
-  <aside class="notes">As referências principais desta apresentação são os três materiais fornecidos. O trecho de Callister corresponde às seções 20.6 e 20.7, nas páginas impressas 751 a 754, e sustenta a discussão sobre influência da temperatura, temperaturas de Curie e Néel, domínios e histerese. Cullity e Graham fornecem a fundamentação dos momentos magnéticos eletrônicos, dos diferentes tipos de ordenamento, da anisotropia e dos materiais magnéticos macios e duros; o PDF enviado contém os capítulos 3 a 7 e 13 a 16 da segunda edição. O PDF de Supercondutividade, capítulos VII a X, fundamenta a explicação da interação elétron–rede, dos fônons, dos pares de Cooper e da teoria BCS. As fontes externas foram usadas para complementar exemplos de aplicações, especialmente a demonstração do efeito Meissner, a aplicação em magnetos para ressonância magnética e aplicações tecnológicas adicionais. As imagens fotográficas possuem créditos listados no README. Os diagramas vetoriais apresentados ao longo dos slides foram reconstruídos para fins didáticos e não são reproduções das figuras dos livros.</aside>
+<section class="closing" data-background-color="#071521">
+  <div class="closing-orbit" aria-hidden="true">
+    <svg viewBox="0 0 640 560" role="presentation">
+      <defs>
+        <linearGradient id="closing-field" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#83e5d6" stop-opacity=".82"/>
+          <stop offset="1" stop-color="#8bbcff" stop-opacity=".12"/>
+        </linearGradient>
+      </defs>
+      <g fill="none" stroke="url(#closing-field)" stroke-width="1.6">
+        <ellipse cx="320" cy="280" rx="105" ry="238" transform="rotate(0 320 280)"/>
+        <ellipse cx="320" cy="280" rx="150" ry="238" transform="rotate(28 320 280)"/>
+        <ellipse cx="320" cy="280" rx="150" ry="238" transform="rotate(56 320 280)"/>
+        <ellipse cx="320" cy="280" rx="150" ry="238" transform="rotate(84 320 280)"/>
+        <ellipse cx="320" cy="280" rx="150" ry="238" transform="rotate(112 320 280)"/>
+        <ellipse cx="320" cy="280" rx="150" ry="238" transform="rotate(140 320 280)"/>
+      </g>
+      <circle cx="320" cy="280" r="7" fill="#83e5d6"/>
+      <circle cx="320" cy="280" r="22" fill="none" stroke="#83e5d6" stroke-opacity=".45"/>
+      <g fill="#83e5d6">
+        <circle cx="320" cy="42" r="3.5"/>
+        <circle cx="530" cy="160" r="3"/>
+        <circle cx="112" cy="392" r="3"/>
+      </g>
+    </svg>
+  </div>
+  <div class="closing-content">
+    <div class="eyebrow">Ciência dos materiais · Magnetismo</div>
+    <h1 class="closing-title">Obrigado<span>!</span></h1>
+    <p class="subhead">Agradecemos pela atenção.</p>
+    <div class="rule"></div>
+    <span class="pill">Dúvidas e perguntas</span>
+  </div>
+  <div class="closing-foot mono">JEAN CARLOS <span>·</span> JOSÉ GABRIEL</div>
+  <aside class="notes">Encerramos por aqui nossa apresentação sobre magnetismo, materiais magnéticos e supercondutividade. Agradecemos pela atenção e ficamos à disposição para dúvidas e perguntas.</aside>
 </section>
 </div>
 </div>
